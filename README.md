@@ -22,7 +22,7 @@ docs                      架构、数据源、工具与设计文档
 ## 快速开始
 
 ```sh
-# 测试（80 项）
+# 测试（88 项）
 node --test packages/*/test/*.test.js
 
 # 端到端演示：学校榜 → 学区房 → 调权重
@@ -33,7 +33,13 @@ node packages/data-pipeline/scripts/build-snapshot.js
 
 # 构建静态站点到 dist/web-public（GitHub Pages 发布目录）
 node apps/web-public/scripts/build.mjs
+
+# 本地预览静态站点：http://127.0.0.1:4173/
+node apps/web-public/scripts/serve.mjs
 ```
+
+静态站点推送到 `main` 后由 `.github/workflows/pages.yml` 自动测试并发布到
+GitHub Pages（首次需在仓库 Settings → Pages 把 Source 设为 GitHub Actions）。
 
 无需安装第三方 Node 依赖。Python 工具需要 `python-docx`、`openpyxl`、`pypdf`、`lxml`
 （工作区运行时已提供）；`.doc` 解析需要 macOS `textutil`。

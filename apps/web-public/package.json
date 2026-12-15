@@ -11,5 +11,5 @@
     "build": "node scripts/build.mjs",
     "preview": "node scripts/serve.mjs"
   },
-  "files": ["index.html", "scripts", "core"]
+  "files": ["index.html", "app.js", "styles.css", "scripts"]
 }

@@ -11,9 +11,11 @@
  *   - quality  数据集质量判定（demo / partial / verified）
  *   - csv      CSV 解析/序列化与 CSV→数据集 转换
  *   - validate 数据集校验（引用完整性、字段范围、来源标注）
+ *   - snapshot 快照读取与本地重算（学校筛选、候选重算权重/预算/联合分）
  */
 export * from './scoring.js';
 export * from './query.js';
 export * from './quality.js';
 export * from './csv.js';
 export * from './validate.js';
+export * from './snapshot.js';

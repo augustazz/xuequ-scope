@@ -10,7 +10,8 @@
     "./query": "./src/query.js",
     "./quality": "./src/quality.js",
     "./csv": "./src/csv.js",
-    "./validate": "./src/validate.js"
+    "./validate": "./src/validate.js",
+    "./snapshot": "./src/snapshot.js"
   },
   "files": ["src"],
   "scripts": {

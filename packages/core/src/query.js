@@ -17,7 +17,7 @@ import {
   scoreSchool,
 } from './scoring.js';
 
-const normalizeText = (value) =>
+export const normalizeText = (value) =>
   String(value ?? '')
     .toLowerCase()
     .replace(/\s+/g, '')

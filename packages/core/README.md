@@ -15,6 +15,7 @@
 | `quality.js` | `computeDataQuality` |
 | `csv.js` | `parseCsv` `toCsv` `datasetFromCsv` |
 | `validate.js` | `validateDataset` |
+| `snapshot.js` | `snapshotDefaults` `filterSchools` `schoolDistricts` `reweightHousingRow` `withinBudget` `housingRowsForSchool` `snapshotQuality` |
 
 ## 用法
 

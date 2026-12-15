@@ -20,6 +20,7 @@
 │    quality.js   数据质量判定（demo/partial/verified）           │
 │    csv.js       CSV ↔ 数据集                                   │
 │    validate.js  引用完整性、字段范围、来源标注                  │
+│    snapshot.js  快照读取与本地重算（筛选、权重、预算、联合分）    │
 └─────────────────────────────────────────────────────────────┘
                      ↑ 产出快照
 ┌─────────────────────────────────────────────────────────────┐
@@ -104,9 +105,10 @@ client 模块表里的包，核心包没有 client bundle，直接 `require('@xu
 
 - DSH 插件：`lib/index.js` 提供一条只读路由 + 一个 Agent tool；`lib/client.js` 用
   `require('@xuequ-scope/core')` 拿评分函数，不重复实现权重逻辑。
-- 静态站点：`index.html` 直接 `import './core/scoring.js'`，`fetch('./data/snapshot.json')`。
-  `apps/web-public/scripts/build.mjs` 把 core 源码 + 快照拷进 `dist/web-public/`，
-  可直接作为 GitHub Pages 的发布目录。
+- 静态站点：`app.js` 只 import `./core/snapshot.js`（构建时由 `build.mjs` 从 `packages/core/src` 拷贝），
+  `fetch('./data/snapshot.json')`；筛选、权重重算、预算过滤、联合分、质量判定全部调用核心，页面只做状态与 DOM。
+  `apps/web-public/scripts/build.mjs` 把页面 + core 源码 + 快照拷进 `dist/web-public/`，
+  由 `.github/workflows/pages.yml` 在 push main 后测试并发布为 GitHub Pages。
 
 新增平台（命令行、小程序、其他宿主）时：复制 `apps/web-public` 的模式，或在
 `build-snapshot.js` 的 `TARGETS` 里加一个输出目录。
@@ -117,7 +119,7 @@ client 模块表里的包，核心包没有 client bundle，直接 `require('@xu
 xuequ-scope/
 ├─ packages/
 │  ├─ core/              # 纯核心（可发布 npm）
-│  │  ├─ src/            scoring · query · quality · csv · validate · index
+│  │  ├─ src/            scoring · query · quality · csv · validate · snapshot · index
 │  │  └─ test/
 │  ├─ data-pipeline/     # 抓取与快照（Node + Python）
 │  │  ├─ src/            sources · zone-doc · city-config
@@ -130,7 +132,8 @@ xuequ-scope/
 │     └─ data/snapshot.json
 ├─ apps/
 │  └─ web-public/        # 静态站点适配层
-│     ├─ index.html  scripts/build.mjs
+│     ├─ index.html · app.js · styles.css
+│     ├─ scripts/        build.mjs · serve.mjs
 │     └─ data/snapshot.json
 ├─ data/nanjing-2026/    # 数据集 + sources/ 抓取快照
 ├─ config/cities/        # 数据源渠道清单（按城市）
@@ -151,8 +154,8 @@ xuequ-scope/
 
 | 阶段 | 动作 |
 |---|---|
-| 现在 | 核心/管道/适配层已拆分；测试 80 项 |
+| 现在 | 核心/管道/适配层已拆分；静态站点可部署到 GitHub Pages；测试 88 项 |
 | 下一步 | 把 `packages/core` 加 `exports` 与类型声明（`.d.ts`）后可独立发 npm |
-| 下一步 | 静态站点加一个 `gh-pages` 部署脚本（`apps/web-public/scripts/build.mjs` 产物已就绪） |
+| 已完成 | 静态站点功能可用：GitHub Actions 测试 + 构建 + 发布 Pages（`.github/workflows/pages.yml`） |
 | 后续 | 数据管道接入 CI：定时抓取 → 校验 → 提交快照 → 触发 Pages 重新部署 |
 | 后续 | 新城市：加 `config/cities/<id>.json` + 数据目录，核心与适配层不改 |
