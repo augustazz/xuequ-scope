@@ -1,0 +1,40 @@
+{
+  "city": "南京",
+  "year": 2026,
+  "status": "official-zones",
+  "disclaimer": "学校与施教区来自区教育局官方招生文件（建邺区公办小学施教区一览表、栖霞区公办小学施教区范围、秦淮区初中招生办法正文表格）；小区与挂牌价来自南京网上房地产公开挂牌（挂牌价不是成交价）；舒适度子项无公开来源，留空不编造；学校评分维度暂无公开依据，未参与排名。本产品不是官方排名，不能作为购房依据。",
+  "generatedAt": "2026-12-15T17:28:04",
+  "sources": [
+    {
+      "name": "2026年全市义务教育招生入学工作问答",
+      "publisher": "南京市教育局",
+      "url": "https://edu.nanjing.gov.cn/njsjyj/202604/t20260429_5832026.html",
+      "publishedAt": "2026-04-29",
+      "usedFor": "入学规则核对（户籍、实际居住、产权证一致；民办摇号；施教区 5 月起公布）"
+    }
+  ],
+  "dataQualityNote": "real-listing-draft",
+  "districts": [
+    "建邺区",
+    "栖霞区",
+    "秦淮区"
+  ],
+  "dataSources": [
+    {
+      "name": "区教育局施教区文件",
+      "districts": [
+        "建邺区",
+        "栖霞区",
+        "秦淮区"
+      ],
+      "count": 65
+    },
+    {
+      "name": "南京网上房地产（公开挂牌）",
+      "capturedAt": "2026-12-15T09:17:06.437Z",
+      "communities": 251,
+      "priceKind": "listing"
+    }
+  ],
+  "zoneMatchable": 8
+}

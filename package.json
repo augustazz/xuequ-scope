@@ -1,0 +1,33 @@
+{
+  "name": "xuequ-scope",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "xuequ-scope · 学区房决策基础套件：纯核心评分引擎 + 公开数据管道 + 可插拔界面（DSH 插件 / 静态站点）。",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/*/test/*.test.js",
+    "demo": "node packages/data-pipeline/scripts/demo.js",
+    "snapshot": "node packages/data-pipeline/scripts/build-snapshot.js",
+    "update": "node packages/data-pipeline/scripts/update-data.js all",
+    "update:announcements": "node packages/data-pipeline/scripts/update-data.js announcements",
+    "update:listings": "node packages/data-pipeline/scripts/update-data.js listings",
+    "update:schools": "node packages/data-pipeline/scripts/update-data.js schools",
+    "update:validate": "node packages/data-pipeline/scripts/update-data.js validate",
+    "channels": "node packages/data-pipeline/scripts/update-data.js channels",
+    "zones": "python3 packages/data-pipeline/scripts/fetch_zones.py",
+    "promote": "python3 packages/data-pipeline/scripts/promote_real.py",
+    "data": "python3 packages/data-pipeline/scripts/data_tool.py",
+    "import:csv": "node packages/data-pipeline/scripts/import-csv.js",
+    "build:web": "node apps/web-public/scripts/build.mjs",
+    "test:core": "node --test packages/core/test/*.test.js",
+    "test:pipeline": "node --test packages/data-pipeline/test/*.test.js",
+    "test:plugin": "node --test packages/dsh-plugin/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

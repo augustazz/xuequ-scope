@@ -1,0 +1,20 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+*.log
+*.tsbuildinfo
+
+# 抓取缓存（可再生成）
+.cache/
+tools/__pycache__/
+**/__pycache__/
+*.pyc
+
+# 本地环境
+.env
+.env.*
+.DS_Store
+
+# DSH 插件打包产物（本地安装用符号链接，不需要入库）
+packages/dsh-plugin/node_modules/

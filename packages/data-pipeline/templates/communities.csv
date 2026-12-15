@@ -1,0 +1,2 @@
+id,name,district,address,buildYear,plotRatio,greenRate,propertyFee,parkingRatio,elevator,amenityScore,source,sourceGrade
+example-community-1,示例小区（请替换）,鼓楼区,示例路 1 号,2005,2.1,35,2.0,0.8,true,78,示例来源：请填写小区档案链接,official

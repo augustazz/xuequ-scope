@@ -1,0 +1,68 @@
+[
+  {
+    "communityId": "nj-c-hhl",
+    "month": "2026-11",
+    "medianTotalPriceWan": 560,
+    "medianUnitPriceYuan": 48700,
+    "sampleCount": 12,
+    "dealCount": 12,
+    "source": "演示数据：成交中位数为构造值，非真实成交",
+    "sourceGrade": "demo",
+    "capturedAt": "2026-12-15"
+  },
+  {
+    "communityId": "nj-c-hf",
+    "month": "2026-11",
+    "medianTotalPriceWan": 430,
+    "medianUnitPriceYuan": 43200,
+    "sampleCount": 8,
+    "dealCount": 8,
+    "source": "演示数据：成交中位数为构造值，非真实成交",
+    "sourceGrade": "demo",
+    "capturedAt": "2026-12-15"
+  },
+  {
+    "communityId": "nj-c-ls",
+    "month": "2026-11",
+    "medianTotalPriceWan": 640,
+    "medianUnitPriceYuan": 52000,
+    "sampleCount": 6,
+    "dealCount": 6,
+    "source": "演示数据：成交中位数为构造值，非真实成交",
+    "sourceGrade": "demo",
+    "capturedAt": "2026-12-15"
+  },
+  {
+    "communityId": "nj-c-yf",
+    "month": "2026-11",
+    "medianTotalPriceWan": 380,
+    "medianUnitPriceYuan": 36800,
+    "sampleCount": 15,
+    "dealCount": 15,
+    "source": "演示数据：成交中位数为构造值，非真实成交",
+    "sourceGrade": "demo",
+    "capturedAt": "2026-12-15"
+  },
+  {
+    "communityId": "nj-c-bjd",
+    "month": "2026-11",
+    "medianTotalPriceWan": 520,
+    "medianUnitPriceYuan": 44500,
+    "sampleCount": 4,
+    "dealCount": 4,
+    "source": "演示数据：成交中位数为构造值，非真实成交",
+    "sourceGrade": "demo",
+    "capturedAt": "2026-12-15"
+  },
+  {
+    "communityId": "nj-c-ld",
+    "month": "2026-11",
+    "medianTotalPriceWan": 600,
+    "medianUnitPriceYuan": 46800,
+    "sampleCount": 9,
+    "dealCount": 9,
+    "source": "演示数据：成交中位数为构造值，非真实成交",
+    "sourceGrade": "demo",
+    "capturedAt": "2026-12-15"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "nj-zone-lsl",
+    "schoolId": "nj-lsl",
+    "year": 2026,
+    "scopeText": "【演示占位】拉萨路小学施教区范围：待按区教育局当年公告录入。",
+    "communities": ["nj-c-hhl", "nj-c-hf", "nj-c-ls"],
+    "source": null,
+    "publishedAt": null,
+    "verified": false,
+    "note": "演示数据，不代表真实施教区范围；必须人工核对官方公告后替换。"
+  },
+  {
+    "id": "nj-zone-lx",
+    "schoolId": "nj-lx",
+    "year": 2026,
+    "scopeText": "【演示占位】力学小学施教区范围：待按区教育局当年公告录入。",
+    "communities": ["nj-c-hf", "nj-c-ls"],
+    "source": null,
+    "publishedAt": null,
+    "verified": false,
+    "note": "演示数据，不代表真实施教区范围；必须人工核对官方公告后替换。"
+  },
+  {
+    "id": "nj-zone-lyl",
+    "schoolId": "nj-lyl",
+    "year": 2026,
+    "scopeText": "【演示占位】琅琊路小学施教区范围：待按区教育局当年公告录入。",
+    "communities": ["nj-c-ls", "nj-c-hhl"],
+    "source": null,
+    "publishedAt": null,
+    "verified": false,
+    "note": "演示数据，不代表真实施教区范围；必须人工核对官方公告后替换。"
+  },
+  {
+    "id": "nj-zone-yf",
+    "schoolId": "nj-yf",
+    "year": 2026,
+    "scopeText": "【演示占位】游府西街小学施教区范围：待按区教育局当年公告录入。",
+    "communities": ["nj-c-yf"],
+    "source": null,
+    "publishedAt": null,
+    "verified": false,
+    "note": "演示数据，不代表真实施教区范围；必须人工核对官方公告后替换。"
+  },
+  {
+    "id": "nj-zone-bjd",
+    "schoolId": "nj-bjd",
+    "year": 2026,
+    "scopeText": "【演示占位】北京东路小学施教区范围：待按区教育局当年公告录入。",
+    "communities": ["nj-c-bjd"],
+    "source": null,
+    "publishedAt": null,
+    "verified": false,
+    "note": "演示数据，不代表真实施教区范围；必须人工核对官方公告后替换。"
+  },
+  {
+    "id": "nj-zone-nsdfx",
+    "schoolId": "nj-nsdfx",
+    "year": 2026,
+    "scopeText": "【演示占位】南京师范大学附属小学施教区范围：待按区教育局当年公告录入。",
+    "communities": ["nj-c-ld"],
+    "source": null,
+    "publishedAt": null,
+    "verified": false,
+    "note": "演示数据，不代表真实施教区范围；必须人工核对官方公告后替换。"
+  },
+  {
+    "id": "nj-zone-jlhw-pri",
+    "schoolId": "nj-jlhw-pri",
+    "year": 2026,
+    "scopeText": "【演示占位】金陵汇文学校小学部施教区范围：待按区教育局当年公告录入。",
+    "communities": ["nj-c-hhl"],
+    "source": null,
+    "publishedAt": null,
+    "verified": false,
+    "note": "演示数据，不代表真实施教区范围；必须人工核对官方公告后替换。"
+  },
+  {
+    "id": "nj-zone-jlhw-jun",
+    "schoolId": "nj-jlhw-jun",
+    "year": 2026,
+    "scopeText": "【演示占位】金陵汇文学校初中部施教区范围：待按区教育局当年公告录入。",
+    "communities": ["nj-c-hhl", "nj-c-hf"],
+    "source": null,
+    "publishedAt": null,
+    "verified": false,
+    "note": "演示数据，不代表真实施教区范围；必须人工核对官方公告后替换。"
+  },
+  {
+    "id": "nj-zone-klh",
+    "schoolId": "nj-klh",
+    "year": 2026,
+    "scopeText": "【演示占位】科利华中学施教区范围：待按区教育局当年公告录入。",
+    "communities": ["nj-c-bjd", "nj-c-ld"],
+    "source": null,
+    "publishedAt": null,
+    "verified": false,
+    "note": "演示数据，不代表真实施教区范围；必须人工核对官方公告后替换。"
+  },
+  {
+    "id": "nj-zone-zhongying",
+    "schoolId": "nj-zhongying",
+    "year": 2026,
+    "scopeText": "【演示占位】钟英中学施教区范围：待按区教育局当年公告录入。",
+    "communities": ["nj-c-yf"],
+    "source": null,
+    "publishedAt": null,
+    "verified": false,
+    "note": "演示数据，不代表真实施教区范围；必须人工核对官方公告后替换。"
+  }
+]

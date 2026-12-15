@@ -1,0 +1,1232 @@
+{
+  "city": "南京",
+  "year": 2026,
+  "generatedAt": "2026-12-15T08:46:55.539Z",
+  "channel": "nj-school-directory",
+  "note": "区教育局义务教育学校名录：名称、地址、办学类型；不含评分。",
+  "directories": [
+    {
+      "district": "玄武区",
+      "title": "玄武区 义务教育学校名录",
+      "url": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17",
+      "schools": [
+        {
+          "name": "南京市第九初级中学",
+          "address": "南京市杨将军巷46号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市第十三中学锁金分校",
+          "address": "南京市锁金村71号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市红山初级中学（南京市第十三中学红山分校）",
+          "address": "南京市营苑南路3号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市第五十四中学",
+          "address": "南京市后宰门西村20号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市科利华中学",
+          "address": "南京市中央路后大树根40号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市科利华紫金中学",
+          "address": "南京市顾家营路59-7号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市科利华铁北中学",
+          "address": "南京市红藤路9号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市科利华铁北第二中学",
+          "address": "南京市曹后村28号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市弘光中学（南京理工大学附属中学）",
+          "address": "南京市胜利村路68号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市孝陵卫初级中学",
+          "address": "南京市双拜巷133号",
+          "schoolType": "公办九年一贯制",
+          "ownership": "public",
+          "levelWord": "九年一贯制",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市紫东实验学校",
+          "address": "南京市仙鹤门101号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京玄武外国语学校",
+          "address": "南京市珠江路653号",
+          "schoolType": "民办初中",
+          "ownership": "private",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": false
+        },
+        {
+          "name": "南京市锁金新村第一小学",
+          "address": "南京市锁金村61号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市锁金新村第二小学",
+          "address": "南京市锁金五村2号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市海英小学",
+          "address": "南京市半山园20号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市小营小学",
+          "address": "南京市龙蟠中路21号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市北京东路小学",
+          "address": "南京市北京东路47号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市玄武实验小学",
+          "address": "南京市玄武大道88-1号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市北京东路小学紫金山分校",
+          "address": "南京市顾家营59-6号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市成贤街小学",
+          "address": "南京市太平北路120号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市逸仙小学",
+          "address": "南京市汉府街2号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市长江路小学",
+          "address": "南京市长江路260号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京理工大学实验小学",
+          "address": "南京市胜利村路4号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市启迪小学",
+          "address": "南京市启迪大街29号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市洪武北路小学",
+          "address": "南京市北门桥1-16号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市同仁小学",
+          "address": "南京市同仁西街16号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京师范大学附属小学",
+          "address": "南京市四牌楼4号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市徐庄高新区实验小学",
+          "address": "南京市仙鹤门鹤鸣路1号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市铁北新城小学",
+          "address": "南京市龙腾路5号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市中央路小学",
+          "address": "南京市大树根58号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京农业大学实验小学",
+          "address": "南京市小卫街1号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市樱花小学",
+          "address": "南京市樱花路15号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市北京东路小学红山分校",
+          "address": "南京市黑墨营96号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市月苑第一小学",
+          "address": "南京市月苑南路10号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市科利华小学",
+          "address": "南京市龙蟠路151-2号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        }
+      ],
+      "imageCount": 8,
+      "needsManual": false,
+      "capturedAt": "2026-12-15T08:46:53.675Z"
+    },
+    {
+      "district": "秦淮区",
+      "title": "秦淮区 义务教育学校名录",
+      "url": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03",
+      "schools": [
+        {
+          "name": "南京市游府西街小学",
+          "address": "游府西街12号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市火瓦巷小学",
+          "address": "火瓦巷32号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市双塘小学",
+          "address": "双塘路59号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市慧园街小学",
+          "address": "慧园街24号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市鑫园小学",
+          "address": "光华路4号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市后标营小学",
+          "address": "后标营42号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市光华东街小学",
+          "address": "光华东街12号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市凤游寺小学",
+          "address": "集庆路167号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市夫子庙小学",
+          "address": "校区①：瞻园路22号 校区②：建康路181号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市府西街小学",
+          "address": "中山南路360-1号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市钓鱼台小学",
+          "address": "钓鱼台147号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市建邺路小学",
+          "address": "张府园21号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市马府街小学",
+          "address": "马府街45号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市建康路小学",
+          "address": "建康新村16幢",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市中山小学",
+          "address": "苜军路2号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市银龙花园学校",
+          "address": "银龙路16号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京外国语学校明远小学",
+          "address": "南校区：汇景路111号 北校区：汇景东路8号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市佳营小学",
+          "address": "佳营东路6-2号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市瑞金北村小学",
+          "address": "（南京航空航天大学附属小学） 大清河校区：大清河18号 御道街校区：御道街20号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市四方小学",
+          "address": "四方新村8村9栋1号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市白下高新小学",
+          "address": "石杨路109号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市小西湖小学",
+          "address": "老门东校区：堆草巷29号 古淮水校区：七里街3号 普天校区：养虎仓34号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市秦淮实验小学",
+          "address": "风光里136号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市瑞金路小学",
+          "address": "瑞金路38号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市大光路小学",
+          "address": "大光路51号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市月牙湖小学",
+          "address": "富丽山庄16栋",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市秦淮区第一中心小学",
+          "address": "龙蟠南路67号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市武定新村小学",
+          "address": "武定新村2号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市考棚小学",
+          "address": "许家巷15号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市西街小学",
+          "address": "红梅巷26号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市石鼓路小学",
+          "address": "东校区：秣陵路128号 西校区：侯家桥1号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市朝天宫民族小学",
+          "address": "丁家巷7号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京怡馨花园小学",
+          "address": "康居路41号",
+          "schoolType": "民办小学",
+          "ownership": "private",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": false
+        },
+        {
+          "name": "南京市秦淮特殊教育学校",
+          "address": "龙苑新寓二村26号",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市育智学校",
+          "address": "象房村50栋",
+          "schoolType": "公办小学",
+          "ownership": "public",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京秦淮外国语学校小学部",
+          "address": "边营86号",
+          "schoolType": "民办小学",
+          "ownership": "private",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": false
+        },
+        {
+          "name": "南京郑和外国语学校小学部",
+          "address": "石杨路7号",
+          "schoolType": "民办小学",
+          "ownership": "private",
+          "levelWord": "小学",
+          "level": "primary",
+          "hasAttendanceZone": false
+        },
+        {
+          "name": "南京市钟英中学",
+          "address": "育英校区：白下路117 钟阜校区：九条巷8号、厅后街5号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市第三中学",
+          "address": "文昌校区：文昌巷63号 文濬校区:白下路193号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市第五初级中学",
+          "address": "成美校区:大香炉30号 冶城校区:安品街58号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京航空航天大学附属初级中学",
+          "address": "尚书村79号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市第二十七初级中学",
+          "address": "康居里60号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市文枢初级中学",
+          "address": "钓鱼台19号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市第十八中学",
+          "address": "双桥新村1号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京秦淮外国语学校",
+          "address": "剪子巷132号",
+          "schoolType": "民办初中",
+          "ownership": "private",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": false
+        },
+        {
+          "name": "南京郑和外国语学校",
+          "address": "苜蓿园大街富丽山庄40幢",
+          "schoolType": "民办初中",
+          "ownership": "private",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": false
+        },
+        {
+          "name": "南京师范大学附属中学行知分校",
+          "address": "光华路73号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京外国语学校明远初中",
+          "address": "校场大道28号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市中华中学初中部",
+          "address": "中华路369号",
+          "schoolType": "公办初中",
+          "ownership": "public",
+          "levelWord": "初中",
+          "level": "junior",
+          "hasAttendanceZone": true
+        }
+      ],
+      "imageCount": 4,
+      "needsManual": false,
+      "capturedAt": "2026-12-15T08:46:54.366Z"
+    },
+    {
+      "district": "秦淮区",
+      "title": "秦淮区 义务教育学校名录 （初中）",
+      "url": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html",
+      "publishedAt": "2023-04-20",
+      "schools": [
+        {
+          "name": "南京市钟英中学",
+          "address": "育英校区：白下路117钟阜校区：九条巷8号、厅后街5号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市第三中学",
+          "address": "文昌校区：文昌巷63号 文濬校区:白下路193号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市第五初级中学",
+          "address": "成美校区:大香炉30号 冶城校区:安品街58号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京航空航天大学附属初级中学",
+          "address": "尚书村79号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市第二十七初级中学",
+          "address": "康居里60号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市文枢初级中学",
+          "address": "钓鱼台19号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市第十八中学",
+          "address": "双桥新村1号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京秦淮外国语学校",
+          "address": "剪子巷132号",
+          "schoolType": "民办",
+          "ownership": "private",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": false
+        },
+        {
+          "name": "南京郑和外国语学校",
+          "address": "苜蓿园大街富丽山庄40幢",
+          "schoolType": "民办",
+          "ownership": "private",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": false
+        },
+        {
+          "name": "南京师范大学附属中学行知分校",
+          "address": "光华路73号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市中华中学初中部",
+          "address": "中华路369号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        }
+      ],
+      "imageCount": 4,
+      "needsManual": false,
+      "capturedAt": "2026-12-15T08:46:54.962Z"
+    },
+    {
+      "district": "秦淮区",
+      "title": "秦淮区 义务教育学校名录 （小学）",
+      "url": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html",
+      "publishedAt": "2023-04-20",
+      "schools": [
+        {
+          "name": "南京市游府西街小学",
+          "address": "游府西街12号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市火瓦巷小学",
+          "address": "火瓦巷32号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市双塘小学",
+          "address": "双塘路59号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市慧园街小学",
+          "address": "慧园街24号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市鑫园小学",
+          "address": "光华路4号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市后标营小学",
+          "address": "后标营42号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市光华东街小学",
+          "address": "光华东街12号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市凤游寺小学",
+          "address": "集庆路167号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市夫子庙小学",
+          "address": "校区①：瞻园路22号 校区②：建康路181号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市府西街小学",
+          "address": "中山南路360-1号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市钓鱼台小学",
+          "address": "钓鱼台147号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市建邺路小学",
+          "address": "张府园21号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市马府街小学",
+          "address": "马府街45号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市建康路小学",
+          "address": "建康新村16幢",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市中山小学",
+          "address": "苜军路2号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市银龙花园学校",
+          "address": "银龙路16号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京外国语学校明远小学",
+          "address": "南校区：汇景路111号 北校区：汇景东路8号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市佳营小学",
+          "address": "佳营东路6-2号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市瑞金北村小学",
+          "address": "（南京航空航天大学附属小学） 大清河校区：大清河18号 御道街校区：御道街20号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市四方小学",
+          "address": "四方新村8村9栋1号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市白下高新小学",
+          "address": "石杨路109号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市小西湖小学",
+          "address": "老门东校区：堆草巷29号 古淮水校区：七里街3号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市秦淮实验小学",
+          "address": "风光里136号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市瑞金路小学",
+          "address": "瑞金路38号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市大光路小学",
+          "address": "大光路51号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市月牙湖小学",
+          "address": "富丽山庄16栋",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市秦淮区第一中心小学",
+          "address": "龙蟠南路67号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市武定新村小学",
+          "address": "武定新村2号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市考棚小学",
+          "address": "许家巷15号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市西街小学",
+          "address": "红梅巷26号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市石鼓路小学",
+          "address": "东校区：秣陵路128号 西校区：侯家桥1号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市朝天宫民族小学",
+          "address": "丁家巷7号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京怡馨花园小学",
+          "address": "康居路41号",
+          "schoolType": "民办",
+          "ownership": "private",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": false
+        },
+        {
+          "name": "南京市秦淮特殊教育学校",
+          "address": "龙苑新寓二村26号",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京市育智学校",
+          "address": "象房村50栋",
+          "schoolType": "公办",
+          "ownership": "public",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": true
+        },
+        {
+          "name": "南京秦淮外国语学校小学部",
+          "address": "边营86号",
+          "schoolType": "民办",
+          "ownership": "private",
+          "levelWord": null,
+          "level": "primary",
+          "hasAttendanceZone": false
+        }
+      ],
+      "imageCount": 4,
+      "needsManual": false,
+      "capturedAt": "2026-12-15T08:46:55.539Z"
+    }
+  ]
+}

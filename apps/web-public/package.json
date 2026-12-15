@@ -1,0 +1,15 @@
+{
+  "name": "@xuequ-scope/web-public",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "静态站点适配层（GitHub Pages 等）：直接读取 data/snapshot.json，复用核心包评分逻辑，无后端。",
+  "dependencies": {
+    "@xuequ-scope/core": "workspace:*"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs"
+  },
+  "files": ["index.html", "scripts", "core"]
+}

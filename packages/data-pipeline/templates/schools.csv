@@ -1,0 +1,3 @@
+id,name,aliases,level,type,district,hasAttendanceZone,admissionMethod,foundedYear,academic,faculty,brand,curriculum,pathway,cost,reputationTag,source,sourceGrade,verifiedAt
+example-school-1,示例学校（请替换）,别名1|别名2,primary,public,鼓楼区,true,施教区登记入学,1990,80,75,70,70,75,100,示例标签,示例来源：请填写官方链接,official,2026-12-15
+example-school-2,示例民办学校（请替换）,,primary,private,建邺区,false,电脑随机派位,2001,80,75,80,85,75,40,示例标签,示例来源：请填写招生简章链接,official,2026-12-15

@@ -1,0 +1,747 @@
+{
+  "city": "南京",
+  "year": 2026,
+  "generatedAt": "2026-12-15T08:46:40.549Z",
+  "channel": "nj-gov-notice-search",
+  "note": "施教区公告候选：自动抓取，需人工核对；不直接写入 zones.json。",
+  "failures": [],
+  "notices": [
+    {
+      "title": "雨花台区 2026 年 小学 施教区 划分一览表",
+      "url": "https://www.njyh.gov.cn/yhtqrmzf/202605/t20260509_5836616.html",
+      "publishedAt": "2026-05-09",
+      "publisher": "雨花台区教育局",
+      "category": "义务教育学区划分 | 科技、教育 | 其他",
+      "keyword": "鼓楼区 2026 小学施教区",
+      "textLength": 824,
+      "images": [
+        "/images/headBg-20261012.png",
+        "/images/zgrjg-20261012.png",
+        "W020260509300164927886.jpg",
+        "/images/foot_right_20191115.png",
+        "/szfmaterial/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:24.646Z"
+    },
+    {
+      "title": "我市各区发布 2026 年义务教育招生入学工作实施办法 公办初中取消提前落户限制 “长幼随学”今秋试行",
+      "url": "https://www.nanjing.gov.cn/msxx/202605/t20260509_5836704.html",
+      "publishedAt": "2026-05-09",
+      "publisher": null,
+      "category": null,
+      "keyword": "鼓楼区 2026 小学施教区",
+      "textLength": 2025,
+      "images": [
+        "https://www.nanjing.gov.cn/material/IMAGE/znwdai1218.gif",
+        "https://www.nanjing.gov.cn/images/zgnj_index_pics201807-41.png",
+        "https://www.nanjing.gov.cn/images/zgnj_index_pics201807-42.png",
+        "https://www.nanjing.gov.cn/images/zgnj_index_pics201807-46.jpg",
+        "https://www.nanjing.gov.cn/images/zgnj_index_pics201807-44.png",
+        "/szfmaterial/IMAGE//zgnj_index_pics201807-34.png",
+        "/szfmaterial/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:25.221Z"
+    },
+    {
+      "title": "六合区 2026 年主城义务教育阶段学校 施教区 方案",
+      "url": "http://www.njlh.gov.cn/lhqrmzf/202605/t20260508_5836475.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "六合区教育局",
+      "category": "招生招考 | 科技、教育 | 公告",
+      "keyword": "鼓楼区 2026 小学施教区",
+      "textLength": 2089,
+      "images": [
+        "http://www.njlh.gov.cn/images/wb_20210329.png",
+        "http://www.njlh.gov.cn/images/lhfbwb_20210329.jpg",
+        "http://www.njlh.gov.cn/images/question_20210329.png",
+        "http://www.njlh.gov.cn/images/totop_20210329.png",
+        "http://www.njlh.gov.cn/images/lh_bg2_20210609.jpg",
+        "http://www.njlh.gov.cn/images/lh_bg2_20210624.jpg",
+        "http://www.njlh.gov.cn/images/lh_bg3_20210609.jpg",
+        "http://www.njlh.gov.cn/images/lh_search_20210317.jpg"
+      ],
+      "zoneCandidates": [
+        {
+          "schoolName": "六合区主城中小学施教区范围现包含的小区及社区住户详见学校",
+          "scopeText": "入学公告。新建小区施教区划定后 由学校 公布。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "广益小学",
+          "scopeText": "（ 宁启铁路 —建设西路 以南 ， 延安北路 —延安路以西，长江路以北，招兵河以东 ）及六合区 方州 小学施教区 【 宁启铁路以南，八百河以西，建设东路（东西方向） —建设西路（东西方向）以北，北外街—宁马公路以东 】区域",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        }
+      ],
+      "needsManual": false,
+      "extractedAt": "2026-12-15T08:46:25.854Z"
+    },
+    {
+      "title": "2026 年高淳区公办义务教育阶段学校 施教区 划分情况",
+      "url": "http://www.njgc.gov.cn/gcqrmzf/202605/t20260509_5837274.html",
+      "publishedAt": "2026-05-09",
+      "publisher": "高淳区教育局",
+      "category": "义务教育学区划分 | 科技、教育 | 其他",
+      "keyword": "鼓楼区 2026 小学施教区",
+      "textLength": 2645,
+      "images": [
+        "http://www.njgc.gov.cn/images/1702141021005202882.png",
+        "http://www.njgc.gov.cn/images/1702141021005807925.png",
+        "http://www.njgc.gov.cn/images/1702141021006421184.png",
+        "http://www.njgc.gov.cn/images/1702141021007128049.png",
+        "http://www.njgc.gov.cn/images/1702141021007776510.png",
+        "http://www.njgc.gov.cn/images/1702141021008533663.png",
+        "http://www.njgc.gov.cn/images/1702141021011119088.png",
+        "http://www.njgc.gov.cn/images/1702141030395626774.png"
+      ],
+      "zoneCandidates": [
+        {
+          "schoolName": "全区公办义务教育阶段学校",
+          "scopeText": "按城区（淳溪街道）、古柏街道和其他六个街镇进行划分。淳溪、",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "实验小学",
+          "scopeText": "沿石臼湖南路—石臼湖北路—镇兴路—太安路—芜太路—官溪路—湖滨大道—石臼湖南路所形成的区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "宝塔小学",
+          "scopeText": "沿石臼湖南路—石臼湖北路—芜太路—水阳江路—湖滨大道—石臼湖南路所形成的区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "淳溪中心小学",
+          "scopeText": "沿石臼湖北路—芜太路—太安路—镇兴路—石臼湖北路所形成的区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "新城小学",
+          "scopeText": "沿芜太路—溧芜高速—石固河—凤山路—丹阳湖北路—芜太路所形成的区域，以及芜太路以北的花奔村。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "滨湖小学",
+          "scopeText": "东至芜太路、北至双高路、西至石固河、南至固城湖所形成的区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "汶溪小学",
+          "scopeText": "雅居乐、东方曼园和东方公馆住宅小区。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "淳溪薛城小学",
+          "scopeText": "金澜花园、花奔雅苑、薛城村、临城村、邢丰村和荣复村。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "淳溪长乐小学",
+          "scopeText": "长乐村和杨家村。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "古柏中心小学",
+          "scopeText": "溧芜高速以北的淳溪、古柏街道区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "对应新城小学和薛城小学",
+          "scopeText": "（具体范围为：芜太路以北、溧芜高速以南的碧桂园、中交荣域、大丰景苑、大丰佳苑、中宏万家、万科溪望城、丰和湾、宝龙世家、悦熙台、水映华庭、金澜花园等住宅小区，及芜太路以北的花奔村、薛城村、临城村、邢丰村、荣复村）。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "第二中学",
+          "scopeText": "沿宝塔路—固城湖北路—镇兴路—太安路—芜太路—官溪路—湖滨大道—宝塔路所形成的区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "第三中学",
+          "scopeText": "沿宝塔路—固城湖北路—镇兴路—太安路—芜太路—水阳江路—宝塔路所形成的区域",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "汶溪小学",
+          "scopeText": "，以及芜太路以西、双高路以南、双湖南路以东区域内的紫晶美域、滨湖丽景、南塘小区、南塘新村住宅小区和南塘村、河城村。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "对应金陵汇淳学校（小学部）和古柏中心小学",
+          "scopeText": "，以及驼头村。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        }
+      ],
+      "needsManual": false,
+      "extractedAt": "2026-12-15T08:46:26.472Z"
+    },
+    {
+      "title": "雨花台区 2026 年 初中 施教区 划分一览表",
+      "url": "https://www.njyh.gov.cn/yhtqrmzf/202605/t20260509_5836617.html",
+      "publishedAt": "2026-05-09",
+      "publisher": "雨花台区教育局",
+      "category": "义务教育学区划分 | 科技、教育 | 其他",
+      "keyword": "鼓楼区 2026 初中施教区",
+      "textLength": 824,
+      "images": [
+        "/images/headBg-20261012.png",
+        "/images/zgrjg-20261012.png",
+        "W020260509300164987468.jpg",
+        "/images/foot_right_20191115.png",
+        "/szfmaterial/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:27.314Z"
+    },
+    {
+      "title": "南京市 鼓楼区 2026 年 初中 招生入学工作实施办法",
+      "url": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "鼓楼区教育局",
+      "category": "政策文件 | 科技、教育 | 公告",
+      "keyword": "鼓楼区 2026 初中施教区",
+      "textLength": 6155,
+      "images": [
+        "http://www.njgl.gov.cn/images/1803071340478437805.png",
+        "http://www.njgl.gov.cn/images/1803071340478314738.png",
+        "http://www.njgl.gov.cn/images/new2018.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:27.979Z"
+    },
+    {
+      "title": "南京市 鼓楼区 2026 年 初中 招生入学工作实施办法",
+      "url": "http://www.njgl.gov.cn/ztzl47815/jyzt/zchj/202605/t20260508_5836469.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "鼓楼区教育局",
+      "category": "政策文件 | 科技、教育 | 公告",
+      "keyword": "鼓楼区 2026 初中施教区",
+      "textLength": 6092,
+      "images": [
+        "../../../../images/1803091000502351068.png",
+        "../../../../images/1803091000502983820.png",
+        "http://www.njgl.gov.cn/images/1803071340478437805.png",
+        "http://www.njgl.gov.cn/images/1803071340478314738.png",
+        "http://www.njgl.gov.cn/images/new2018.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:28.550Z"
+    },
+    {
+      "title": "南京市 鼓楼区 2026 年热点公办 初中 和民办 初中 电脑派位实施办法",
+      "url": "http://www.njgl.gov.cn/ztzl47815/jyzt/zchj/202606/t20260601_5849314.html",
+      "publishedAt": "2026-05-30",
+      "publisher": "鼓楼区教育局",
+      "category": "政策文件 | 科技、教育 | 公告",
+      "keyword": "鼓楼区 2026 初中施教区",
+      "textLength": 2056,
+      "images": [
+        "../../../../images/1803091000502351068.png",
+        "../../../../images/1803091000502983820.png",
+        "http://www.njgl.gov.cn/images/1803071340478437805.png",
+        "http://www.njgl.gov.cn/images/1803071340478314738.png",
+        "http://www.njgl.gov.cn/images/new2018.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:29.131Z"
+    },
+    {
+      "title": "南京市 鼓楼区 2026 年热点公办 初中 和民办 初中 电脑派位实施办法",
+      "url": "http://www.njgl.gov.cn/glqrmzf/202606/t20260601_5849301.html",
+      "publishedAt": "2026-05-30",
+      "publisher": "鼓楼区教育局",
+      "category": "政策文件 | 科技、教育 | 公告",
+      "keyword": "鼓楼区 2026 初中施教区",
+      "textLength": 2123,
+      "images": [
+        "http://www.njgl.gov.cn/images/1803071340478437805.png",
+        "http://www.njgl.gov.cn/images/1803071340478314738.png",
+        "http://www.njgl.gov.cn/images/new2018.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:29.745Z"
+    },
+    {
+      "title": "2026 年南京市建邺区小学招生入学工作实施办法",
+      "url": "https://www.njjy.gov.cn/cszwgk/zdgk/202605/t20260508_5836402.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "建邺区教育局",
+      "category": "政策文件 | 科技、教育 | 公告",
+      "keyword": "鼓楼区 2026 义务教育 施教区划分",
+      "textLength": 6377,
+      "images": [
+        "/images/1804111443072645071.jpg",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png",
+        "/images/1802061003251049130.png",
+        "/images/new2018.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:30.462Z"
+    },
+    {
+      "title": "2026 年南京市建邺区初中招生入学工作实施办法",
+      "url": "https://www.njjy.gov.cn/cszwgk/zdgk/202605/t20260508_5836425.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "建邺区教育局",
+      "category": "政策文件 | 科技、教育 | 公告",
+      "keyword": "鼓楼区 2026 义务教育 施教区划分",
+      "textLength": 6462,
+      "images": [
+        "/images/1804111443072645071.jpg",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png",
+        "/images/1802061003251049130.png",
+        "/images/new2018.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:31.064Z"
+    },
+    {
+      "title": "南京市 鼓楼区 2026 年小学招生入学工作实施办法",
+      "url": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "鼓楼区教育局",
+      "category": "政策文件 | 科技、教育 | 公告",
+      "keyword": "鼓楼区 2026 义务教育 施教区划分",
+      "textLength": 7490,
+      "images": [
+        "http://www.njgl.gov.cn/images/1803071340478437805.png",
+        "http://www.njgl.gov.cn/images/1803071340478314738.png",
+        "http://www.njgl.gov.cn/images/new2018.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:31.689Z"
+    },
+    {
+      "title": "玄武区 2026 年 初中 招生入学工作实施办法",
+      "url": "http://www.xwzf.gov.cn/xwqrmzf/202605/t20260508_5836472.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "玄武区教育局",
+      "category": "公示公告 | 科技、教育 | 公告",
+      "keyword": "玄武区 2026 初中施教区",
+      "textLength": 6275,
+      "images": [
+        "http://www.xwzf.gov.cn/images/1712151920223582813.png",
+        "http://www.xwzf.gov.cn/images/sy_footbg.png",
+        "/szfmaterial/IMAGE/wza-20230529.png",
+        "http://www.xwzf.gov.cn/images/1712141803139626195.jpg",
+        "http://www.xwzf.gov.cn/images/1712141803140622754.jpg",
+        "http://www.xwzf.gov.cn/images/1712141803141467838.jpg",
+        "http://www.xwzf.gov.cn/images/1712141803138623109.png",
+        "http://www.xwzf.gov.cn/images/1712141803144541330.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:32.352Z"
+    },
+    {
+      "title": "六合区 2026 年 义务教育 阶段学校招生办法",
+      "url": "http://www.njlh.gov.cn/lhqrmzf/202605/t20260508_5836476.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "六合区教育局",
+      "category": "政策文件 | 科技、教育 | 公告",
+      "keyword": "玄武区 2026 义务教育 施教区划分",
+      "textLength": 6800,
+      "images": [
+        "http://www.njlh.gov.cn/images/wb_20210329.png",
+        "http://www.njlh.gov.cn/images/lhfbwb_20210329.jpg",
+        "http://www.njlh.gov.cn/images/question_20210329.png",
+        "http://www.njlh.gov.cn/images/totop_20210329.png",
+        "http://www.njlh.gov.cn/images/lh_bg2_20210609.jpg",
+        "http://www.njlh.gov.cn/images/lh_bg2_20210624.jpg",
+        "http://www.njlh.gov.cn/images/lh_bg3_20210609.jpg",
+        "http://www.njlh.gov.cn/images/lh_search_20210317.jpg"
+      ],
+      "zoneCandidates": [
+        {
+          "schoolName": "街镇学校",
+          "scopeText": "按就近入学的原则，由街镇自主论证，科学划定， 2026年无调整变动。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        }
+      ],
+      "needsManual": false,
+      "extractedAt": "2026-12-15T08:46:32.993Z"
+    },
+    {
+      "title": "南京市高淳区 2026 年 义务教育 阶段学校招生入学工作实施方案",
+      "url": "http://www.njgc.gov.cn/gcqrmzf/202605/t20260509_5837273.html",
+      "publishedAt": "2026-05-09",
+      "publisher": "高淳区教育局",
+      "category": "政策文件 | 科技、教育 | 其他",
+      "keyword": "玄武区 2026 义务教育 施教区划分",
+      "textLength": 9674,
+      "images": [
+        "http://www.njgc.gov.cn/images/1702141021005202882.png",
+        "http://www.njgc.gov.cn/images/1702141021005807925.png",
+        "http://www.njgc.gov.cn/images/1702141021006421184.png",
+        "http://www.njgc.gov.cn/images/1702141021007128049.png",
+        "http://www.njgc.gov.cn/images/1702141021007776510.png",
+        "http://www.njgc.gov.cn/images/1702141021008533663.png",
+        "http://www.njgc.gov.cn/images/1702141021011119088.png",
+        "http://www.njgc.gov.cn/images/1702141030395626774.png"
+      ],
+      "zoneCandidates": [
+        {
+          "schoolName": "全区公办义务教育阶段学校",
+          "scopeText": "按城区（淳溪街道）、古柏街道和其他六个街镇进行划分。淳溪、",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "实验小学",
+          "scopeText": "沿石臼湖南路—石臼湖北路—镇兴路—太安路—芜太路—官溪路—湖滨大道—石臼湖南路所形成的区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "宝塔小学",
+          "scopeText": "沿石臼湖南路—石臼湖北路—芜太路—水阳江路—湖滨大道—石臼湖南路所形成的区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "淳溪中心小学",
+          "scopeText": "沿石臼湖北路—芜太路—太安路—镇兴路—石臼湖北路所形成的区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "新城小学",
+          "scopeText": "沿芜太路—溧芜高速—石固河—凤山路—丹阳湖北路—芜太路所形成的区域，以及芜太路以北的花奔村。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "滨湖小学",
+          "scopeText": "东至芜太路、北至双高路、西至石固河、南至固城湖所形成的区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "汶溪小学",
+          "scopeText": "雅居乐、东方曼园和东方公馆住宅小区。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "淳溪薛城小学",
+          "scopeText": "金澜花园、花奔雅苑、薛城村、临城村、邢丰村和荣复村。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "淳溪长乐小学",
+          "scopeText": "长乐村和杨家村。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "古柏中心小学",
+          "scopeText": "溧芜高速以北的淳溪、古柏街道区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "对应新城小学和薛城小学",
+          "scopeText": "（具体范围为：芜太路以北、溧芜高速以南的碧桂园、中交荣域、大丰景苑、大丰佳苑、中宏万家、万科溪望城、丰和湾、宝龙世家、悦熙台、水映华庭、金澜花园等住宅小区，及芜太路以北的花奔村、薛城村、临城村、邢丰村、荣复村）。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "第二中学",
+          "scopeText": "沿宝塔路—固城湖北路—镇兴路—太安路—芜太路—官溪路—湖滨大道—宝塔路所形成的区域。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "第三中学",
+          "scopeText": "沿宝塔路—固城湖北路—镇兴路—太安路—芜太路—水阳江路—宝塔路所形成的区域",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "汶溪小学",
+          "scopeText": "，以及芜太路以西、双高路以南、双湖南路以东区域内的紫晶美域、滨湖丽景、南塘小区、南塘新村住宅小区和南塘村、河城村。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "对应金陵汇淳学校（小学部）和古柏中心小学",
+          "scopeText": "，以及驼头村。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        },
+        {
+          "schoolName": "古柏街道范围内的义务教育阶段学校施教区是综合考虑区域内学校",
+          "scopeText": "布局、办学规模、学生数量和交通状况等因素进行划定的。为保证淳溪、古柏街道新增住宅小区的适龄儿童少年能按时按序入学，开发商在规划建设时要向区教育局和区招考中心备案，提供小区建设详细情况（包括小区位置、住宅套数、交付期数、交付日期等），以备提前研究、合理安排业主子女入学。",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        }
+      ],
+      "needsManual": false,
+      "extractedAt": "2026-12-15T08:46:33.627Z"
+    },
+    {
+      "title": "玄武区 2026 年小学招生入学工作实施办法",
+      "url": "http://www.xwzf.gov.cn/xwqrmzf/202605/t20260508_5836480.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "玄武区教育局",
+      "category": "公示公告 | 科技、教育 | 公告",
+      "keyword": "玄武区 2026 义务教育 施教区划分",
+      "textLength": 6136,
+      "images": [
+        "http://www.xwzf.gov.cn/images/1712151920223582813.png",
+        "http://www.xwzf.gov.cn/images/sy_footbg.png",
+        "/szfmaterial/IMAGE/wza-20230529.png",
+        "http://www.xwzf.gov.cn/images/1712141803139626195.jpg",
+        "http://www.xwzf.gov.cn/images/1712141803140622754.jpg",
+        "http://www.xwzf.gov.cn/images/1712141803141467838.jpg",
+        "http://www.xwzf.gov.cn/images/1712141803138623109.png",
+        "http://www.xwzf.gov.cn/images/1712141803144541330.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:34.207Z"
+    },
+    {
+      "title": "2026 年 秦淮区 初中招生入学工作实施办法",
+      "url": "http://www.njqh.gov.cn/qhqrmzf/202605/t20260509_5837231.html",
+      "publishedAt": "2026-05-09",
+      "publisher": "秦淮区教育局",
+      "category": "招生招考 | 科技、教育 | 其他",
+      "keyword": "秦淮区 2026 小学施教区",
+      "textLength": 6815,
+      "images": [
+        "http://www.njqh.gov.cn/images/search_btn_20200728.png",
+        "../../images/home_20200811.png",
+        "http://www.njqh.gov.cn/images/sgawb_20200729.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:34.817Z"
+    },
+    {
+      "title": "2026 年 建邺区 义务教育招生入学15问",
+      "url": "https://www.njjy.gov.cn/cszwgk/zdgk/202605/t20260508_5836416.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "建邺区教育局",
+      "category": "政策文件 | 科技、教育 | 公告",
+      "keyword": "建邺区 2026 初中施教区",
+      "textLength": 5367,
+      "images": [
+        "/images/1804111443072645071.jpg",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png",
+        "/images/1802061003251049130.png",
+        "/images/new2018.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:35.443Z"
+    },
+    {
+      "title": "南京市 栖霞区 2026 年 小学 招生入学工作实施办法",
+      "url": "https://www.njqxq.gov.cn/qxqrmzf/202605/t20260508_5836385.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "栖霞区教育局",
+      "category": "政策文件 | 科技、教育 | 其他",
+      "keyword": "栖霞区 2026 小学施教区",
+      "textLength": 6481,
+      "images": [
+        "/material/img/zwfw_wdqx.jpg",
+        "/images/header-bg.png",
+        "/material/head-20251122.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [
+        {
+          "schoolName": "学生一旦被民办小学",
+          "scopeText": "电脑派中，需在规定的截止时间前在平台确认，完成 后续 相关手续。如被 2 所学校同时派中，则需明确选择其中 1 所学校。逾期未 在平台 确认的，视为放弃。双胞胎（多胞胎）子女参加电脑派位时，家长可自愿申请 “双胞胎（多胞胎）绑定”电脑派位。若绑定电脑派位，双胞胎（多胞胎）将作为一个号，同时派中或同时不派中；若家长不申请，双胞胎（多胞胎）子女将与其他普通学生一样，可分别参加电脑派位。 被 电脑派位 派中后选择放弃 , 由区教育局统筹安排入学。 电脑派位录取确认、民办录取确认、特定类型录取确认后",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        }
+      ],
+      "needsManual": false,
+      "extractedAt": "2026-12-15T08:46:36.156Z"
+    },
+    {
+      "title": "南京市 栖霞区 2026 年 小学 招生入学工作实施办法",
+      "url": "https://www.njqxq.gov.cn/qxqrmzf/202605/t20260508_5836389.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "栖霞区教育局",
+      "category": "随迁子女入学 | 科技、教育 | 公告",
+      "keyword": "栖霞区 2026 小学施教区",
+      "textLength": 6483,
+      "images": [
+        "/material/img/zwfw_wdqx.jpg",
+        "/images/header-bg.png",
+        "/material/head-20251122.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [
+        {
+          "schoolName": "学生一旦被民办小学",
+          "scopeText": "电脑派中，需在规定的截止时间前在平台确认，完成 后续 相关手续。如被 2 所学校同时派中，则需明确选择其中 1 所学校。逾期未 在平台 确认的，视为放弃。双胞胎（多胞胎）子女参加电脑派位时，家长可自愿申请 “双胞胎（多胞胎）绑定”电脑派位。若绑定电脑派位，双胞胎（多胞胎）将作为一个号，同时派中或同时不派中；若家长不申请，双胞胎（多胞胎）子女将与其他普通学生一样，可分别参加电脑派位。 被 电脑派位 派中后选择放弃 , 由区教育局统筹安排入学。 电脑派位录取确认、民办录取确认、特定类型录取确认后",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        }
+      ],
+      "needsManual": false,
+      "extractedAt": "2026-12-15T08:46:36.867Z"
+    },
+    {
+      "title": "南京市 栖霞区 2026 年 小学 招生入学工作实施办法",
+      "url": "https://www.njqxq.gov.cn/qxqrmzf/202605/t20260508_5836394.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "栖霞区教育局",
+      "category": "义务教育学区划分 | 科技、教育 | 公告",
+      "keyword": "栖霞区 2026 小学施教区",
+      "textLength": 6485,
+      "images": [
+        "/material/img/zwfw_wdqx.jpg",
+        "/images/header-bg.png",
+        "/material/head-20251122.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [
+        {
+          "schoolName": "学生一旦被民办小学",
+          "scopeText": "电脑派中，需在规定的截止时间前在平台确认，完成 后续 相关手续。如被 2 所学校同时派中，则需明确选择其中 1 所学校。逾期未 在平台 确认的，视为放弃。双胞胎（多胞胎）子女参加电脑派位时，家长可自愿申请 “双胞胎（多胞胎）绑定”电脑派位。若绑定电脑派位，双胞胎（多胞胎）将作为一个号，同时派中或同时不派中；若家长不申请，双胞胎（多胞胎）子女将与其他普通学生一样，可分别参加电脑派位。 被 电脑派位 派中后选择放弃 , 由区教育局统筹安排入学。 电脑派位录取确认、民办录取确认、特定类型录取确认后",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        }
+      ],
+      "needsManual": false,
+      "extractedAt": "2026-12-15T08:46:37.476Z"
+    },
+    {
+      "title": "南京市 栖霞区 2026 年 小学 招生入学工作实施办法",
+      "url": "https://www.njqxq.gov.cn/qxqrmzf/202605/t20260508_5836392.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "栖霞区教育局",
+      "category": "招生招考 | 科技、教育 | 公告",
+      "keyword": "栖霞区 2026 小学施教区",
+      "textLength": 6481,
+      "images": [
+        "/material/img/zwfw_wdqx.jpg",
+        "/images/header-bg.png",
+        "/material/head-20251122.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [
+        {
+          "schoolName": "学生一旦被民办小学",
+          "scopeText": "电脑派中，需在规定的截止时间前在平台确认，完成 后续 相关手续。如被 2 所学校同时派中，则需明确选择其中 1 所学校。逾期未 在平台 确认的，视为放弃。双胞胎（多胞胎）子女参加电脑派位时，家长可自愿申请 “双胞胎（多胞胎）绑定”电脑派位。若绑定电脑派位，双胞胎（多胞胎）将作为一个号，同时派中或同时不派中；若家长不申请，双胞胎（多胞胎）子女将与其他普通学生一样，可分别参加电脑派位。 被 电脑派位 派中后选择放弃 , 由区教育局统筹安排入学。 电脑派位录取确认、民办录取确认、特定类型录取确认后",
+          "confidence": "candidate",
+          "note": "启发式提取，需人工核对公告原文"
+        }
+      ],
+      "needsManual": false,
+      "extractedAt": "2026-12-15T08:46:38.091Z"
+    },
+    {
+      "title": "南京市 栖霞区 2026 年 初中 招生入学工作实施办法",
+      "url": "https://www.njqxq.gov.cn/qxqrmzf/202605/t20260508_5836398.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "栖霞区教育局",
+      "category": "政策文件 | 科技、教育 | 公告",
+      "keyword": "栖霞区 2026 初中施教区",
+      "textLength": 6845,
+      "images": [
+        "/material/img/zwfw_wdqx.jpg",
+        "/images/header-bg.png",
+        "/material/head-20251122.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:38.675Z"
+    },
+    {
+      "title": "南京市 栖霞区 2026 年 初中 招生入学工作实施办法",
+      "url": "https://www.njqxq.gov.cn/qxqrmzf/202605/t20260508_5836415.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "栖霞区教育局",
+      "category": "义务教育学区划分 | 科技、教育 | 公告",
+      "keyword": "栖霞区 2026 初中施教区",
+      "textLength": 6855,
+      "images": [
+        "/material/img/zwfw_wdqx.jpg",
+        "/images/header-bg.png",
+        "/material/head-20251122.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:39.255Z"
+    },
+    {
+      "title": "南京市 栖霞区 2026 年 初中 招生入学工作实施办法",
+      "url": "https://www.njqxq.gov.cn/qxqrmzf/202605/t20260508_5836407.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "栖霞区教育局",
+      "category": "随迁子女入学 | 科技、教育 | 公告",
+      "keyword": "栖霞区 2026 初中施教区",
+      "textLength": 6853,
+      "images": [
+        "/material/img/zwfw_wdqx.jpg",
+        "/images/header-bg.png",
+        "/material/head-20251122.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:39.894Z"
+    },
+    {
+      "title": "南京市 栖霞区 2026 年 初中 招生入学工作实施办法",
+      "url": "https://www.njqxq.gov.cn/qxqrmzf/202605/t20260508_5836411.html",
+      "publishedAt": "2026-05-08",
+      "publisher": "栖霞区教育局",
+      "category": "招生招考 | 科技、教育 | 公告",
+      "keyword": "栖霞区 2026 初中施教区",
+      "textLength": 6851,
+      "images": [
+        "/material/img/zwfw_wdqx.jpg",
+        "/images/header-bg.png",
+        "/material/head-20251122.png",
+        "https://www.nanjing.gov.cn/material/IMAGE/wza-20230529.png"
+      ],
+      "zoneCandidates": [],
+      "needsManual": true,
+      "extractedAt": "2026-12-15T08:46:40.549Z"
+    }
+  ]
+}

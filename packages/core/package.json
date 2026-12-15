@@ -1,0 +1,23 @@
+{
+  "name": "@xuequ-scope/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "学区房决策的核心能力：评分、加权、查询、质量判定、CSV 转换与数据校验。纯函数，无 Node/DOM/网络依赖，可在浏览器、Node、Edge Runtime 中直接使用。",
+  "exports": {
+    ".": "./src/index.js",
+    "./scoring": "./src/scoring.js",
+    "./query": "./src/query.js",
+    "./quality": "./src/quality.js",
+    "./csv": "./src/csv.js",
+    "./validate": "./src/validate.js"
+  },
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false
+}

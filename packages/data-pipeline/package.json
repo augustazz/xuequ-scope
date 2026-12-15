@@ -1,0 +1,19 @@
+{
+  "name": "@xuequ-scope/data-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "数据管道：抓公开数据（政府公告、挂牌）、解析施教区附件、校验数据、构建静态快照。绑定 Node 与 Python 运行时。",
+  "dependencies": {
+    "@xuequ-scope/core": "workspace:*"
+  },
+  "scripts": {
+    "snapshot": "node scripts/build-snapshot.js",
+    "validate": "node scripts/update-data.js validate",
+    "demo": "node scripts/demo.js"
+  },
+  "files": ["src", "scripts"],
+  "engines": {
+    "node": ">=20"
+  }
+}

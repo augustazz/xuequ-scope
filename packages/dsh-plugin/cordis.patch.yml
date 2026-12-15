@@ -1,0 +1,4 @@
+- insert:
+    - id: school-district
+      name: 'dsh-school-district'
+      config: {}

@@ -1,0 +1,190 @@
+{
+  "cityId": "nanjing",
+  "city": "南京",
+  "province": "江苏",
+  "dataset": "data/nanjing-2026",
+  "year": 2026,
+  "updatedAt": "2026-12-15",
+  "note": "南京的公开数据渠道清单。每条渠道都记录验证状态与实测结果；脚本只使用 status=verified 的渠道，其余在报告里标为跳过。新增城市时复制本文件并改 cityId、district 与各渠道 URL。",
+  "districts": [
+    "玄武区",
+    "秦淮区",
+    "建邺区",
+    "鼓楼区",
+    "浦口区",
+    "栖霞区",
+    "雨花台区",
+    "江宁区",
+    "六合区",
+    "溧水区",
+    "高淳区",
+    "江北新区"
+  ],
+  "coreDistricts": [
+    "鼓楼区",
+    "玄武区",
+    "秦淮区",
+    "建邺区",
+    "雨花台区",
+    "栖霞区"
+  ],
+  "channels": [
+    {
+      "id": "nj-gov-notice-search",
+      "dataset": "zones",
+      "stage": "公告发现",
+      "kind": "notice-index",
+      "label": "南京市政府站内搜索（区教育局公告）",
+      "status": "verified",
+      "verifiedAt": "2026-12-15",
+      "sourceGrade": "official",
+      "operator": "南京市人民政府",
+      "endpoint": "https://www.nanjing.gov.cn/igs/front/search.jhtml",
+      "configUrl": "https://www.nanjing.gov.cn/site/zgnj/_searchConfig.js",
+      "params": {
+        "siteId": 10,
+        "pageNum": 1,
+        "pageSize": 8
+      },
+      "auth": "anonymous",
+      "rateLimitMs": 350,
+      "fields": [
+        "title",
+        "url",
+        "publishedAt",
+        "publisher",
+        "category"
+      ],
+      "returns": "2026 年各区教育局的施教区/招生公告候选列表",
+      "measured": "26 条公告，覆盖 9 个发布单位，0 失败",
+      "note": "code 参数来自 _searchConfig.js 的 code 字段，每次运行动态读取，不写死。",
+      "keywords": [
+        "{district} {year} 小学施教区",
+        "{district} {year} 初中施教区",
+        "{district} {year} 义务教育 施教区划分"
+      ]
+    },
+    {
+      "id": "nj-zone-notice-pages",
+      "dataset": "zones",
+      "stage": "公告正文",
+      "kind": "notice-page",
+      "label": "各区教育局施教区公告正文",
+      "status": "verified",
+      "verifiedAt": "2026-12-15",
+      "sourceGrade": "official",
+      "operator": "各区政府 / 区教育局",
+      "auth": "anonymous",
+      "rateLimitMs": 500,
+      "fields": [
+        "text",
+        "images"
+      ],
+      "returns": "公告正文文本与正文图片；正文为图片的公告标 needsManual",
+      "measured": "26 条全部可抓取；8 条抽出 38 个学校→范围候选，18 条需人工",
+      "note": "正文提取只产出候选（confidence=candidate），必须人工核对后写入 zones.json。"
+    },
+    {
+      "id": "nj-school-directory",
+      "dataset": "schools",
+      "stage": "学校名录",
+      "kind": "school-directory",
+      "label": "区教育局义务教育学校名录",
+      "status": "verified",
+      "verifiedAt": "2026-12-15",
+      "sourceGrade": "official",
+      "operator": "各区教育局",
+      "auth": "anonymous",
+      "rateLimitMs": 500,
+      "fields": [
+        "name",
+        "address",
+        "schoolType",
+        "district",
+        "phone"
+      ],
+      "returns": "学校名称、地址、办学类型（公办/民办 + 小学/初中/九年一贯制）",
+      "measured": "玄武区 2026 名录 28+ 条、秦淮区 2024 名录可解析；各区逐年发布",
+      "note": "名录给性质与地址，不给评分。评分维度仍需人工/其他公开信息补充。",
+      "queries": [
+        "{district} {year} 义务教育学校名录",
+        "{district} 义务教育学校名录"
+      ],
+      "endpoint": "https://www.nanjing.gov.cn/igs/front/search.jhtml",
+      "configUrl": "https://www.nanjing.gov.cn/site/zgnj/_searchConfig.js",
+      "params": {
+        "siteId": 10,
+        "pageSize": 6
+      }
+    },
+    {
+      "id": "njhouse-stock-listings",
+      "dataset": "prices",
+      "stage": "挂牌价（辅助）",
+      "kind": "listing-browse",
+      "label": "南京网上房地产 · 二手房挂牌",
+      "status": "verified",
+      "verifiedAt": "2026-12-15",
+      "sourceGrade": "official",
+      "operator": "南京市房地产市场交易中心",
+      "endpoint": "https://njzl.njhouse.com.cn",
+      "pathTemplate": "/stock/houselist/{query}",
+      "auth": "anonymous",
+      "rateLimitMs": 800,
+      "fields": [
+        "communityName",
+        "listingPriceWan",
+        "areaSqm",
+        "layout",
+        "district",
+        "url"
+      ],
+      "priceKind": "listing",
+      "returns": "公开挂牌房源：小区名、挂牌总价、面积、户型、所在区、详情链接",
+      "measured": "240 条挂牌 / 6 个区 / 每区 2 页；聚合 221 个小区，0 失败",
+      "note": "挂牌价不是成交价，只写 sources/listing-snapshots.json，不覆盖 prices.json。区域编号从页面筛选器读取。",
+      "pagesPerDistrict": 2
+    },
+    {
+      "id": "nj-deal-prices",
+      "dataset": "prices",
+      "stage": "成交价",
+      "kind": "manual-import",
+      "label": "二手房成交价（人工核对导入）",
+      "status": "no-public-api",
+      "verifiedAt": "2026-12-15",
+      "sourceGrade": "public",
+      "operator": "无公开接口",
+      "auth": "n/a",
+      "fields": [
+        "communityId",
+        "month",
+        "medianTotalPriceWan",
+        "medianUnitPriceYuan",
+        "sampleCount"
+      ],
+      "returns": "小区月度成交中位总价/单价与样本量",
+      "measured": "无可用公开接口：贝壳/链家/安居客均有登录墙或验证码",
+      "note": "用 templates/prices.csv 人工整理后跑 import-deals；这是正式评分使用的价格。"
+    },
+    {
+      "id": "nj-admission-policy",
+      "dataset": "policy",
+      "stage": "招生政策",
+      "kind": "reference",
+      "label": "南京市义务教育招生政策问答",
+      "status": "verified",
+      "verifiedAt": "2026-12-15",
+      "sourceGrade": "official",
+      "operator": "南京市教育局",
+      "endpoint": "https://edu.nanjing.gov.cn/njsjyj/202604/t20260429_5832026.html",
+      "auth": "anonymous",
+      "fields": [
+        "rule"
+      ],
+      "returns": "入学条件（户籍/实际居住/产权证一致）、民办摇号、施教区公布时间",
+      "measured": "可抓取；正文含入学规则",
+      "note": "规则依据，不产出结构化数据；改动时人工更新 README 与提示文案。"
+    }
+  ]
+}
