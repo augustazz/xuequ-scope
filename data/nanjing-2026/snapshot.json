@@ -41,7 +41,7 @@
     "kind": "static-snapshot",
     "note": "初次跑出的静态榜单快照。页面读取本文件；预算/权重/α 在本地重新加权，不改变此处的学校分与归一化基准。",
     "refYear": 2026,
-    "builtAt": "2026-12-15T09:44:38.541Z",
+    "builtAt": "2026-12-15T09:53:00.894Z",
     "defaultWeights": {
       "totalPrice": 45,
       "comfort": 20,
