@@ -12,13 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import {
-  DEFAULT_HOUSING_WEIGHTS,
-  DEFAULT_SCHOOL_DIMENSIONS,
-  scoreSchool,
-} from '@xuequ-scope/core';
-import { housingCandidatesForSchool, latestPricesByCommunity } from '@xuequ-scope/core';
-import { computeDataQuality } from '@xuequ-scope/core';
+import { computeDataQuality, latestPricesByCommunity } from '../../core/src/index.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 const dataDir = path.join(root, 'data', 'nanjing-2026');
@@ -32,10 +26,7 @@ const dataset = {
   prices: read('prices.json'),
 };
 
-const REF_YEAR = 2026;
-
 const schools = dataset.schools.map((school) => {
-  const score = scoreSchool(school, { dimensions: DEFAULT_SCHOOL_DIMENSIONS });
   return {
     id: school.id,
     name: school.name,
@@ -46,13 +37,7 @@ const schools = dataset.schools.map((school) => {
     hasAttendanceZone: school.hasAttendanceZone,
     admissionMethod: school.admissionMethod,
     foundedYear: school.foundedYear ?? null,
-    reputationTag: school.reputationTag ?? null,
-    score: {
-      total: score.total,
-      coverage: score.coverage,
-      dims: score.dims,
-      missing: score.missing,
-    },
+    tags: school.tags ?? [],
     source: school.source,
     sourceGrade: school.sourceGrade,
   };
@@ -67,14 +52,16 @@ const communities = dataset.communities.map((community) => {
     name: community.name,
     district: community.district,
     address: community.address,
+    source: community.source ?? null,
+    sourceGrade: community.sourceGrade ?? null,
     buildYear: community.buildYear ?? null,
-    buildingAge: Number.isFinite(community.buildYear) ? REF_YEAR - community.buildYear : null,
+    buildYear: community.buildYear ?? null,
     plotRatio: community.plotRatio ?? null,
     greenRate: community.greenRate ?? null,
     propertyFee: community.propertyFee ?? null,
     parkingRatio: community.parkingRatio ?? null,
     elevator: community.elevator ?? null,
-    amenityScore: community.amenityScore ?? null,
+    tags: community.tags ?? [],
     price: price
       ? {
           month: price.month,
@@ -84,6 +71,7 @@ const communities = dataset.communities.map((community) => {
           priceKind: price.priceKind ?? 'deal',
           sourceGrade: price.sourceGrade ?? 'public',
           capturedAt: price.capturedAt ?? null,
+          source: price.source ?? null,
         }
       : null,
   };
@@ -99,65 +87,17 @@ const zones = dataset.zones.map((zone) => ({
   publishedAt: zone.publishedAt ?? null,
   communities: zone.communities ?? [],
 }));
+schools.sort((a, b) => a.district.localeCompare(b.district, 'zh-CN') || a.name.localeCompare(b.name, 'zh-CN'));
 
-// 用默认权重预跑一次，把"初次结果"固化进快照，便于页面首屏直接展示。
-const housingBySchool = {};
-for (const school of dataset.schools) {
-  if (!school.hasAttendanceZone) continue;
-  const result = housingCandidatesForSchool(dataset, school.id, {
-    weights: DEFAULT_HOUSING_WEIGHTS,
-    refYear: REF_YEAR,
-  });
-  if (result.error) continue;
-  housingBySchool[school.id] = {
-    zoneId: result.zone?.id ?? null,
-    zoneScopeText: result.zone?.scopeText ?? null,
-    zoneSource: result.zone?.source ?? null,
-    zoneVerified: Boolean(result.zone?.verified),
-    warnings: result.warnings ?? [],
-    rows: result.candidates.map((candidate) => ({
-      communityId: candidate.community.id,
-      // 保留每个维度原始值与分数，前端调权重时只做加权，不再依赖后端
-      dims: Object.fromEntries(
-        Object.entries(candidate.dims).map(([key, dim]) => [
-          key,
-          { label: dim.label, raw: dim.raw ?? null, score: dim.score ?? null, weight: dim.weight ?? null },
-        ]),
-      ),
-      comfortBreakdown: candidate.dims.comfort?.breakdown ?? {},
-      total: candidate.total,
-      coverage: candidate.coverage ?? null,
-      coreComplete: candidate.coreComplete ?? null,
-      coreCoverage: candidate.coreCoverage ?? null,
-      missing: candidate.missing ?? [],
-      confidence: candidate.confidence,
-      zoneConfidence: candidate.zoneConfidence ?? 'low',
-    })),
-  };
-}
-
-// 排序：有评分按评分降序；无评分按"该施教区已对上小区数"降序，不用 0 分造假
-schools.sort((a, b) => {
-  const at = a.score.total;
-  const bt = b.score.total;
-  if (at !== null && bt !== null) return bt - at;
-  if (at !== null) return -1;
-  if (bt !== null) return 1;
-  const ac = housingBySchool[a.id]?.rows?.length ?? 0;
-  const bc = housingBySchool[b.id]?.rows?.length ?? 0;
-  return bc - ac;
-});
+const tagCatalog = read('tag-catalog.json');
+const tagValues = read('tag-values.json');
 
 const snapshot = {
   metadata: {
     ...dataset.metadata,
     kind: 'static-snapshot',
-    note: '初次跑出的静态榜单快照。页面读取本文件；预算/权重/α 在本地重新加权，不改变此处的学校分与归一化基准。',
-    refYear: REF_YEAR,
+    note: '学校档案、年度施教区和关联小区的公开信息快照；标签值保留来源证据。',
     builtAt: new Date().toISOString(),
-    defaultWeights: DEFAULT_HOUSING_WEIGHTS,
-    defaultAlpha: 0.5,
-    schoolDimensions: DEFAULT_SCHOOL_DIMENSIONS,
     dataQuality: computeDataQuality({
       schools: dataset.schools,
       communities: dataset.communities,
@@ -168,7 +108,8 @@ const snapshot = {
   schools,
   zones,
   communities,
-  housingBySchool,
+  tagCatalog,
+  tagValues,
 };
 
 const snapshotText = `${JSON.stringify(snapshot, null, 2)}\n`;
@@ -192,8 +133,4 @@ console.log('快照已写入 data/nanjing-2026/snapshot.json');
 
 console.log('学校', schools.length, '施教区', zones.length, '小区', communities.length);
 console.log('数据质量', snapshot.metadata.dataQuality.status, '|', snapshot.metadata.dataQuality.reasons.join('；') || '无');
-console.log('有学区房候选的学校', Object.keys(housingBySchool).length);
-for (const [schoolId, block] of Object.entries(housingBySchool)) {
-  const school = schools.find((item) => item.id === schoolId);
-  console.log(` - ${school.name}: ${block.rows.length} 个小区，最高分 ${block.rows[0]?.total ?? '—'}`);
-}
+console.log('标签词典', tagCatalog.length, '项；已维护标签值', tagValues.length, '条');

@@ -7,12 +7,11 @@
   - 价格沿用 sources/listing-snapshots.json（南京网上房地产公开挂牌）。
 
 原则：
-  1. 只纳入**有官方施教区来源**的学校：建邺区（公办小学施教区一览表 docx）、
-     栖霞区（公办小学施教区范围 doc）、秦淮区（初中招生办法正文表格）。
+  1. 只纳入**有官方施教区来源**的学校；浦口区与江北新区保留官方融合发布口径。
   2. 施教区范围的原文写进 scopeText，并带 planUrl + publishedAt；
      verified 仅在"范围里能对上真实小区"时置 true，否则保持 false 并在 note 说明。
   3. 小区只用南京网上房地产公开挂牌里真实存在的小区，名称与所在区一致。
-  4. 没有来源的区（鼓楼/玄武/雨花台）不伪造数据，直接不纳入。
+  4. 没有来源的学校和区域不伪造数据，直接不纳入。
 
 用法：python3 tools/promote_real.py [--year 2026]
 """
@@ -31,7 +30,8 @@ DATA_DIR = os.path.join(ROOT, "data", "nanjing-2026")
 SOURCES_DIR = os.path.join(DATA_DIR, "sources")
 
 # 这些区的施教区有官方来源，可以纳入
-SUPPORTED_DISTRICTS = ("建邺区", "栖霞区", "秦淮区")
+SUPPORTED_DISTRICTS = ("鼓楼区", "玄武区", "秦淮区", "建邺区", "雨花台区", "栖霞区", "浦口区", "江北新区", "江北新区（浦口区）")
+TARGET_DISTRICTS = ("鼓楼区", "玄武区", "秦淮区", "建邺区", "雨花台区", "栖霞区", "浦口区", "江北新区")
 # 学校名里不属于校名的前缀噪声
 NOISE = re.compile(r"^(西片|东片|中片)[:：]")
 
@@ -117,7 +117,9 @@ def pick_communities(scope_text: str, district: str, communities: list[dict]) ->
     scope_norm = normalize_place(scope)
     hits = []
     for community in communities:
-        if community["district"] != district:
+        if community["district"] != district and not (
+            district == "江北新区（浦口区）" and community["district"] in ("浦口区", "江北新区")
+        ):
             continue
         name = re.sub(r"[\s\u3000]+", "", community["name"])
         if len(name) < 2:
@@ -137,6 +139,25 @@ def main():
     args = parser.parse_args()
 
     zones_src = load_source("zone-attachments.json")
+    yuhua_source_path = os.path.join(SOURCES_DIR, "yuhua-2026-primary-zones.json")
+    if os.path.exists(yuhua_source_path):
+        with open(yuhua_source_path, encoding="utf-8") as handle:
+            yuhua_source = json.load(handle)
+        if yuhua_source.get("reviewed") and yuhua_source.get("pairs"):
+            zones_src["districts"].append(
+                {
+                    "district": "雨花台区",
+                    "status": "parsed",
+                    "attachments": [
+                        {
+                            "url": yuhua_source["sourceUrl"],
+                            "label": yuhua_source["sourceTitle"],
+                            "publishedAt": yuhua_source.get("publishedAt"),
+                            "pairs": yuhua_source["pairs"],
+                        }
+                    ],
+                }
+            )
     listings = load_source("listing-snapshots.json")
     old_prices = load("prices.json")
     metadata = load("metadata.json")
@@ -145,7 +166,7 @@ def main():
     communities = []
     price_for = {}
     for item in listings["communities"]:
-        if item["district"] not in SUPPORTED_DISTRICTS:
+        if item["district"] not in TARGET_DISTRICTS:
             continue
         cid = f"njc-{item['district']}-{re.sub(r'[^0-9A-Za-z\u4e00-\u9fa5]', '', item['communityName'])[:18]}"
         communities.append(
@@ -243,11 +264,9 @@ def main():
                             "hasAttendanceZone": True,
                             "admissionMethod": "施教区登记入学",
                             "foundedYear": None,
-                            "dimensionScores": {},
                             "source": f"官方施教区文件：{attachment['label']}",
                             "sourceGrade": "official",
                             "verifiedAt": (attachment.get("publishedAt") or "")[:10] or None,
-                            "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）",
                         **({"nameNeedsReview": True, "nameReviewNote": "表格合并单元格导致校名可能粘连多所学校，需人工确认"} if looks_merged(name) else {}),
                         }
                     )
@@ -276,15 +295,14 @@ def main():
     matchable_zones = sum(1 for z in zones if z.get("communityMatch"))
     next_metadata = {
         **metadata,
+        "targetDistricts": list(TARGET_DISTRICTS),
         "status": "official-zones" if verified_zones == len(zones) and zones else "partial",
         "generatedAt": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
         "districts": sorted(covered_districts),
         "disclaimer": (
-            "学校与施教区来自区教育局官方招生文件（建邺区公办小学施教区一览表、"
-            "栖霞区公办小学施教区范围、秦淮区初中招生办法正文表格）；"
+            "学校与施教区来自各区官方招生文件；浦口区与江北新区按2026年融合招生方案口径记录；"
             "小区与挂牌价来自南京网上房地产公开挂牌（挂牌价不是成交价）；"
-            "舒适度子项无公开来源，留空不编造；学校评分维度暂无公开依据，未参与排名。"
-            "本产品不是官方排名，不能作为购房依据。"
+            "未取得的学校/小区资料留空，不合成推荐指数或综合分。"
         ),
         "zoneMatchable": matchable_zones,
         "dataSources": [

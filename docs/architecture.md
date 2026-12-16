@@ -1,6 +1,8 @@
 # 架构设计（xuequ-scope）
 
-> 目标：把**核心能力**（评分/查询/质量判定）与**平台绑定**（DSH 插件、静态站点、Node/Python 抓取）
+> 本文描述目标方案：学校信息聚合、施教区关联、小区原始数据与标签浏览。当前原型仍含学校/小区评分实现，属于待迁移的旧功能。
+
+> 目标：把**核心能力**（学校/小区查询、施教区关联、标签读取、数据质量判定）与**平台绑定**（DSH 插件、静态站点、Node/Python 抓取）
 > 拆开，使同一套核心能发布到 GitHub Pages 或其他平台，而不用改业务逻辑。
 
 ## 1. 分层
@@ -15,12 +17,12 @@
 ┌─────────────────────────────────────────────────────────────┐
 │ 核心层（纯函数，零依赖，可移植）                               │
 │  packages/core/src                                            │
-│    scoring.js   归一化/加权/舒适度/置信度/排序                  │
-│    query.js     学校筛选、施教区查找、候选评分                  │
+│    scoring.js   旧原型的小区参考评分（目标方案不调用）            │
+│    query.js     学校筛选、施教区查找、关联小区                   │
 │    quality.js   数据质量判定（demo/partial/verified）           │
 │    csv.js       CSV ↔ 数据集                                   │
 │    validate.js  引用完整性、字段范围、来源标注                  │
-│    snapshot.js  快照读取与本地重算（筛选、权重、预算、联合分）    │
+│    snapshot.js  快照读取、查询与筛选                             │
 └─────────────────────────────────────────────────────────────┘
                      ↑ 产出快照
 ┌─────────────────────────────────────────────────────────────┐
@@ -75,21 +77,18 @@
     "status": "official-zones",
     "dataQuality": { "status": "verified", "reasons": [] }
   },
-  "schools": [{ "id","name","level","type","district","score": { "total","dims" } }],
+  "schools": [{ "id","name","level","type","district","address","source","tags": ["tag-record-id"] }],
   "zones":   [{ "id","schoolId","year","scopeText","source","publishedAt","verified","communities" }],
-  "communities": [{ "id","name","district","price": { "medianTotalPriceWan","medianUnitPriceYuan","priceKind" } }],
-  "housingBySchool": {
-    "<schoolId>": {
-      "zoneScopeText": "...",
-      "zoneSource": "https://...",
-      "rows": [{ "communityId","dims": { "totalPrice","unitPrice","comfort" },"total","coverage" }]
-    }
-  }
+  "communities": [{ "id","name","district","attributes": {},"prices": [],"tags": ["tag-record-id"] }],
+  "tagDefinitions": [{ "id","appliesTo","category","valueType","unit","allowedValues" }],
+  "tagRecords": [{ "id","entityType","entityId","tagId","value","period","source","sourceType","reviewStatus","publicationStatus","updatedAt","sampleCount" }]
 }
 ```
 
 快照同步由 `packages/data-pipeline/scripts/build-snapshot.js` 负责；它的 `TARGETS`
 列出各适配层的数据副本路径，新增平台只需往列表里加一行。
+
+学校、小区、施教区和价格是结构化主数据；标签通过 `entityType + entityId + tagId` 关联，不复制主数据。施教区记录中的小区 ID 是学校与小区关系的唯一来源，不再维护 `housingBySchool` 评分副本。标签字典使用受控 ID 与值类型；每条标签值带来源、时间、核验状态和发布状态，问卷类附样本和方法。
 
 ### 2.3 已知重复（有意保留）
 
@@ -101,12 +100,12 @@ client 模块表里的包，核心包没有 client bundle，直接 `require('@xu
 
 ## 4. 平台适配层怎么写
 
-适配层只做两件事：**取快照**、**渲染**；评分一律调用核心。
+适配层只做两件事：**取快照**、**渲染**；筛选与施教区关联调用核心查询函数。
 
 - DSH 插件：`lib/index.js` 提供一条只读路由 + 一个 Agent tool；`lib/client.js` 用
   `require('@xuequ-scope/core')` 拿评分函数，不重复实现权重逻辑。
 - 静态站点：`app.js` 只 import `./core/snapshot.js`（构建时由 `build.mjs` 从 `packages/core/src` 拷贝），
-  `fetch('./data/snapshot.json')`；筛选、权重重算、预算过滤、联合分、质量判定全部调用核心，页面只做状态与 DOM。
+  `fetch('./data/snapshot.json')`；学校筛选、施教区关联、小区过滤、标签展示和质量判定调用核心，页面只做状态与 DOM。目标方案不计算学校或小区综合分。
   `apps/web-public/scripts/build.mjs` 把页面 + core 源码 + 快照拷进 `dist/web-public/`，
   由 `.github/workflows/pages.yml` 在 push main 后测试并发布为 GitHub Pages。
 

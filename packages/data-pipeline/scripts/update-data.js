@@ -30,8 +30,7 @@ import {
   searchNotices,
   extractZoneCandidates,
 } from '../src/sources.js'
-import { validateDataset } from '@xuequ-scope/core'
-import { parseCsv, pricesFromCsv } from '@xuequ-scope/core'
+import { parseCsv, pricesFromCsv, validateDataset } from '../../core/src/index.js'
 import { listCities, loadCity, channelsFor, expandKeyword, channelReport } from '../src/city-config.js'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');

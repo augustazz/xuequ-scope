@@ -1,0 +1,18 @@
+{
+  "city": "南京",
+  "district": "雨花台区",
+  "year": 2026,
+  "level": "primary",
+  "status": "needs-manual-transcription",
+  "sourceGrade": "official",
+  "sourceUrl": "https://www.njyh.gov.cn/yhtqrmzf/202605/t20260509_5836616.html",
+  "publishedAt": "2026-05-09",
+  "sourceTitle": "雨花台区2026年小学施教区划分一览表",
+  "imageUrl": "https://www.njyh.gov.cn/yhtqrmzf/202605/W020260509300164927886.jpg",
+  "imagePath": ".cache/yuhua-2026-zones/W020260509300164927886.jpg",
+  "imageLabel": "雨花台区2026年小学施教区划分一览表.jpg",
+  "imageBytes": 1047590,
+  "pairs": [],
+  "reviewed": false,
+  "note": "官方公告以图片发布。请人工核对并转录学校与施教区原文后再并入正式数据；本采集器不对图片内容猜测。"
+}

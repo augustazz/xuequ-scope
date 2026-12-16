@@ -3,76 +3,57 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>学区房决策助手 · xuequ-scope</title>
-  <meta name="description" content="用公开数据比较学校与学区房：学校性质、施教区范围、总价/单价/舒适度加权评分，权重可调。不是官方排名。" />
+  <title>南京学校信息聚合平台 · xuequ-scope</title>
+  <meta name="description" content="聚合南京学校档案、年度施教区、关联小区信息和有来源的标签。" />
   <meta name="theme-color" content="#fafafa" />
-  <meta property="og:title" content="南京学区房决策助手 · xuequ-scope" />
-  <meta property="og:description" content="公开数据比较学校与学区房：施教区范围、挂牌价、可调权重评分。非官方排名，不能作为购房依据。" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-<main>
-  <header>
-    <div class="titlerow">
-      <h1 id="title">学区房决策助手</h1>
-      <span class="badge" id="qualityBadge" data-quality="demo">加载中</span>
-    </div>
-    <p class="sub" id="subtitle">数据来自官方施教区文件与公开挂牌；<strong>不是官方排名</strong>，挂牌价不是成交价。评分权重可调，总分即时变化。</p>
-    <p class="warn" id="qualityReasons" hidden></p>
-  </header>
-
-  <section class="controls" aria-label="筛选与权重">
-    <div class="field">
-      <span>学段</span>
-      <div class="seg" role="group" aria-label="学段">
-        <button type="button" id="levelPrimary" data-level="primary" aria-pressed="true">小学</button>
-        <button type="button" id="levelJunior" data-level="junior" aria-pressed="false">初中</button>
-      </div>
-    </div>
-    <div class="field">
-      <label for="district">所在区</label>
-      <select id="district"></select>
-    </div>
-    <div class="field">
-      <label for="search">搜索学校</label>
-      <input id="search" type="search" placeholder="输入校名关键字" autocomplete="off" />
-    </div>
-    <div class="field">
-      <label for="budget">预算上限（万元，留空 = 不限）</label>
-      <input id="budget" type="number" min="0" step="10" inputmode="numeric" placeholder="如 300" />
-    </div>
-    <label class="field">
-      <span>总价权重 · <strong id="wTotalVal">45</strong></span>
-      <input id="wTotal" type="range" min="0" max="100" step="5" value="45" />
-    </label>
-    <label class="field">
-      <span>单价权重 · <strong id="wUnitVal">35</strong></span>
-      <input id="wUnit" type="range" min="0" max="100" step="5" value="35" />
-    </label>
-    <label class="field">
-      <span>舒适度权重（补充） · <strong id="wComfortVal">20</strong></span>
-      <input id="wComfort" type="range" min="0" max="100" step="5" value="20" />
-    </label>
-    <label class="field">
-      <span>学校权重 α · <strong id="alphaVal">50</strong>%</span>
-      <input id="alpha" type="range" min="0" max="100" step="5" value="50" />
-    </label>
-    <button id="reset" type="button" class="reset">恢复默认</button>
+<main class="directory-app">
+  <nav class="product-nav" aria-label="主导航">
+    <a class="brand-lockup" href="./" aria-label="南京学校信息聚合平台首页"><span class="brand-symbol">校</span><span><strong>南京学校信息聚合平台</strong><small>EDUCATION DIRECTORY · NANJING</small></span></a>
+    <div class="nav-context"><span class="nav-current">学校档案</span><span class="nav-year">2026 数据</span></div>
+  </nav>
+  <section class="search-hero" aria-label="学校搜索">
+    <header class="directory-header">
+      <div class="title-row"><div><p class="eyebrow">NANJING · SCHOOL DIRECTORY</p><h1>了解一所学校<br class="mobile-break" />从这里开始</h1></div></div>
+      <p class="directory-intro">查找南京学校，查看年度施教区、关联小区与可核验资料。</p>
+    </header>
+    <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m16 16 4.2 4.2"></path></svg><input id="search" type="search" aria-label="搜索学校名称" placeholder="搜索学校名称" autocomplete="off" /></label>
   </section>
 
-  <div class="layout">
-    <section class="col" aria-label="学校列表">
-      <div class="sectionhead">
-        <span class="sectiontitle">学校榜单</span>
-        <span class="count" id="schoolCount"></span>
+  <div class="directory-layout">
+    <section class="school-column" aria-label="学校列表">
+      <div class="school-toolbar">
+        <div class="column-heading"><h2>学校档案</h2><span id="schoolCount"></span></div>
+        <div class="school-filter-bar" aria-label="学校筛选">
+          <div class="level-toggle" role="group" aria-label="学段">
+            <button type="button" data-level="primary" aria-pressed="true">小学</button>
+            <button type="button" data-level="junior" aria-pressed="false">初中</button>
+          </div>
+          <label><span>所在区</span><select id="district"></select></label>
+        </div>
       </div>
-      <div class="schoollist" id="schoolCol"></div>
+      <div class="school-list" id="schoolList"></div>
     </section>
-
-    <section class="col" aria-label="施教区与候选小区" id="detailCol"></section>
+    <section class="detail-column" id="detailPanel" aria-label="学校与小区信息">
+      <p class="empty-note">从学校列表选择一所学校查看档案。</p>
+    </section>
   </div>
-
-  <p class="note" id="note"></p>
+  <section class="dataset-footer" aria-label="数据集概况与来源">
+    <div class="overview-strip">
+      <div><span>学校档案</span><strong id="overviewSchools">—</strong><small>所</small></div>
+      <div><span>施教区记录</span><strong id="overviewZones">—</strong><small>条</small></div>
+      <div><span>小区档案</span><strong id="overviewCommunities">—</strong><small>个</small></div>
+      <div class="overview-note"><span class="overview-dot"></span><span>信息按来源与适用年份归档，缺少资料时明确标注</span></div>
+    </div>
+    <details class="coverage-details" id="coverageDetails">
+      <summary><span>数据覆盖与来源说明</span><span class="badge" id="qualityBadge" data-quality="demo">加载中</span></summary>
+      <p class="coverage-summary" id="coverageSummary"></p>
+      <p class="quality-reasons" id="qualityReasons" hidden></p>
+    </details>
+  </section>
+  <footer class="directory-footer">施教区以当年教育主管部门公告为准；资料缺失表示暂无可核验记录。</footer>
 </main>
 <script type="module" src="./app.js"></script>
 </body>

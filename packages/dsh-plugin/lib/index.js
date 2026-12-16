@@ -5,9 +5,8 @@
  * route so the browser half stays a plain view, and adds an agent tool that
  * answers the same questions from the same file.
  *
- * The page does its own weighting in the browser: the snapshot already carries
- * every dimension score, so small adjustments (budget, weights, α) need no
- * round trip and never re-rank the saved school list.
+ * The page and agent tool read the same source-backed school, zone, community,
+ * and tag records from the static snapshot.
  */
 import { readFileSync, statSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
@@ -41,8 +40,8 @@ const LEVEL_LABEL = { primary: '小学', junior: '初中' }
 /** One school line for the tool's text answer. */
 function schoolLine(school) {
   const type = school.type === 'public' ? '公办' : '民办'
-  const zone = school.hasAttendanceZone ? '有施教区' : '无施教区'
-  return `- ${school.name}（${type}·${school.district}·${LEVEL_LABEL[school.level] ?? school.level}·${zone}）综合分 ${school.score.total ?? '—'}，覆盖率 ${Math.round((school.score.coverage ?? 0) * 100)}%`
+  const zone = school.hasAttendanceZone ? '有施教区资料' : '暂无施教区资料'
+  return `- ${school.name}（${type}·${school.district}·${LEVEL_LABEL[school.level] ?? school.level}·${zone}）`
 }
 
 export function apply(ctx) {
@@ -74,7 +73,7 @@ export function apply(ctx) {
   ctx.effect(() => ctx.tools.register({
     name: 'school_district',
     description:
-      'Look up the saved Nanjing school-district snapshot: schools by level/type/district, one school\'s district-home candidates, or the dataset notice. The data is a demo set, not an official ranking.',
+      'Look up source-backed Nanjing school profiles by level/type/district, one school\'s annual attendance zone, linked community records and maintained tags, or the dataset notice. No recommendation scores are calculated.',
     parameters: {
       type: 'object',
       additionalProperties: false,
@@ -82,7 +81,7 @@ export function apply(ctx) {
         action: {
           type: 'string',
           enum: ['list_schools', 'school_detail', 'notice'],
-          description: 'list_schools ranks schools; school_detail returns one school and its housing rows; notice returns the dataset disclaimer.',
+          description: 'list_schools filters school records; school_detail returns the school profile, annual zone, linked communities and tags; notice returns data source and coverage notes.',
         },
         level: {
           type: 'string',
@@ -96,7 +95,7 @@ export function apply(ctx) {
         },
         district: {
           type: 'string',
-          description: 'District filter for list_schools, for example 鼓楼区.',
+          description: 'District filter for list_schools, for example 鼓楼区 or 江北新区（浦口区）.',
         },
         school: {
           type: 'string',
@@ -142,20 +141,28 @@ export function apply(ctx) {
         if (school === undefined) {
           return { action, text: `未找到学校：${args.school ?? ''}`, count: 0 }
         }
-        const block = data.housingBySchool[school.id]
-        const rows = (block?.rows ?? []).map((row) => {
-          const community = data.communities.find((item) => item.id === row.communityId)
-          const price = community?.price
-          return `  - ${community?.name ?? row.communityId}：总价 ${price?.medianTotalPriceWan ?? '—'} 万，单价 ${price?.medianUnitPriceYuan ?? '—'} 元/㎡，学区房总分 ${row.total}（置信度 ${row.confidence}）`
-        })
+        const zone = data.zones
+          .filter((item) => item.schoolId === school.id)
+          .sort((a, b) => Number(b.year) - Number(a.year))[0]
+        const communityIds = new Set(zone?.communities ?? [])
+        const communities = data.communities.filter((item) => communityIds.has(item.id))
+        const tagCatalog = new Map((data.tagCatalog ?? []).map((item) => [item.id, item.label]))
+        const tags = (data.tagValues ?? []).filter((item) => item.entityType === 'school' && item.entityId === school.id)
         const lines = [
           schoolLine(school),
-          `入学方式：${school.admissionMethod}`,
-          block ? `学区房候选（共 ${rows.length} 个）：` : '暂无施教区数据，不能按学区房匹配。',
-          ...rows,
+          `入学方式：${school.admissionMethod ?? '暂无资料'}`,
+          zone
+            ? `施教区（${zone.year}）：${zone.scopeText}\n来源：${zone.source ?? '暂无'}${zone.publishedAt ? ` · ${zone.publishedAt}` : ''}`
+            : '暂无施教区数据。',
+          `关联小区（${communities.length} 个）：`,
+          ...communities.map((community) => {
+            const price = community.price
+            return `  - ${community.name}：${price ? `${price.priceKind === 'listing' ? '挂牌' : '成交'}总价 ${price.medianTotalPriceWan ?? '—'} 万元，单价 ${price.medianUnitPriceYuan ?? '—'} 元/㎡，${price.sampleCount ?? 0} 条样本` : '暂无价格记录'}；建成年代 ${community.buildYear ?? '暂无资料'}；容积率 ${community.plotRatio ?? '暂无资料'}；绿化率 ${community.greenRate ?? '暂无资料'}`
+          }),
+          `学校标签（${tags.length} 条）：`,
+          ...tags.map((tag) => `  - ${tagCatalog.get(tag.tagId) ?? tag.tagId}：${tag.value}${tag.yearOrCohort ? `（${tag.yearOrCohort}）` : ''}；来源 ${tag.sourceUrl ?? tag.source ?? '暂无'}；状态 ${tag.reviewStatus ?? '待核验'}`),
         ]
-        if (!school.hasAttendanceZone) lines.push('说明：民办/特殊招生学校按摇号或测评入学，买学区房不代表能入学。')
-        return { action, text: lines.join('\n'), count: rows.length }
+        return { action, text: lines.join('\n'), count: communities.length }
       }
 
       const schools = data.schools.filter((school) => {

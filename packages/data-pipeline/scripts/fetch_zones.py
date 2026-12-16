@@ -40,7 +40,7 @@ from data_tool import (  # noqa: E402
     strip_alias_brackets,
 )
 
-CORE_DISTRICTS = ["鼓楼区", "玄武区", "秦淮区", "建邺区", "雨花台区", "栖霞区"]
+CORE_DISTRICTS = ["鼓楼区", "玄武区", "秦淮区", "建邺区", "雨花台区", "栖霞区", "江北新区（浦口区）"]
 PLAN_HINT = re.compile(r"(招生入学工作实施办法|招生工作实施方案|义务教育阶段学校招生)")
 SCHOOL_SUFFIX = re.compile(r"(小学|中学|学校|校区|分校|小学部|初中部|一贯制)$")
 RANGE_HINT = re.compile(r"(以东|以西|以南|以北|路|街|巷|道|号|村|社区|小区|花园|苑|园|广场|公寓|大厦|新村|家园|片区|所辖)")
@@ -229,6 +229,38 @@ def pairs_from_html_tables(html, base_url):
     return pairs, skipped
 
 
+def pairs_from_html_paragraphs(html):
+    """从融合招生方案正文中按相邻学校名和施教区段落提取原文。"""
+    from html.parser import HTMLParser
+
+    class ParagraphParser(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.depth = 0
+            self.buffer = []
+            self.lines = []
+
+        def handle_starttag(self, tag, attrs):
+            if tag == "p":
+                self.depth += 1
+                if self.depth == 1:
+                    self.buffer = []
+
+        def handle_data(self, data):
+            if self.depth:
+                self.buffer.append(data)
+
+        def handle_endtag(self, tag):
+            if tag == "p" and self.depth:
+                self.depth -= 1
+                if self.depth == 0:
+                    self.lines.append("".join(self.buffer).strip())
+
+    parser = ParagraphParser()
+    parser.feed(html)
+    return pairs_from_lines(parser.lines)
+
+
 def parse_attachment(path, url):
     """按扩展名解析附件，返回 (pairs, skipped, format)。"""
     lower = path.lower()
@@ -336,6 +368,8 @@ def main():
                 html_pairs, html_skipped = pairs_from_html_tables(html, plan["url"])
             except Exception:
                 html_pairs, html_skipped = [], []
+            if "江北新区" in plan["title"] and "浦口区" in plan["title"]:
+                html_pairs, html_skipped = pairs_from_html_paragraphs(html)
             if len(html_pairs) >= 3:
                 result["attachments"].append(
                     {

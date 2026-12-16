@@ -1,313 +1,236 @@
-/**
- * 静态站点适配层：只做三件事 —— 取快照、维护页面状态、渲染 DOM。
- * 所有筛选、权重重算、预算过滤、联合分与质量判定都调用 @xuequ-scope/core 的 snapshot.js，
- * 不在本文件里重复实现公式。
- */
-import {
-  filterSchools,
-  housingRowsForSchool,
-  schoolDistricts,
-  snapshotDefaults,
-  snapshotQuality,
-} from './core/snapshot.js';
+import { filterSchools, schoolDistricts, schoolProfile, snapshotQuality } from './core/snapshot.js';
 
-const state = {
-  snapshot: null,
-  level: 'primary',
-  district: '',
-  search: '',
-  selectedId: null,
-  budget: null,
-  weights: null,
-  alpha: 0.5,
-  defaults: null,
-};
-
+const state = { snapshot: null, level: 'primary', district: '', search: '', communitySearch: '', selectedId: null };
 const $ = (id) => document.getElementById(id);
 const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 }[ch]));
-const fmt = (value) => (typeof value === 'number' && Number.isFinite(value) ? String(Math.round(value * 10) / 10) : null);
-const qualityLabel = { verified: '官方来源 · 非官方排名', partial: '部分真实 · 非官方排名', demo: '演示数据 · 非官方排名' };
+const qualityNames = { verified: '来源已核验', partial: '部分资料待核验', demo: '演示数据' };
+const integratedDistrict = '江北新区（浦口区）';
+const districtOptions = ['鼓楼区', '玄武区', '秦淮区', '建邺区', '雨花台区', '栖霞区', integratedDistrict];
 
-function setQuality() {
-  const quality = snapshotQuality(state.snapshot);
-  const badge = $('qualityBadge');
-  badge.textContent = qualityLabel[quality.status];
-  badge.dataset.quality = quality.status;
-  const reasons = $('qualityReasons');
-  reasons.hidden = quality.reasons.length === 0;
-  reasons.textContent = quality.reasons.join('；');
+function normalizeSchoolName(value) {
+  return [...String(value ?? '').toLowerCase().replace(/[\s（）()·\-—]/g, '')];
 }
 
-function renderDistrictOptions() {
-  const select = $('district');
-  const districts = schoolDistricts(state.snapshot, state.level);
-  if (!districts.includes(state.district)) state.district = '';
-  select.innerHTML = '<option value="">全部区</option>'
-    + districts.map((d) => `<option value="${esc(d)}">${esc(d)}</option>`).join('');
-  select.value = state.district;
+function editDistance(left, right) {
+  let previous = Array.from({ length: right.length + 1 }, (_, index) => index);
+  for (let row = 1; row <= left.length; row += 1) {
+    const current = [row];
+    for (let column = 1; column <= right.length; column += 1) {
+      current[column] = Math.min(
+        current[column - 1] + 1,
+        previous[column] + 1,
+        previous[column - 1] + (left[row - 1] === right[column - 1] ? 0 : 1),
+      );
+    }
+    previous = current;
+  }
+  return previous[right.length];
+}
+
+function schoolNameMatchDistance(school, query) {
+  const term = normalizeSchoolName(query);
+  if (!term.length) return 0;
+  const names = [school.name, ...(school.aliases ?? [])].map(normalizeSchoolName);
+  if (names.some((name) => name.join('').includes(term.join('')))) return 0;
+  if (term.length < 3) return Infinity;
+
+  const maxDistance = term.length >= 7 ? 2 : 1;
+  let best = Infinity;
+  for (const name of names) {
+    for (let length = Math.max(1, term.length - maxDistance); length <= term.length + maxDistance; length += 1) {
+      for (let start = 0; start + length <= name.length; start += 1) {
+        const distance = editDistance(term, name.slice(start, start + length));
+        if (distance < best) best = distance;
+        if (best === 0) return 0;
+      }
+    }
+  }
+  return best <= maxDistance ? best : Infinity;
+}
+
+function entityTags(entityType, entityId) {
+  const definitions = new Map(state.snapshot.tagCatalog.map((tag) => [tag.id, tag]));
+  return state.snapshot.tagValues
+    .filter((record) => record.entityType === entityType && record.entityId === entityId)
+    .map((record) => ({ ...record, definition: definitions.get(record.tagId) }));
+}
+
+function renderTags(records) {
+  if (!records.length) return '<p class="empty-note">暂无可核验的标签资料。</p>';
+  return `<ul class="tag-records">${records.map((record) => {
+    const label = record.definition?.label ?? record.tagId;
+    const year = record.yearOrCohort ? ` · ${esc(record.yearOrCohort)}` : '';
+    const source = record.sourceUrl
+      ? `<a href="${esc(record.sourceUrl)}" target="_blank" rel="noopener noreferrer">查看来源</a>`
+      : `<span>${esc(record.source ?? '来源待补')}</span>`;
+    return `<li><strong>${esc(label)}</strong><span>${esc(record.value)}${year}</span><small>${source} · ${esc(record.reviewStatus ?? '待核验')}</small></li>`;
+  }).join('')}</ul>`;
 }
 
 function visibleSchools() {
-  return filterSchools(state.snapshot, {
+  const schools = filterSchools(state.snapshot, {
     level: state.level,
-    district: state.district || undefined,
-    name: state.search || undefined,
   });
+  const filtered = schools.filter((school) => {
+    if (state.district && school.district !== state.district) return false;
+    return schoolNameMatchDistance(school, state.search) !== Infinity;
+  });
+  return state.search
+    ? filtered.sort((left, right) => schoolNameMatchDistance(left, state.search) - schoolNameMatchDistance(right, state.search))
+    : filtered;
+}
+
+function renderDistrictOptions() {
+  const existingDistricts = new Set(schoolDistricts(state.snapshot, state.level));
+  const districts = districtOptions.filter((district) => existingDistricts.has(district));
+  if (!districts.includes(state.district)) state.district = districts[0] ?? '';
+  $('district').innerHTML = districts
+    .map((district) => `<option value="${esc(district)}">${esc(district)}</option>`).join('');
+  $('district').value = state.district;
 }
 
 function renderSchools() {
-  const list = visibleSchools();
-  if (!list.some((s) => s.id === state.selectedId)) {
-    state.selectedId = list[0]?.id ?? null;
+  const schools = visibleSchools();
+  if (!schools.some((school) => school.id === state.selectedId)) state.selectedId = schools[0]?.id ?? null;
+  $('schoolCount').textContent = `${schools.length} 所`;
+  const grouped = new Map();
+  for (const school of schools) {
+    if (!grouped.has(school.district)) grouped.set(school.district, []);
+    grouped.get(school.district).push(school);
   }
-  $('schoolCount').textContent = `${list.length} 所`;
-  const col = $('schoolCol');
-  if (list.length === 0) {
-    col.innerHTML = '<div class="empty">没有匹配的学校，试试更换学段、区或搜索词。</div>';
-    return;
-  }
-  col.innerHTML = list.map((school) => {
-    const score = fmt(school.score?.total);
-    const tags = [
-      `<span class="tag">${school.type === 'public' ? '公办' : '民办'}</span>`,
-      `<span class="tag">${esc(school.district)}</span>`,
-      school.hasAttendanceZone ? '' : '<span class="tag">无施教区</span>',
-      score === null ? '<span class="tag">学校评分数据不足</span>' : `<span class="tag">学校分 ${esc(score)}</span>`,
-    ].join('');
-    return `<button type="button" class="school" data-id="${esc(school.id)}" aria-pressed="${school.id === state.selectedId}">
-      <span><span class="name">${esc(school.name)}</span><br><span class="meta">${tags}</span></span>
-    </button>`;
-  }).join('');
+  const districtOrder = [...districtOptions, ...schoolDistricts(state.snapshot, state.level).filter((district) => !districtOptions.includes(district))];
+  const groups = [...grouped.entries()].sort(([left], [right]) => districtOrder.indexOf(left) - districtOrder.indexOf(right));
+  $('schoolList').innerHTML = schools.length
+    ? groups.map(([district, districtSchools]) => `<section class="district-group"><header><h3>${esc(district)}</h3><span>${districtSchools.length} 所学校</span></header><div class="district-school-list">${districtSchools.map((school) => {
+      const communityCount = schoolProfile(state.snapshot, school.id)?.communities.length ?? 0;
+      return `<button class="school-card" data-school-id="${esc(school.id)}" aria-pressed="${school.id === state.selectedId}">
+        <span class="school-card-main"><strong>${esc(school.name)}</strong><small>${school.level === 'primary' ? '小学' : '初中'} · ${school.type === 'public' ? '公办' : '民办'}</small></span><span class="community-count">关联小区 <b>${communityCount}</b></span>
+      </button>`;
+    }).join('')}</div></section>`).join('')
+    : '<p class="empty-note">没有匹配的学校，试试更换学段、区或搜索词。</p>';
 }
 
-function bar(value) {
-  const width = typeof value === 'number' && Number.isFinite(value) ? Math.max(0, Math.min(100, value)) : 0;
-  return `<span class="bar" aria-hidden="true"><span style="width:${width}%"></span></span>`;
-}
-
-function renderSchoolPanel(school) {
-  const dims = Object.entries(school.score?.dims ?? {});
-  if (dims.length === 0) return '';
-  const coverage = Math.round((school.score?.coverage ?? 0) * 100);
-  const items = dims.map(([key, dim]) => {
-    const score = fmt(dim.score);
-    return `<div class="dim">
-      <div class="dimhead"><span>${esc(dim.label)}</span><b>${score === null ? '数据不足' : esc(score)}</b></div>
-      ${bar(score === null ? null : Number(score))}
-      <span>权重 ${esc(dim.weight)}</span>
-    </div>`;
-  }).join('');
-  return `<details class="schoolpanel">
-    <summary>学校评分维度（${dims.length} 项，覆盖率 ${coverage}%）</summary>
-    <div class="dims">${items}</div>
-    <p class="note">学校评分没有公开依据的维度留空，不构造数字；全部缺失时显示“数据不足”，不参与排名。</p>
-  </details>`;
+function renderCommunity(community) {
+  const price = community.price;
+  const fields = [
+    ['建成年代', community.buildYear ? `${community.buildYear} 年` : null],
+    ['容积率', community.plotRatio],
+    ['绿化率', community.greenRate],
+    ['物业费', community.propertyFee],
+    ['车位比', community.parkingRatio],
+    ['电梯', community.elevator],
+  ].filter(([, value]) => value !== null && value !== undefined && value !== '');
+  return `<article class="community-card">
+    <div class="community-heading"><h4>${esc(community.name)}</h4><span>${esc(community.district)}</span></div>
+    ${community.address ? `<p class="community-address">${esc(community.address)}</p>` : ''}
+    <dl class="raw-fields">
+      <div><dt>${price?.priceKind === 'listing' ? '挂牌总价中位数' : '成交总价中位数'}</dt><dd>${price ? `${esc(price.medianTotalPriceWan)} 万元` : '暂无数据'}</dd></div>
+      <div><dt>${price?.priceKind === 'listing' ? '挂牌单价中位数' : '成交单价中位数'}</dt><dd>${price ? `${esc(price.medianUnitPriceYuan)} 元/㎡` : '暂无数据'}</dd></div>
+      <div><dt>价格样本</dt><dd>${price ? `${esc(price.sampleCount ?? 0)} 条 · ${esc(price.month ?? price.capturedAt ?? '')}` : '暂无数据'}</dd></div>
+      ${fields.map(([label, value]) => `<div><dt>${label}</dt><dd>${esc(value)}</dd></div>`).join('')}
+    </dl>
+    <div class="tag-section"><h5>小区标签</h5>${renderTags(entityTags('community', community.id))}</div>
+  </article>`;
 }
 
 function renderDetail() {
-  const detail = $('detailCol');
-  const school = state.snapshot.schools.find((s) => s.id === state.selectedId);
+  const school = state.snapshot.schools.find((item) => item.id === state.selectedId);
   if (!school) {
-    detail.innerHTML = '<div class="empty">从左侧选择一所学校，查看施教区与候选小区。</div>';
+    $('detailPanel').innerHTML = '<p class="empty-note">从学校列表选择一所学校查看档案。</p>';
     return;
   }
 
-  const view = housingRowsForSchool(state.snapshot, school.id, {
-    weights: state.weights,
-    alpha: state.alpha,
-    budgetWan: state.budget,
-  });
+  const profile = schoolProfile(state.snapshot, school.id);
+  const { zone, communities } = profile;
+  const relatedCommunities = communities.filter((community) =>
+    !state.communitySearch || `${community.name} ${community.address ?? ''}`.toLowerCase().includes(state.communitySearch.toLowerCase()));
+  const zoneHtml = zone
+    ? `<section class="profile-section"><h3>${esc(zone.year)} 年施教区</h3><p class="scope-text">${esc(zone.scopeText)}</p></section>`
+    : '<section class="profile-section"><h3>施教区</h3><p class="empty-note">暂无施教区资料。</p></section>';
 
-  const head = `<div class="detailhead">
-    <h2>${esc(school.name)}</h2>
-    <span class="tag">${school.type === 'public' ? '公办' : '民办'}</span>
-    <span class="tag">${esc(school.district)}</span>
-    ${school.admissionMethod ? `<span class="tag">${esc(school.admissionMethod)}</span>` : ''}
-  </div>`;
-
-  if (!school.hasAttendanceZone) {
-    detail.innerHTML = `${head}<div class="empty">该校为民办或特殊招生，无施教区，不能按学区房匹配。民办需摇号，买学区房不代表能入学。</div>${renderSchoolPanel(school)}`;
-    return;
-  }
-
-  const zone = view?.zone;
-  const zoneSource = zone?.source
-    ? `<a class="tag" href="${esc(zone.source)}" target="_blank" rel="noopener noreferrer">公告来源${zone.publishedAt ? ` · ${esc(zone.publishedAt)}` : ''}</a>`
-    : '';
-  const scopeText = zone?.scopeText ?? '暂无施教区范围原文';
-  const warnings = (view?.warnings ?? []).length > 0
-    ? `<p class="warn">${esc(view.warnings.join('；'))}</p>` : '';
-
-  // 缺口：无候选也要能看到范围原文，view 在 block 缺失时 rows 为空但 zone 仍可用
-  const zoneHtml = `<div class="zone">
-    <div class="zonehead">
-      <strong>施教区范围</strong>
-      ${zone?.verified ? '<span class="tag">官方文件</span>' : '<span class="tag">未核对</span>'}
-      ${zoneSource}
-    </div>
-    <p class="zonetext">${esc(scopeText)}</p>
-  </div>${warnings}`;
-
-  let rowsHtml = '';
-  if (view.rows.length === 0) {
-    const emptyText = view.allCount > 0
-      ? `预算内没有候选（共 ${view.allCount} 个，已隐藏 ${view.hiddenByBudget} 个），试着放宽预算。`
-      : '该施教区范围是文字描述（社区/村/道路），暂未与挂牌小区名对应；以上为范围原文，请对照当年区教育局公告。';
-    rowsHtml = `<div class="empty">${emptyText}</div>`;
-  } else {
-    const headRow = `<div class="row head" aria-hidden="true">
-      <div>小区</div><div>总价</div><div>单价</div><div>舒适度</div><div>联合分</div><div>总分</div>
-    </div>`;
-    const body = view.rows.map((row) => {
-      const community = row.community;
-      const price = row.price;
-      const kind = price?.priceKind === 'listing' ? '挂牌价（非成交价）' : '成交价';
-      const total = fmt(row.total);
-      const joint = fmt(row.joint);
-      const comfort = fmt(row.dims?.comfort?.score);
-      const breakdown = Object.entries(row.comfortBreakdown ?? {});
-      const breakdownHtml = breakdown.length > 0
-        ? `<details class="breakdown"><summary>舒适度子项</summary><span>${esc(breakdown
-          .map(([, dim]) => `${dim.label} ${dim.raw ?? '—'}（${dim.score ?? '—'}）`).join(' · '))}</span></details>`
-        : '';
-      const sample = price ? `样本 ${esc(price.sampleCount)}` : '缺价格';
-      const conf = `置信度 ${esc({ high: '高', medium: '中', low: '低' }[row.confidence] ?? '低')}`;
-      return `<div class="row">
-        <div class="cell primary">
-          <div class="label">小区</div>
-          <strong>${esc(community?.name ?? row.communityId)}</strong>
-          <small>${esc(community?.district ?? '')}${community?.buildYear ? ` · ${esc(community.buildYear)} 年建` : ''}</small>
-          ${breakdownHtml}
-        </div>
-        <div class="cell">
-          <div class="label">总价</div>
-          <span class="num">${price ? `${esc(price.medianTotalPriceWan)} 万` : '—'}</span>
-          <small>${kind}</small>
-          ${bar(row.dims?.totalPrice?.score)}
-        </div>
-        <div class="cell">
-          <div class="label">单价</div>
-          <span class="num">${price ? `${esc(price.medianUnitPriceYuan)} 元/㎡` : '—'}</span>
-          ${bar(row.dims?.unitPrice?.score)}
-        </div>
-        <div class="cell">
-          <div class="label">舒适度</div>
-          <span class="num">${comfort ?? '数据不足'}</span>
-          ${bar(comfort === null ? null : Number(comfort))}
-        </div>
-        <div class="cell">
-          <div class="label">联合分（α=${Math.round(state.alpha * 100)}%）</div>
-          <span class="num joint">${joint ?? '—'}</span>
-          <small>${fmt(school.score?.total) === null ? '学校评分不足' : ''}</small>
-        </div>
-        <div class="cell">
-          <div class="label">总分</div>
-          <span class="num total">${total ?? '—'}</span>
-          <small>${conf} · ${sample}</small>
-        </div>
-      </div>`;
-    }).join('');
-    rowsHtml = `<div class="rows">${headRow}${body}</div>
-      <p class="note">当前权重：总价 ${state.weights.totalPrice} / 单价 ${state.weights.unitPrice} / 舒适度 ${state.weights.comfort}。归一化基准是施教区内筛选前的全部候选，调整预算不会让剩余候选分数跳变。舒适度子项缺公开数据时显示“数据不足”，不参与加权。</p>`;
-  }
-
-  detail.innerHTML = `${head}${zoneHtml}${rowsHtml}${renderSchoolPanel(school)}`;
+  $('detailPanel').innerHTML = `<header class="profile-heading">
+      <div><p class="eyebrow">${esc(school.district)} · ${school.level === 'primary' ? '小学' : '初中'}</p><h2>${esc(school.name)}</h2></div>
+      <span class="school-type">${school.type === 'public' ? '公办' : '民办'}</span>
+    </header>
+    ${school.admissionMethod ? `<p class="admission-method">${esc(school.admissionMethod)}</p>` : ''}
+    ${zoneHtml}
+    <section class="profile-section"><h3>学校标签</h3>${renderTags(profile.tags)}</section>
+    <section class="profile-section"><div class="section-heading"><h3>关联小区</h3><span>${communities.length} 个</span>
+      ${communities.length ? `<input class="community-search" id="communitySearch" type="search" value="${esc(state.communitySearch)}" placeholder="在本校关联小区中搜索" aria-label="在本校关联小区中搜索" />` : ''}</div>
+      ${communities.length ? `<div class="community-list" id="communityList">${relatedCommunities.length
+        ? relatedCommunities.map(renderCommunity).join('')
+        : '<p class="empty-note">没有匹配的小区。</p>'}</div>`
+        : '<p class="empty-note">施教区范围暂未关联到可核验的小区档案，以上保留官方范围原文。</p>'}
+    </section>`;
 }
 
 function render() {
   renderDistrictOptions();
   renderSchools();
   renderDetail();
-  syncControlLabels();
-}
-
-function syncControlLabels() {
-  $('wTotalVal').textContent = String(state.weights.totalPrice);
-  $('wUnitVal').textContent = String(state.weights.unitPrice);
-  $('wComfortVal').textContent = String(state.weights.comfort);
-  $('alphaVal').textContent = String(Math.round(state.alpha * 100));
-  $('wTotal').value = state.weights.totalPrice;
-  $('wUnit').value = state.weights.unitPrice;
-  $('wComfort').value = state.weights.comfort;
-  $('alpha').value = Math.round(state.alpha * 100);
-}
-
-function resetControls() {
-  state.weights = { ...state.defaults.weights };
-  state.alpha = state.defaults.alpha;
-  state.budget = null;
-  $('budget').value = '';
 }
 
 function bindEvents() {
-  for (const level of ['primary', 'junior']) {
-    $(level === 'primary' ? 'levelPrimary' : 'levelJunior').addEventListener('click', () => {
-      state.level = level;
-      state.selectedId = null;
-      state.district = '';
-      $('levelPrimary').setAttribute('aria-pressed', String(level === 'primary'));
-      $('levelJunior').setAttribute('aria-pressed', String(level === 'junior'));
-      render();
-    });
-  }
-  $('district').addEventListener('change', (e) => { state.district = e.target.value; state.selectedId = null; renderSchools(); renderDetail(); });
-  $('search').addEventListener('input', (e) => { state.search = e.target.value.trim(); state.selectedId = null; renderSchools(); renderDetail(); });
-  $('schoolCol').addEventListener('click', (e) => {
-    const button = e.target.closest('button.school');
+  document.querySelectorAll('[data-level]').forEach((button) => button.addEventListener('click', () => {
+    state.level = button.dataset.level;
+    state.district = '';
+    document.querySelectorAll('[data-level]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+    render();
+  }));
+  $('district').addEventListener('change', (event) => { state.district = event.target.value; render(); });
+  $('search').addEventListener('input', (event) => { state.search = event.target.value.trim(); render(); });
+  $('schoolList').addEventListener('click', (event) => {
+    const button = event.target.closest('[data-school-id]');
     if (!button) return;
-    state.selectedId = button.dataset.id;
+    state.selectedId = button.dataset.schoolId;
+    state.communitySearch = '';
     renderSchools();
     renderDetail();
   });
-  $('budget').addEventListener('input', (e) => {
-    const value = Number.parseFloat(e.target.value);
-    state.budget = Number.isFinite(value) && value > 0 ? value : null;
-    renderDetail();
-  });
-  for (const [id, key] of [['wTotal', 'totalPrice'], ['wUnit', 'unitPrice'], ['wComfort', 'comfort']]) {
-    $(id).addEventListener('input', (e) => {
-      state.weights = { ...state.weights, [key]: Number(e.target.value) };
-      syncControlLabels();
-      renderDetail();
-    });
-  }
-  $('alpha').addEventListener('input', (e) => {
-    state.alpha = Number(e.target.value) / 100;
-    syncControlLabels();
-    renderDetail();
-  });
-  $('reset').addEventListener('click', () => {
-    resetControls();
-    syncControlLabels();
-    renderDetail();
+  $('detailPanel').addEventListener('input', (event) => {
+    if (event.target.id !== 'communitySearch') return;
+    state.communitySearch = event.target.value.trim();
+    const school = state.snapshot.schools.find((item) => item.id === state.selectedId);
+    if (school) {
+      const profile = schoolProfile(state.snapshot, school.id);
+      const matched = profile.communities.filter((community) =>
+        !state.communitySearch || `${community.name} ${community.address ?? ''}`.toLowerCase().includes(state.communitySearch.toLowerCase()));
+      const list = $('communityList');
+      if (list) list.innerHTML = matched.length ? matched.map(renderCommunity).join('') : '<p class="empty-note">没有匹配的小区。</p>';
+    }
   });
 }
 
-async function load() {
-  const res = await fetch('./data/snapshot.json', { cache: 'no-store' });
-  if (!res.ok) throw new Error(`快照加载失败：HTTP ${res.status}`);
-  state.snapshot = await res.json();
-  const defaults = snapshotDefaults(state.snapshot);
-  state.defaults = defaults;
-  state.weights = { ...defaults.weights };
-  state.alpha = defaults.alpha;
-
-  const meta = state.snapshot.metadata ?? {};
-  $('title').textContent = `${meta.city ?? ''}学区房决策助手`;
-  $('subtitle').innerHTML = `数据来自官方施教区文件与公开挂牌；<strong>不是官方排名</strong>，挂牌价不是成交价。评分权重可调，总分即时变化。`;
-  $('note').textContent = `${meta.disclaimer ?? ''} 数据版本：${meta.city ?? ''} ${meta.year ?? ''}，构建于 ${meta.builtAt ?? meta.generatedAt ?? '—'}。`
-    + ' 官方施教区文件可能滞后，请以当年区教育局公告为准。';
-
-  setQuality();
+async function init() {
+  const response = await fetch('./data/snapshot.json');
+  if (!response.ok) throw new Error(`快照读取失败：${response.status}`);
+  state.snapshot = await response.json();
+  $('overviewSchools').textContent = state.snapshot.schools.length.toLocaleString('zh-CN');
+  $('overviewZones').textContent = state.snapshot.zones.length.toLocaleString('zh-CN');
+  $('overviewCommunities').textContent = state.snapshot.communities.length.toLocaleString('zh-CN');
+  const quality = snapshotQuality(state.snapshot);
+  $('qualityBadge').textContent = qualityNames[quality.status] ?? '资料状态未知';
+  $('qualityBadge').dataset.quality = quality.status;
+  $('qualityReasons').textContent = quality.reasons.join('；');
+  $('qualityReasons').hidden = quality.reasons.length === 0;
+  const targetDistricts = state.snapshot.metadata.targetDistricts ?? [];
+  const zoneDistricts = new Set(state.snapshot.metadata.districts ?? []);
+  if (zoneDistricts.has('江北新区（浦口区）')) {
+    zoneDistricts.add('浦口区');
+    zoneDistricts.add('江北新区');
+  }
+  const communityDistricts = new Set(state.snapshot.communities.map((community) => community.district));
+  const zoneCovered = targetDistricts.filter((district) => zoneDistricts.has(district));
+  const zoneMissing = targetDistricts.filter((district) => !zoneDistricts.has(district));
+  const communityCovered = targetDistricts.filter((district) => communityDistricts.has(district));
+  const communityMissing = targetDistricts.filter((district) => !communityDistricts.has(district));
+  $('coverageSummary').textContent = `施教区资料：${zoneCovered.join('、') || '暂无'}${zoneMissing.length ? `；待补 ${zoneMissing.join('、')}` : ''}。小区挂牌档案：${communityCovered.join('、') || '暂无'}${communityMissing.length ? `；当前缺少 ${communityMissing.join('、')}` : ''}。浦口与江北新区的 2026 招生资料按官方融合发布口径归档。`;
   bindEvents();
   render();
 }
 
-load().catch((err) => {
-  const message = String(err?.message ?? err);
-  $('qualityBadge').textContent = '加载失败';
-  $('note').textContent = `加载失败：${message}`;
-  $('schoolCol').innerHTML = `<div class="empty">无法加载数据快照（${esc(message)}）。</div>`;
+init().catch((error) => {
+  $('schoolList').innerHTML = `<p class="empty-note">${esc(error.message)}</p>`;
 });

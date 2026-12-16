@@ -55,6 +55,28 @@ export function schoolDistricts(snapshot, level) {
   return seen;
 }
 
+/** 返回学校最新施教区、小区档案及有证据的标签值。 */
+export function schoolProfile(snapshot, schoolId, year) {
+  const school = (snapshot?.schools ?? []).find((item) => item.id === schoolId) ?? null;
+  if (!school) return null;
+
+  const schoolZones = (snapshot?.zones ?? []).filter((zone) => zone.schoolId === schoolId);
+  const targetYear = year ?? Math.max(0, ...schoolZones.map((zone) => Number(zone.year) || 0));
+  const zone = schoolZones.find((item) => Number(item.year) === Number(targetYear)) ?? null;
+  const communitiesById = new Map((snapshot?.communities ?? []).map((item) => [item.id, item]));
+  const catalog = new Map((snapshot?.tagCatalog ?? []).map((item) => [item.id, item]));
+  const tagRecords = (entityType, entityId) => (snapshot?.tagValues ?? [])
+    .filter((item) => item.entityType === entityType && item.entityId === entityId)
+    .map((item) => ({ ...item, definition: catalog.get(item.tagId) ?? null }));
+
+  return {
+    school,
+    zone,
+    communities: (zone?.communities ?? []).map((id) => communitiesById.get(id)).filter(Boolean),
+    tags: tagRecords('school', schoolId),
+  };
+}
+
 /**
  * 用新权重重算一条学区房候选的总分。
  * 只改总分，不改快照里各维度的归一化分数（归一化基准是施教区内筛选前的全部候选）。

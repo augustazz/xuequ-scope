@@ -9,11 +9,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：公告正文表格",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-09",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-09"
   },
   {
     "id": "njs-秦淮区-南京市第三中学",
@@ -25,11 +23,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：公告正文表格",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-09",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-09"
   },
   {
     "id": "njs-秦淮区-南京航空航天大学附属初级中学",
@@ -41,11 +37,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：公告正文表格",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-09",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-09"
   },
   {
     "id": "njs-秦淮区-南京市第五初级中学",
@@ -57,11 +51,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：公告正文表格",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-09",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-09"
   },
   {
     "id": "njs-秦淮区-南京市第一中学初中部",
@@ -73,11 +65,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：公告正文表格",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-09",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-09"
   },
   {
     "id": "njs-秦淮区-南京师范大学附属中学行知分校",
@@ -89,11 +79,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：公告正文表格",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-09",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-09"
   },
   {
     "id": "njs-秦淮区-南京市文枢初级中学",
@@ -105,11 +93,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：公告正文表格",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-09",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-09"
   },
   {
     "id": "njs-秦淮区-南京市中华中学初中部南京市第二十七初级中学南京市",
@@ -121,11 +107,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：公告正文表格",
     "sourceGrade": "official",
     "verifiedAt": "2026-05-09",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）",
     "nameNeedsReview": true,
     "nameReviewNote": "表格合并单元格导致校名可能粘连多所学校，需人工确认"
   },
@@ -139,11 +123,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京市金陵河西学校",
@@ -155,11 +137,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京市莫愁湖小学",
@@ -171,11 +151,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京市金陵中学南湖小学南京晓庄学院第一实验小学",
@@ -187,11 +165,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京市莲花实验学校",
@@ -203,11 +179,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京师范大学附属中学新城小学",
@@ -219,11 +193,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京师范大学附属中学新城小学南校区",
@@ -235,11 +207,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京师范大学附属中学新城小学北校区",
@@ -251,11 +221,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京师范大学附属中学新城小学怡康街分校",
@@ -267,11 +235,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京市金陵中学实验小学",
@@ -283,11 +249,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京致远外国语小学分校",
@@ -299,11 +263,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京致远外国语小学",
@@ -315,11 +277,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京市金陵中学建邺实验学校小学部",
@@ -331,11 +291,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京市陶行知学校",
@@ -347,11 +305,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京外国语学校河西初级中学第一附属小学",
@@ -363,11 +319,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京市金陵中学华山路小学原南京市华山路小学",
@@ -379,11 +333,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京师范大学附属中学江山小学",
@@ -395,11 +347,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京师范大学附属中学邺城路小学",
@@ -411,11 +361,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京外国语学校河西初级中学第二附属小学",
@@ -427,11 +375,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京市金陵中学",
@@ -443,11 +389,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-建邺区-南京师范大学附属中学栋梁学校",
@@ -459,11 +403,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件1.docx",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南京市金陵小学靖安分校",
@@ -475,11 +417,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-太阳城小学",
@@ -491,11 +431,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南京市栖霞区龙潭中心小学龙岸花园校区",
@@ -507,11 +445,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-花港第一小学",
@@ -523,11 +459,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南京市栖霞区龙潭中心小学江畔人家校区",
@@ -539,11 +473,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-花港第二小学",
@@ -555,11 +487,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南京市栖霞区摄山星城小学朝阳路校区",
@@ -571,11 +501,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-迈皋桥中心小学",
@@ -587,11 +515,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南京市栖霞区摄山星城小学天佐路校区",
@@ -603,11 +529,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-丁家庄小学",
@@ -619,11 +543,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南京市炼油厂小学",
@@ -635,11 +557,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-家园小学",
@@ -651,11 +571,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-石埠桥小学",
@@ -667,11 +585,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-青秀城小学",
@@ -683,11 +599,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-丁家庄第二小学",
@@ -699,11 +613,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-华侨城小学",
@@ -715,11 +627,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-丁家庄第三小学",
@@ -731,11 +641,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-和园校区",
@@ -747,11 +655,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-幕府山庄小学",
@@ -763,11 +669,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-仙林湖校区",
@@ -779,11 +683,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-燕子矶中心小学",
@@ -795,11 +697,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-小学部亚东校区",
@@ -811,11 +711,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南师附中燕子矶新城学校小学部",
@@ -827,11 +725,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-小学部南邮校区",
@@ -843,11 +739,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南师附中燕子矶新城学校小学部滨江校区",
@@ -859,11 +753,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南京市晓庄小学",
@@ -875,11 +767,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-兴智路分校",
@@ -891,11 +781,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-小学尧辰路校区",
@@ -907,11 +795,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南京市晓庄小学文濬校区",
@@ -923,11 +809,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-小学前塘路校区",
@@ -939,11 +823,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-八卦洲中心小学",
@@ -955,11 +837,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-小学尧和路校区",
@@ -971,11 +851,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-小学尧化门街校区",
@@ -987,11 +865,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-附属小学",
@@ -1003,11 +879,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南京市南湾营小学",
@@ -1019,11 +893,9 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
   },
   {
     "id": "njs-栖霞区-南京市紫金小学",
@@ -1035,10 +907,1394 @@
     "hasAttendanceZone": true,
     "admissionMethod": "施教区登记入学",
     "foundedYear": null,
-    "dimensionScores": {},
     "source": "官方施教区文件：附件：南京市栖霞区2026年公办小学一年级招生施教区范围.doc",
     "sourceGrade": "official",
-    "verifiedAt": "2026-05-08",
-    "scoreNote": "学校评分维度暂无公开依据，不参与排名（未填即为数据不足）"
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京信息工程大学附属实验小学",
+    "name": "南京信息工程大学附属实验小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市九龙小学",
+    "name": "南京市九龙小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市南化第三小学",
+    "name": "南京市南化第三小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市南化第四小学",
+    "name": "南京市南化第四小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市南化实验小学",
+    "name": "南京市南化实验小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市扬子第二小学",
+    "name": "南京市扬子第二小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市扬子第三小学",
+    "name": "南京市扬子第三小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市扬子第四小学",
+    "name": "南京市扬子第四小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市葛塘中心小学",
+    "name": "南京市葛塘中心小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市长城小学",
+    "name": "南京市长城小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市第一中学江北新区分校小学部",
+    "name": "南京市第一中学江北新区分校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京大厂民办育英第二外国语学校中央商务区学校小学",
+    "name": "南京（大厂）民办育英第二外国语学校中央商务区学校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区浦厂小学",
+    "name": "南京江北新区浦厂小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京晓庄学院顶山实验小学",
+    "name": "南京晓庄学院顶山实验小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京工业大学实验小学",
+    "name": "南京工业大学实验小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京一中江北新区教育集团第一小学",
+    "name": "南京一中江北新区教育集团第一小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京一中江北新区教育集团第二小学",
+    "name": "南京一中江北新区教育集团第二小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京信息工程大学附属高新实验小学",
+    "name": "南京信息工程大学附属高新实验小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区永丰小学",
+    "name": "南京江北新区永丰小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区六一小学",
+    "name": "南京江北新区六一小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区浦口外国语学校小学部",
+    "name": "南京江北新区浦口外国语学校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区鼎泰实验小学",
+    "name": "南京江北新区鼎泰实验小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区浦口实验小学",
+    "name": "南京江北新区浦口实验小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区浦口实验小学浦园路分校",
+    "name": "南京江北新区浦口实验小学浦园路分校",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区浦口实验小学万江分校",
+    "name": "南京江北新区浦口实验小学万江分校",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区泰山小学",
+    "name": "南京江北新区泰山小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市力学小学海德北岸分校",
+    "name": "南京市力学小学海德北岸分校",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区铁路小学",
+    "name": "南京江北新区铁路小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市第二十九中学天润城分校小学部",
+    "name": "南京市第二十九中学天润城分校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区外国语小学原浦口外国语学校高新小学",
+    "name": "南京江北新区外国语小学（原浦口外国语学校高新小学）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市琅琊路小学分校天润城小学",
+    "name": "南京市琅琊路小学分校天润城小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市琅琊路小学柳洲东路分校",
+    "name": "南京市琅琊路小学柳洲东路分校",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市北京东路小学分校红太阳小学",
+    "name": "南京市北京东路小学分校红太阳小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区沿江小学",
+    "name": "南京江北新区沿江小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区浦洲路小学",
+    "name": "南京江北新区浦洲路小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区玉带实验学校小学部",
+    "name": "南京江北新区玉带实验学校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京外国语学校江北新区学校小学部",
+    "name": "南京外国语学校江北新区学校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市江浦实验小学",
+    "name": "南京市江浦实验小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区实验学校小学部",
+    "name": "南京市浦口区实验学校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区新世纪小学",
+    "name": "南京市浦口区新世纪小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区珠江小学",
+    "name": "南京市浦口区珠江小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市中华中学浦口雨山小学",
+    "name": "南京市中华中学浦口雨山小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区新浦实验小学",
+    "name": "南京市浦口区新浦实验小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区行知小学",
+    "name": "南京市浦口区行知小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区高旺小学",
+    "name": "南京市浦口区高旺小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京审计大学实验学校小学部",
+    "name": "南京审计大学实验学校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市江浦实验小学滨江分校",
+    "name": "南京市江浦实验小学滨江分校",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市金陵中学浦口分校小学部",
+    "name": "南京市金陵中学浦口分校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市游府西街小学浦口分校",
+    "name": "南京市游府西街小学浦口分校",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市第一中学浦口分校小学部",
+    "name": "南京市第一中学浦口分校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区永宁小学",
+    "name": "南京市浦口区永宁小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区永宁学校小学部",
+    "name": "南京市浦口区永宁学校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区车站小学",
+    "name": "南京市浦口区车站小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区大桥小学",
+    "name": "南京市浦口区大桥小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区汤泉小学",
+    "name": "南京市浦口区汤泉小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区星甸小学",
+    "name": "南京市浦口区星甸小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区石桥小学",
+    "name": "南京市浦口区石桥小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区乌江学校小学部",
+    "name": "南京市浦口区乌江学校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市第一中学浦口区桥林新城小学",
+    "name": "南京市第一中学浦口区桥林新城小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区陡岗小学",
+    "name": "南京市浦口区陡岗小学",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区实验学校桥林新城分校小学部",
+    "name": "南京市浦口区实验学校桥林新城分校（小学部）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年小学招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市旭东中学",
+    "name": "南京市旭东中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市南化第二中学",
+    "name": "南京市南化第二中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市扬子第一中学",
+    "name": "南京市扬子第一中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市扬子第一中学松杨路分校",
+    "name": "南京市扬子第一中学松杨路分校",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市九龙中学",
+    "name": "南京市九龙中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市第二十九中学天润城分校初中部",
+    "name": "南京市第二十九中学天润城分校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市第二十九中学柳洲东路分校",
+    "name": "南京市第二十九中学柳洲东路分校",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市沿江中学",
+    "name": "南京市沿江中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市金陵中学江北分校",
+    "name": "南京市金陵中学江北分校",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区浦厂中学",
+    "name": "南京江北新区浦厂中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京信息工程大学附属中学",
+    "name": "南京信息工程大学附属中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区实验初级中学",
+    "name": "南京江北新区实验初级中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区浦口外国语学校初中部",
+    "name": "南京江北新区浦口外国语学校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市第一中学泰山分校",
+    "name": "南京市第一中学泰山分校",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市第一中学江北新区分校初中部",
+    "name": "南京市第一中学江北新区分校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区外国语学校原浦口外国语学校高新分校",
+    "name": "南京江北新区外国语学校（原浦口外国语学校高新分校）",
+    "aliases": [],
+    "level": "primary",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京江北新区玉带实验学校初中部",
+    "name": "南京江北新区玉带实验学校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京一中明发滨江南浦路中学",
+    "name": "南京一中明发滨江南浦路中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市第一中学工业大学初级中学",
+    "name": "南京市第一中学工业大学初级中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京大厂民办育英第二外国语学校中央商务区学校初中",
+    "name": "南京（大厂）民办育英第二外国语学校中央商务区学校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京外国语学校江北新区学校初中部",
+    "name": "南京外国语学校江北新区学校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区第三中学",
+    "name": "南京市浦口区第三中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区第四中学",
+    "name": "南京市浦口区第四中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区行知中学",
+    "name": "南京市浦口区行知中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区实验学校初中部",
+    "name": "南京市浦口区实验学校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市金陵中学浦口分校初中部",
+    "name": "南京市金陵中学浦口分校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京审计大学实验学校初中部",
+    "name": "南京审计大学实验学校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市中华中学浦口雨山中学",
+    "name": "南京市中华中学浦口雨山中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市中华中学浦口城南中学",
+    "name": "南京市中华中学浦口城南中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市第一中学浦口分校初中部",
+    "name": "南京市第一中学浦口分校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区汤泉中学",
+    "name": "南京市浦口区汤泉中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区乌江学校初中部",
+    "name": "南京市浦口区乌江学校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区桥林中学",
+    "name": "南京市浦口区桥林中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区实验学校桥林新城分校初中部",
+    "name": "南京市浦口区实验学校桥林新城分校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区星甸中学",
+    "name": "南京市浦口区星甸中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区石桥中学",
+    "name": "南京市浦口区石桥中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区永宁学校初中部",
+    "name": "南京市浦口区永宁学校（初中部）",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
+  },
+  {
+    "id": "njs-江北新区（浦口区）-南京市浦口区大桥中学",
+    "name": "南京市浦口区大桥中学",
+    "aliases": [],
+    "level": "junior",
+    "type": "public",
+    "district": "江北新区（浦口区）",
+    "hasAttendanceZone": true,
+    "admissionMethod": "施教区登记入学",
+    "foundedYear": null,
+    "source": "官方施教区文件：南京江北新区（浦口区）2026年初中招生入学工作实施方案",
+    "sourceGrade": "official",
+    "verifiedAt": "2026-05-08"
   }
 ]

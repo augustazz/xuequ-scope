@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Nanjing school-district finder",
-    "description": "Browse a static ranking of Nanjing primary and junior schools, then open each school's district-home candidates. Adjust budget, the three housing weights (total price, comfort, unit price), and the school weight α; totals and order update in sync. Demo data, not an official ranking.",
+    "title": "Nanjing School Information Directory",
+    "description": "Browse school profiles, annual attendance zones, linked community records, and sourced tags. No recommendation score or composite rating is calculated.",
     "detail": "docs/DETAIL.md"
   }
 }

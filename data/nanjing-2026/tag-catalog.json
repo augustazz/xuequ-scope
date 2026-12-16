@@ -1,0 +1,78 @@
+[
+  {
+    "id": "four-star-high-school-rate",
+    "label": "四星级高中录取率",
+    "entityTypes": ["school"],
+    "category": "升学表现",
+    "valueType": "percentage",
+    "evidenceRequired": true,
+    "requiredContext": ["yearOrCohort", "numerator", "denominator"]
+  },
+  {
+    "id": "teaching-staff",
+    "label": "师资信息",
+    "entityTypes": ["school"],
+    "category": "师资与教学",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "teaching-atmosphere",
+    "label": "教学氛围",
+    "entityTypes": ["school"],
+    "category": "师资与教学",
+    "valueType": "enum",
+    "options": ["偏重成绩", "作业压力较小", "暂无可靠资料"],
+    "evidenceRequired": true
+  },
+  {
+    "id": "class-size",
+    "label": "班级规模",
+    "entityTypes": ["school"],
+    "category": "师资与教学",
+    "valueType": "number",
+    "unit": "人/班",
+    "evidenceRequired": true
+  },
+  {
+    "id": "course-features",
+    "label": "课程特色",
+    "entityTypes": ["school"],
+    "category": "办学特色",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "community-age",
+    "label": "建成年代",
+    "entityTypes": ["community"],
+    "category": "房屋信息",
+    "valueType": "year",
+    "evidenceRequired": true
+  },
+  {
+    "id": "property-service",
+    "label": "物业服务",
+    "entityTypes": ["community"],
+    "category": "居住环境",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "nearby-amenities",
+    "label": "周边配套",
+    "entityTypes": ["community"],
+    "category": "居住环境",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "walk-to-school",
+    "label": "步行到校距离",
+    "entityTypes": ["community"],
+    "category": "通学信息",
+    "valueType": "number",
+    "unit": "米",
+    "evidenceRequired": true
+  }
+]
