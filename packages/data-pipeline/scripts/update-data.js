@@ -36,7 +36,7 @@ import { listCities, loadCity, channelsFor, expandKeyword, channelReport } from 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
 const stamp = () => new Date().toISOString()
 
-/** 解析 CLI：支持 `--city nanjing`、`--pages N`。 */
+/** 解析 CLI：支持 `--city nanjing`、`--pages N`、`--districts 区名...`。 */
 function parseArgs(argv) {
   const args = { _: [], flags: {} }
   for (let i = 0; i < argv.length; i += 1) {
@@ -47,6 +47,12 @@ function parseArgs(argv) {
     } else if (token === '--pages') {
       args.flags.pages = Number(argv[i + 1])
       i += 1
+    } else if (token === '--districts') {
+      args.flags.districts = []
+      while (argv[i + 1] && !argv[i + 1].startsWith('--')) {
+        args.flags.districts.push(argv[i + 1])
+        i += 1
+      }
     } else {
       args._.push(token)
     }
@@ -193,7 +199,8 @@ async function updateSchoolDirectory() {
   // 通过公告搜索找各区的"义务教育学校名录"
   const notices = []
   const seen = new Set()
-  for (const district of config.coreDistricts ?? config.districts ?? []) {
+  const selectedDistricts = cli.flags.districts ?? config.coreDistricts ?? config.districts ?? []
+  for (const district of selectedDistricts) {
     for (const template of channel.queries ?? ['{district} {year} 义务教育学校名录']) {
       const keyword = expandKeyword(template, { district, year, city })
       try {
@@ -241,13 +248,18 @@ async function updateSchoolDirectory() {
     }
   }
 
-  writeJson(path.join(sourcesDir, 'school-directory.json'), {
+  const directoryPath = path.join(sourcesDir, 'school-directory.json')
+  const previous = readJson(directoryPath, { directories: [] })
+  const mergedDirectories = new Map((previous.directories ?? []).map((directory) => [directory.url, directory]))
+  for (const directory of directories) mergedDirectories.set(directory.url, directory)
+  writeJson(directoryPath, {
     city,
     year,
     generatedAt: stamp(),
     channel: channel.id,
     note: '区教育局义务教育学校名录：名称、地址、办学类型；不含评分。',
-    directories,
+    districts: selectedDistricts,
+    directories: [...mergedDirectories.values()],
   })
   const total = directories.reduce((sum, d) => sum + d.schools.length, 0)
   // 与正式 schools.json 做对照，产出差异报告（只读，不改正式数据）
@@ -275,7 +287,10 @@ async function updateListings() {
   const districts = parseDistrictFilters(base.html)
   console.log('  区域编号:', JSON.stringify(districts))
 
-  const wanted = (config.coreDistricts ?? config.districts ?? []).filter((name) => districts[name] !== undefined)
+  const configuredDistricts = config.coreDistricts ?? config.districts ?? []
+  const listingDistricts = configuredDistricts.flatMap((name) =>
+    name === '江北新区（浦口区）' ? ['浦口区'] : [name])
+  const wanted = [...new Set(listingDistricts)].filter((name) => districts[name] !== undefined)
   const maxPages = cli.flags.pages ?? channel.pagesPerDistrict ?? 2
   const listings = []
   const failures = []

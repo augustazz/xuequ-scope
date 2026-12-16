@@ -112,7 +112,7 @@ test('tool lists schools by level, type and district', () => {
   assert.ok(jianye.text.includes('建邺区'))
 })
 
-test('tool returns school detail with housing candidates and confidence', () => {
+test('tool returns school profile with annual zone and linked communities', () => {
   const fake = fakeCtx()
   apply(fake.ctx)
   const tool = fake.tools[0]
@@ -120,9 +120,10 @@ test('tool returns school detail with housing candidates and confidence', () => 
   const withCandidates = snapshot.zones.find((zone) => zone.communities.length > 0)
   const school = snapshot.schools.find((item) => item.id === withCandidates.schoolId)
   const detail = tool.execute({ action: 'school_detail', school: school.name })
-  assert.equal(detail.count, snapshot.housingBySchool[school.id].rows.length)
+  assert.equal(detail.count, withCandidates.communities.length)
   assert.ok(detail.text.includes(school.name))
-  assert.match(detail.text, /学区房候选/)
+  assert.match(detail.text, /施教区（2026）/)
+  assert.match(detail.text, /关联小区/)
 
   const byId = tool.execute({ action: 'school_detail', school: school.id })
   assert.equal(byId.count, detail.count)

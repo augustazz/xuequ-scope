@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "schoolId": "njs-江北新区（浦口区）-南京信息工程大学附属高新实验小学",
+  "researchStatus": "published",
+  "lastReviewedAt": "2026-12-16",
+  "summary": "学校公开交流材料记录其建设足球、排球、乒乓球和跆拳道运动队，并设有学生体育俱乐部；区级督导材料还记录该校设置“心立方”合育未来中心，且获评全国青少年校园足球特色学校。",
+  "claims": [
+    {
+      "id": "nuist-highxin-sports-programs-2025",
+      "dimension": "student-development",
+      "title": "体育项目与学生俱乐部",
+      "description": "2025 年学校交流材料介绍已建立足球、排球、乒乓球和跆拳道四个项目的高水平运动队，并成立 35 支学生体育俱乐部。",
+      "claimType": "school-self-description",
+      "scope": { "type": "school", "name": "南京信息工程大学附属高新实验小学" },
+      "yearOrCohort": "2025 年学校交流材料",
+      "evidenceIds": ["src-nuist-highxin-sports-2025"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "student-sport-programs", "value": "足球、排球、乒乓球、跆拳道 4 个项目运动队" },
+        { "tagId": "after-school-clubs", "value": "35 支学生体育俱乐部" }
+      ]
+    },
+    {
+      "id": "nuist-highxin-football-recognition-2024",
+      "dimension": "recognition",
+      "title": "校园足球特色学校认定",
+      "description": "南京江北新区教育和社会保障局公布，该校入选 2024 年度全国青少年校园足球特色学校名单。",
+      "claimType": "recognition",
+      "scope": { "type": "school", "name": "南京信息工程大学附属高新实验小学" },
+      "yearOrCohort": "2024 年度认定，2025 年公布",
+      "evidenceIds": ["src-jbx-football-recognition-2024"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "public-program-recognition", "value": "全国青少年校园足球特色学校（2024 年度）" }
+      ]
+    },
+    {
+      "id": "nuist-highxin-family-center-2025",
+      "dimension": "partnership",
+      "title": "心立方合育未来中心",
+      "description": "2025 年 12 月区级督导报告将该校列为设有家长驿站的学校，记录“心立方”合育未来中心为校家沟通、亲子活动、家庭教育指导和家长互助提供活动场域。",
+      "claimType": "documented-practice",
+      "scope": { "type": "school", "name": "南信大高新实小" },
+      "yearOrCohort": "2025 年 12 月督导报告",
+      "evidenceIds": ["src-jbx-supervision-2025-12"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "family-education-program", "value": "心立方合育未来中心：校家沟通、亲子活动、家庭教育指导和家长互助" }
+      ]
+    }
+  ]
+}

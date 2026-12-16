@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "schoolId": "njs-江北新区（浦口区）-南京江北新区外国语小学原浦口外国语学校高新小学",
+  "researchStatus": "published",
+  "lastReviewedAt": "2026-12-16",
+  "identityNote": "历史督导材料使用“南京江北新区浦口外国语学校高新小学”；当前学校名录以“南京江北新区外国语小学（原浦口外国语学校高新小学）”记录，按名称沿革对应。",
+  "summary": "公开督导材料记录该校有多类型课后社团、学生成长导师机制，并与龙山社区开展研学和家庭教育活动。",
+  "claims": [
+    {
+      "id": "pukou-fl-high-tech-clubs-2024",
+      "dimension": "curriculum",
+      "title": "课后社团与特色活动",
+      "description": "2024 年区级督导报告记录课后服务社团 45 类，重点打造京剧、太极和民乐社团；周末及假期活动还包括武术、轮滑、机器人和啦啦操。该数量为报告年度口径。",
+      "claimType": "documented-practice",
+      "scope": { "type": "school", "name": "浦口外国语学校高新小学" },
+      "yearOrCohort": "2024 年督导报告",
+      "evidenceIds": ["src-jbx-supervision-2024-10"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "after-school-clubs", "value": "45 类" },
+        { "tagId": "club-themes", "value": "京剧、太极、民乐、武术、轮滑、机器人、啦啦操" },
+        { "tagId": "public-program-recognition", "value": "2023 年南京市义务教育阶段学校课后服务优质课程评比市级一等奖" }
+      ]
+    },
+    {
+      "id": "pukou-fl-high-tech-student-mentoring-2025",
+      "dimension": "student-support",
+      "title": "全员关爱导师制",
+      "description": "2025 年督导报告描述“日观察、周谈话、月会商”工作环节，并记录“一生一策、一生一档”及结合班级情况制定个性化育人方案。",
+      "claimType": "documented-practice",
+      "scope": { "type": "school", "name": "浦口外国语学校高新小学" },
+      "yearOrCohort": "2025 年督导报告",
+      "evidenceIds": ["src-jbx-supervision-2025-01"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "student-growth-support", "value": "日观察、周谈话、月会商；一生一策、一生一档" }
+      ]
+    },
+    {
+      "id": "pukou-fl-high-tech-community-program-2025",
+      "dimension": "partnership",
+      "title": "兰山小龙人健康成长计划",
+      "description": "2025 年督导报告记录该校与龙山社区共同开展大学、科技园区和红色基地研学，并开展国学宣讲及家庭教育直播答疑。",
+      "claimType": "documented-practice",
+      "scope": { "type": "school", "name": "浦口外国语学校高新小学" },
+      "yearOrCohort": "2025 年督导报告",
+      "evidenceIds": ["src-jbx-supervision-2025-12"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "school-community-collaboration", "value": "与龙山社区共建研学、国学宣讲和家庭教育活动" }
+      ]
+    },
+    {
+      "id": "pukou-fl-high-tech-family-station-2025",
+      "dimension": "partnership",
+      "title": "合育未来家长驿站",
+      "description": "2025 年 12 月区级督导报告记录该校设有“合育未来”家长驿站，并开展育儿经验分享、家庭教育讲座和校家共育交流。",
+      "claimType": "documented-practice",
+      "scope": { "type": "school", "name": "浦外高新小学" },
+      "yearOrCohort": "2025 年 12 月督导报告",
+      "evidenceIds": ["src-jbx-supervision-2025-12"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "family-education-program", "value": "合育未来家长驿站；育儿经验分享、家庭教育讲座和校家共育交流" }
+      ]
+    },
+    {
+      "id": "pukou-fl-high-tech-football-recognition-2024",
+      "dimension": "recognition",
+      "title": "校园足球特色学校认定",
+      "description": "南京江北新区教育和社会保障局公布，该校入选 2024 年度全国青少年校园足球特色学校名单。",
+      "claimType": "recognition",
+      "scope": { "type": "school", "name": "南京江北新区浦口外国语学校高新小学" },
+      "yearOrCohort": "2024 年度认定，2025 年公布",
+      "evidenceIds": ["src-jbx-football-recognition-2024"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "public-program-recognition", "value": "全国青少年校园足球特色学校（2024 年度）" }
+      ]
+    }
+  ]
+}

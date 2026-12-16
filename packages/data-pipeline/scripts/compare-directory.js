@@ -64,7 +64,7 @@ for (const school of schools) {
   const hit = byName.get(normalize(school.name))
   if (hit) {
     const conflicts = []
-    if (hit.ownership !== school.type) conflicts.push(`性质：正式=${school.type} 名录=${hit.ownership}`)
+    if (hit.ownership !== 'unknown' && hit.ownership !== school.type) conflicts.push(`性质：正式=${school.type} 名录=${hit.ownership}`)
     const hitLevel = directoryLevel(hit)
     if (hitLevel !== school.level) conflicts.push(`学段：正式=${school.level} 名录=${hitLevel}`)
     matches.push({

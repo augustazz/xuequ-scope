@@ -1,1 +1,311 @@
-[]
+[
+  {
+    "id": "research-no1-jiangbei-paperless-assessment-2025-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京市第一中学江北新区分校小学部",
+    "tagId": "learning-assessment-practice",
+    "value": "低年级无纸化评价：一年级 8 个游园关卡，二年级开展分学科能力闯关",
+    "claimId": "no1-jiangbei-paperless-assessment-2025",
+    "evidenceIds": [
+      "src-jbx-supervision-2026-01"
+    ],
+    "yearOrCohort": "2026 年 1 月督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202602/t20260212_5792844.html",
+    "source": "南京江北新区教育局：南京江北新区2026年1月中小学挂牌督导工作报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-nuist-primary-afterschool-clubs-2024-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京信息工程大学附属实验小学",
+    "tagId": "after-school-clubs",
+    "value": "92 个：校级 26 个、校外第三方 66 个",
+    "claimId": "nuist-primary-afterschool-clubs-2024",
+    "evidenceIds": [
+      "src-jbx-supervision-2024-10"
+    ],
+    "yearOrCohort": "2024 年督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202411/t20241121_5015866.html",
+    "source": "南京江北新区教育局：江北新区2024年10月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-nuist-primary-afterschool-clubs-2024-2",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京信息工程大学附属实验小学",
+    "tagId": "club-themes",
+    "value": "体育、艺术、劳动、科技",
+    "claimId": "nuist-primary-afterschool-clubs-2024",
+    "evidenceIds": [
+      "src-jbx-supervision-2024-10"
+    ],
+    "yearOrCohort": "2024 年督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202411/t20241121_5015866.html",
+    "source": "南京江北新区教育局：江北新区2024年10月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-nuist-primary-afterschool-clubs-2024-3",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京信息工程大学附属实验小学",
+    "tagId": "school-community-collaboration",
+    "value": "校内教师牵头，统筹街道社区、家长志愿者和校外机构",
+    "claimId": "nuist-primary-afterschool-clubs-2024",
+    "evidenceIds": [
+      "src-jbx-supervision-2024-10"
+    ],
+    "yearOrCohort": "2024 年督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202411/t20241121_5015866.html",
+    "source": "南京江北新区教育局：江北新区2024年10月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-nuist-highxin-sports-programs-2025-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京信息工程大学附属高新实验小学",
+    "tagId": "student-sport-programs",
+    "value": "足球、排球、乒乓球、跆拳道 4 个项目运动队",
+    "claimId": "nuist-highxin-sports-programs-2025",
+    "evidenceIds": [
+      "src-nuist-highxin-sports-2025"
+    ],
+    "yearOrCohort": "2025 年学校交流材料",
+    "sourceUrl": "https://ste.nuist.edu.cn/2025/0611/c4292a288167/page.htm",
+    "source": "南京信息工程大学体育部：南京信息工程大学附属高新实验小学来校交流",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-nuist-highxin-sports-programs-2025-2",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京信息工程大学附属高新实验小学",
+    "tagId": "after-school-clubs",
+    "value": "35 支学生体育俱乐部",
+    "claimId": "nuist-highxin-sports-programs-2025",
+    "evidenceIds": [
+      "src-nuist-highxin-sports-2025"
+    ],
+    "yearOrCohort": "2025 年学校交流材料",
+    "sourceUrl": "https://ste.nuist.edu.cn/2025/0611/c4292a288167/page.htm",
+    "source": "南京信息工程大学体育部：南京信息工程大学附属高新实验小学来校交流",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-nuist-highxin-football-recognition-2024-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京信息工程大学附属高新实验小学",
+    "tagId": "public-program-recognition",
+    "value": "全国青少年校园足球特色学校（2024 年度）",
+    "claimId": "nuist-highxin-football-recognition-2024",
+    "evidenceIds": [
+      "src-jbx-football-recognition-2024"
+    ],
+    "yearOrCohort": "2024 年度认定，2025 年公布",
+    "sourceUrl": "https://njna.nanjing.gov.cn/xwzx/bmdt/202505/t20250528_5572753.html",
+    "source": "南京江北新区教育和社会保障局：新区6所学校入选2024年度全国青少年校园足球特色学校",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-nuist-highxin-family-center-2025-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京信息工程大学附属高新实验小学",
+    "tagId": "family-education-program",
+    "value": "心立方合育未来中心：校家沟通、亲子活动、家庭教育指导和家长互助",
+    "claimId": "nuist-highxin-family-center-2025",
+    "evidenceIds": [
+      "src-jbx-supervision-2025-12"
+    ],
+    "yearOrCohort": "2025 年 12 月督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202601/t20260121_5774840.html",
+    "source": "南京江北新区教育局：江北新区2025年12月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-puyuan-character-education-cooperation-2025-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京江北新区浦口实验小学浦园路分校",
+    "tagId": "school-community-collaboration",
+    "value": "依托省级品格提升项目构建校家社协同育人课程体系",
+    "claimId": "puyuan-character-education-cooperation-2025",
+    "evidenceIds": [
+      "src-jbx-supervision-2025-01",
+      "src-jbx-supervision-2025-12"
+    ],
+    "yearOrCohort": "2025 年督导报告及 2026 年 1 月复核报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202503/t20250303_5086554.html",
+    "source": "南京江北新区教育局：江北新区2025年1月中小学挂牌督导报告；南京江北新区教育局：江北新区2025年12月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-puyuan-character-education-cooperation-2025-2",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京江北新区浦口实验小学浦园路分校",
+    "tagId": "school-based-program",
+    "value": "友好儿童的阳光圃园联盟浸润行动；三进三联合公益行动",
+    "claimId": "puyuan-character-education-cooperation-2025",
+    "evidenceIds": [
+      "src-jbx-supervision-2025-01",
+      "src-jbx-supervision-2025-12"
+    ],
+    "yearOrCohort": "2025 年督导报告及 2026 年 1 月复核报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202503/t20250303_5086554.html",
+    "source": "南京江北新区教育局：江北新区2025年1月中小学挂牌督导报告；南京江北新区教育局：江北新区2025年12月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-puyuan-character-education-cooperation-2025-3",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京江北新区浦口实验小学浦园路分校",
+    "tagId": "family-education-program",
+    "value": "家语心屋·圃园联盟家庭教育指导服务中心",
+    "claimId": "puyuan-character-education-cooperation-2025",
+    "evidenceIds": [
+      "src-jbx-supervision-2025-01",
+      "src-jbx-supervision-2025-12"
+    ],
+    "yearOrCohort": "2025 年督导报告及 2026 年 1 月复核报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202503/t20250303_5086554.html",
+    "source": "南京江北新区教育局：江北新区2025年1月中小学挂牌督导报告；南京江北新区教育局：江北新区2025年12月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-pukou-fl-high-tech-clubs-2024-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京江北新区外国语小学原浦口外国语学校高新小学",
+    "tagId": "after-school-clubs",
+    "value": "45 类",
+    "claimId": "pukou-fl-high-tech-clubs-2024",
+    "evidenceIds": [
+      "src-jbx-supervision-2024-10"
+    ],
+    "yearOrCohort": "2024 年督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202411/t20241121_5015866.html",
+    "source": "南京江北新区教育局：江北新区2024年10月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-pukou-fl-high-tech-clubs-2024-2",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京江北新区外国语小学原浦口外国语学校高新小学",
+    "tagId": "club-themes",
+    "value": "京剧、太极、民乐、武术、轮滑、机器人、啦啦操",
+    "claimId": "pukou-fl-high-tech-clubs-2024",
+    "evidenceIds": [
+      "src-jbx-supervision-2024-10"
+    ],
+    "yearOrCohort": "2024 年督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202411/t20241121_5015866.html",
+    "source": "南京江北新区教育局：江北新区2024年10月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-pukou-fl-high-tech-clubs-2024-3",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京江北新区外国语小学原浦口外国语学校高新小学",
+    "tagId": "public-program-recognition",
+    "value": "2023 年南京市义务教育阶段学校课后服务优质课程评比市级一等奖",
+    "claimId": "pukou-fl-high-tech-clubs-2024",
+    "evidenceIds": [
+      "src-jbx-supervision-2024-10"
+    ],
+    "yearOrCohort": "2024 年督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202411/t20241121_5015866.html",
+    "source": "南京江北新区教育局：江北新区2024年10月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-pukou-fl-high-tech-student-mentoring-2025-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京江北新区外国语小学原浦口外国语学校高新小学",
+    "tagId": "student-growth-support",
+    "value": "日观察、周谈话、月会商；一生一策、一生一档",
+    "claimId": "pukou-fl-high-tech-student-mentoring-2025",
+    "evidenceIds": [
+      "src-jbx-supervision-2025-01"
+    ],
+    "yearOrCohort": "2025 年督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202503/t20250303_5086554.html",
+    "source": "南京江北新区教育局：江北新区2025年1月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-pukou-fl-high-tech-community-program-2025-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京江北新区外国语小学原浦口外国语学校高新小学",
+    "tagId": "school-community-collaboration",
+    "value": "与龙山社区共建研学、国学宣讲和家庭教育活动",
+    "claimId": "pukou-fl-high-tech-community-program-2025",
+    "evidenceIds": [
+      "src-jbx-supervision-2025-12"
+    ],
+    "yearOrCohort": "2025 年督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202601/t20260121_5774840.html",
+    "source": "南京江北新区教育局：江北新区2025年12月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-pukou-fl-high-tech-family-station-2025-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京江北新区外国语小学原浦口外国语学校高新小学",
+    "tagId": "family-education-program",
+    "value": "合育未来家长驿站；育儿经验分享、家庭教育讲座和校家共育交流",
+    "claimId": "pukou-fl-high-tech-family-station-2025",
+    "evidenceIds": [
+      "src-jbx-supervision-2025-12"
+    ],
+    "yearOrCohort": "2025 年 12 月督导报告",
+    "sourceUrl": "https://njna.nanjing.gov.cn/njsjbxqglwyh/202601/t20260121_5774840.html",
+    "source": "南京江北新区教育局：江北新区2025年12月中小学挂牌督导报告",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "research-pukou-fl-high-tech-football-recognition-2024-1",
+    "entityType": "school",
+    "entityId": "njs-江北新区（浦口区）-南京江北新区外国语小学原浦口外国语学校高新小学",
+    "tagId": "public-program-recognition",
+    "value": "全国青少年校园足球特色学校（2024 年度）",
+    "claimId": "pukou-fl-high-tech-football-recognition-2024",
+    "evidenceIds": [
+      "src-jbx-football-recognition-2024"
+    ],
+    "yearOrCohort": "2024 年度认定，2025 年公布",
+    "sourceUrl": "https://njna.nanjing.gov.cn/xwzx/bmdt/202505/t20250528_5572753.html",
+    "source": "南京江北新区教育和社会保障局：新区6所学校入选2024年度全国青少年校园足球特色学校",
+    "reviewStatus": "verified",
+    "publicationStatus": "public",
+    "updatedAt": "2026-12-16"
+  }
+]

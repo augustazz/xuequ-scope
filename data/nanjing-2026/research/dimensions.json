@@ -1,0 +1,8 @@
+[
+  { "id": "curriculum", "label": "课程与活动" },
+  { "id": "student-support", "label": "学生成长支持" },
+  { "id": "partnership", "label": "校家社协同" },
+  { "id": "recognition", "label": "特色认定" },
+  { "id": "teaching-practice", "label": "教学实践" },
+  { "id": "student-development", "label": "学生发展" }
+]

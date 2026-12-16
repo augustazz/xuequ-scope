@@ -15,10 +15,20 @@ node packages/data-pipeline/scripts/update-data.js listings        # 只抓二�
 node packages/data-pipeline/scripts/update-data.js import-deals <prices.csv>  # 导入人工核对的成交价
 node packages/data-pipeline/scripts/update-data.js validate        # 校验当前正式数据集
 node packages/data-pipeline/scripts/update-data.js snapshot        # 只重建快照
+node packages/data-pipeline/scripts/build-school-research.js      # 校验学校研究档案并生成正式标签值
+npm run research                                                    # 生成标签和画像，并同步平台快照
 LISTING_PAGES=3 node packages/data-pipeline/scripts/update-data.js listings   # 每区多抓几页
 ```
 
 也可用 `npm run update` / `update:announcements` / `update:listings`。
+
+## 学校特色画像
+
+学校特色研究材料按单校维护在 `data/nanjing-2026/research/schools/`，来源注册表在同目录的 `sources.json`。每条主张记录适用学校/校区、年份、来源 ID、核验和发布状态及对应标签。机器构建只输出 `verified` 且 `public` 的主张；学校 ID、来源引用或标签词典校验失败时停止，不生成部分发布结果。
+
+修改研究档案后运行 `npm run research`。流程先执行 `build-school-research.js` 校验来源和标签定义，生成 `tag-values.json` 与 `research/published-profiles.json`，再调用 `build-snapshot.js` 更新正式快照、静态站点和 DSH 插件副本。常规 `update-data.js all` 不会覆盖学校研究档案。
+
+采集来源发现与正式发布分离：官网、教育主管部门和政府报道的搜索结果应先人工确认学校身份及校区范围，再写入研究档案；自动发现结果不能直接成为公开标签。新增学校或城市可沿用同一目录结构和档案 schema。
 
 ## 数据源与验证结果（2026-12-15 实测）
 

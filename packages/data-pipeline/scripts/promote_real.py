@@ -30,8 +30,9 @@ DATA_DIR = os.path.join(ROOT, "data", "nanjing-2026")
 SOURCES_DIR = os.path.join(DATA_DIR, "sources")
 
 # 这些区的施教区有官方来源，可以纳入
-SUPPORTED_DISTRICTS = ("鼓楼区", "玄武区", "秦淮区", "建邺区", "雨花台区", "栖霞区", "浦口区", "江北新区", "江北新区（浦口区）")
-TARGET_DISTRICTS = ("鼓楼区", "玄武区", "秦淮区", "建邺区", "雨花台区", "栖霞区", "浦口区", "江北新区")
+TARGET_DISTRICTS = ("鼓楼区", "玄武区", "秦淮区", "建邺区", "雨花台区", "栖霞区", "江北新区（浦口区）")
+SUPPORTED_DISTRICTS = TARGET_DISTRICTS
+LISTING_DISTRICTS = (*TARGET_DISTRICTS, "浦口区", "江北新区")
 # 学校名里不属于校名的前缀噪声
 NOISE = re.compile(r"^(西片|东片|中片)[:：]")
 
@@ -139,6 +140,7 @@ def main():
     args = parser.parse_args()
 
     zones_src = load_source("zone-attachments.json")
+    school_directory = load_source("school-directory.json")
     yuhua_source_path = os.path.join(SOURCES_DIR, "yuhua-2026-primary-zones.json")
     if os.path.exists(yuhua_source_path):
         with open(yuhua_source_path, encoding="utf-8") as handle:
@@ -166,15 +168,16 @@ def main():
     communities = []
     price_for = {}
     for item in listings["communities"]:
-        if item["district"] not in TARGET_DISTRICTS:
+        if item["district"] not in LISTING_DISTRICTS:
             continue
         cid = f"njc-{item['district']}-{re.sub(r'[^0-9A-Za-z\u4e00-\u9fa5]', '', item['communityName'])[:18]}"
+        district = "江北新区（浦口区）" if item["district"] in ("浦口区", "江北新区") else item["district"]
         communities.append(
             {
                 "id": cid,
                 "name": item["communityName"],
-                "district": item["district"],
-                "address": f"{item['district']}（来源：南京网上房地产挂牌页）",
+                "district": district,
+                "address": f"{district}（来源：南京网上房地产挂牌页）",
                 # 舒适度子项无公开来源，留 null，不编造
                 "buildYear": None,
                 "plotRatio": None,
@@ -272,7 +275,7 @@ def main():
                     )
                     zones.append(
                         {
-                            "id": f"njz-{district}-{re.sub(r'[^0-9A-Za-z\u4e00-\u9fa5]', '', name)[:20]}",
+                            "id": f"njz-{district}-{re.sub(r'[^0-9A-Za-z\u4e00-\u9fa5]', '', name)[:20]}-{level}",
                             "schoolId": sid,
                             "year": args.year,
                             "scopeText": scope,
@@ -290,6 +293,46 @@ def main():
                         }
                     )
 
+    # District-specific official school rosters supplement zone-derived schools.
+    # A roster entry alone never creates a school attendance zone.
+    school_keys = {
+        (school["district"], re.sub(r"[\s（）()·\-—]", "", school["name"]).removeprefix("南京市"))
+        for school in schools
+    }
+    directory_districts = set()
+    for directory in school_directory.get("directories", []):
+        district = directory.get("district")
+        if district not in TARGET_DISTRICTS:
+            continue
+        for item in directory.get("schools", []):
+            if item.get("level") not in ("primary", "junior"):
+                continue
+            name = re.sub(r"\s+", "", item.get("name", ""))
+            normalized_name = re.sub(r"[（）()·\-—]", "", name).removeprefix("南京市")
+            key = (district, normalized_name)
+            if len(name) < 4 or key in school_keys:
+                continue
+            school_keys.add(key)
+            directory_districts.add(district)
+            schools.append(
+                {
+                    "id": f"njs-{district}-{re.sub(r'[^0-9A-Za-z\u4e00-\u9fa5]', '', name)[:24]}",
+                    "name": name,
+                    "aliases": [],
+                    "level": item["level"],
+                    "type": item.get("ownership") if item.get("ownership") in ("public", "private", "unknown") else "public",
+                    "district": district,
+                    "address": item.get("address"),
+                    "hasAttendanceZone": False,
+                    "admissionMethod": "招生名录；施教区资料暂无",
+                    "foundedYear": None,
+                    "source": f"官方学校名录：{directory.get('title')}（{directory.get('publishedAt') or '发布日期未知'}）",
+                    "sourceUrl": directory.get("url"),
+                    "sourcePublishedAt": directory.get("publishedAt"),
+                    "sourceGrade": "official",
+                }
+            )
+
     # ---------- 4. 元数据：状态与免责声明 ----------
     verified_zones = sum(1 for z in zones if z["verified"])
     matchable_zones = sum(1 for z in zones if z.get("communityMatch"))
@@ -299,6 +342,7 @@ def main():
         "status": "official-zones" if verified_zones == len(zones) and zones else "partial",
         "generatedAt": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
         "districts": sorted(covered_districts),
+        "schoolDistricts": sorted({school["district"] for school in schools}),
         "disclaimer": (
             "学校与施教区来自各区官方招生文件；浦口区与江北新区按2026年融合招生方案口径记录；"
             "小区与挂牌价来自南京网上房地产公开挂牌（挂牌价不是成交价）；"
@@ -310,6 +354,11 @@ def main():
                 "name": "区教育局施教区文件",
                 "districts": sorted(covered_districts),
                 "count": len(zones),
+            },
+            {
+                "name": "区教育局学校名录与招生咨询名单",
+                "districts": sorted(directory_districts),
+                "count": len(schools) - len(zones),
             },
             {
                 "name": "南京网上房地产（公开挂牌）",
@@ -328,7 +377,8 @@ def main():
 
     print(f"小区 {len(communities)} 个（真实挂牌）")
     print(f"价格 {len(prices)} 条（挂牌价，非成交）")
-    print(f"学校 {len(schools)} 所，施教区 {len(zones)} 条（覆盖 {len(covered_districts)} 个区：{'、'.join(sorted(covered_districts))}）")
+    print(f"学校 {len(schools)} 所（覆盖 {len({school['district'] for school in schools})} 个目标区：{'、'.join(sorted({school['district'] for school in schools}))}）")
+    print(f"施教区 {len(zones)} 条（覆盖 {len(covered_districts)} 个区：{'、'.join(sorted(covered_districts))}）")
     print(f"施教区已对上真实小区：{verified_zones}/{len(zones)}")
     no_community = [z for z in zones if not z["communities"]]
     if no_community:

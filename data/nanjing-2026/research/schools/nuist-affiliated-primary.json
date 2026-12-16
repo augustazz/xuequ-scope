@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "schoolId": "njs-江北新区（浦口区）-南京信息工程大学附属实验小学",
+  "researchStatus": "published",
+  "lastReviewedAt": "2026-12-16",
+  "summary": "区级督导材料记录，该校以校内社团和教师课程为载体开展课后服务，课程由校内教师牵头，并吸纳社区、家长志愿者和校外机构参与。",
+  "claims": [
+    {
+      "id": "nuist-primary-afterschool-clubs-2024",
+      "dimension": "curriculum",
+      "title": "课后服务社团与课程",
+      "description": "2024 年区级督导报告记录校级社团 26 个、校外第三方社团 66 个，共 92 个，涵盖体育、艺术、劳动和科技。该数量为报告年度口径，不代表当前社团数量。",
+      "claimType": "documented-practice",
+      "scope": { "type": "school", "name": "南京信息工程大学附属实验小学" },
+      "yearOrCohort": "2024 年督导报告",
+      "evidenceIds": ["src-jbx-supervision-2024-10"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "after-school-clubs", "value": "92 个：校级 26 个、校外第三方 66 个" },
+        { "tagId": "club-themes", "value": "体育、艺术、劳动、科技" },
+        { "tagId": "school-community-collaboration", "value": "校内教师牵头，统筹街道社区、家长志愿者和校外机构" }
+      ]
+    }
+  ]
+}

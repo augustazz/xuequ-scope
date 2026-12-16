@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "schoolId": "njs-江北新区（浦口区）-南京市第一中学江北新区分校小学部",
+  "researchStatus": "published",
+  "lastReviewedAt": "2026-12-16",
+  "summary": "区级督导报告记录该校小学低年级期末开展无纸化学科活动，以主题游园和分学科闯关组织学习评价。",
+  "claims": [
+    {
+      "id": "no1-jiangbei-paperless-assessment-2025",
+      "dimension": "teaching-practice",
+      "title": "低年级无纸化学科活动",
+      "description": "2026 年 1 月区级督导报告记录，一年级无纸化活动以游园方式设置八大关卡；二年级按学科开展能力闯关活动。",
+      "claimType": "documented-practice",
+      "scope": { "type": "school-level", "name": "南京市第一中学江北新区分校小学部" },
+      "yearOrCohort": "2026 年 1 月督导报告",
+      "evidenceIds": ["src-jbx-supervision-2026-01"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "learning-assessment-practice", "value": "低年级无纸化评价：一年级 8 个游园关卡，二年级开展分学科能力闯关" }
+      ]
+    }
+  ]
+}

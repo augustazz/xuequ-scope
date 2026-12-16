@@ -4,7 +4,7 @@
  */
 
 const LEVELS = new Set(['primary', 'junior']);
-const TYPES = new Set(['public', 'private']);
+const TYPES = new Set(['public', 'private', 'unknown']);
 const SOURCE_GRADES = new Set(['official', 'public', 'demo']);
 
 export function validateDataset(dataset) {

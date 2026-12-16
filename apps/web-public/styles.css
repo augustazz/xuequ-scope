@@ -248,3 +248,20 @@ body { background: radial-gradient(ellipse 55% 340px at 50% 170px, #efedff 0%, #
 @media (max-width: 1080px) { .directory-layout { grid-template-columns: minmax(320px, .84fr) minmax(0, 1.16fr); } .detail-column { padding: 24px; } }
 @media (max-width: 860px) { .directory-layout { grid-template-columns: 1fr; } .school-list { max-height: 46vh; } .detail-column { min-height: 0; } }
 @media (max-width: 600px) { .directory-app { padding-right: 12px; padding-left: 12px; } .search-hero { margin-bottom: 20px; padding: 38px 16px 23px; border-radius: 22px; } .search-hero .directory-header { padding-bottom: 20px; } .search-hero .title-row h1 { font-size: clamp(34px, 9vw, 44px); } .search-hero .search-field input { height: 56px; padding-left: 49px; font-size: 14px; } .search-hero .search-field svg { left: 17px; width: 20px; height: 20px; } .school-toolbar { padding: 15px 14px 12px; } .school-filter-bar { flex-wrap: wrap; gap: 12px; } .school-filter-bar > label { flex: 1 1 150px; justify-content: space-between; } .school-filter-bar select { width: min(190px, 56vw); } .detail-column { padding: 21px 17px; } }
+
+.school-research .section-heading > span { color: var(--muted); font-size: 11px; }
+.research-summary { margin: 12px 0 16px; color: #514f61; font-size: 13px; line-height: 1.8; }
+.research-claims { display: grid; gap: 12px; }
+.research-claim { padding: 16px; border: 1px solid #eceaf4; border-radius: 14px; background: linear-gradient(145deg, #fff, #faf9ff); }
+.research-claim-meta { display: flex; flex-wrap: wrap; gap: 7px; color: #77748a; font-size: 10px; }
+.research-claim-meta span { padding: 4px 8px; border-radius: 999px; background: #f0eff8; }
+.research-claim h4 { margin: 11px 0 6px; color: #34314e; font-size: 14px; }
+.research-claim > p { margin: 0; color: #5d5a6b; font-size: 12px; line-height: 1.75; }
+.research-tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 13px 0 0; padding: 0; list-style: none; }
+.research-tags li { display: flex; flex-wrap: wrap; gap: 4px 7px; align-items: baseline; padding: 6px 9px; border: 1px solid #e9e6fa; border-radius: 9px; background: #f7f6ff; font-size: 10px; }
+.research-tags strong { color: #6256b5; font-weight: 650; }
+.research-tags span { color: #514e64; }
+.research-sources { display: grid; gap: 5px; margin-top: 12px; padding-top: 10px; border-top: 1px solid #efedf4; }
+.research-sources a { color: #6659bf; font-size: 10px; line-height: 1.6; text-decoration: none; }
+.research-sources a:hover { text-decoration: underline; }
+@media (max-width: 600px) { .research-claim { padding: 13px; } .research-tags li { width: 100%; } }

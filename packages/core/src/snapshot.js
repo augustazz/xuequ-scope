@@ -68,12 +68,14 @@ export function schoolProfile(snapshot, schoolId, year) {
   const tagRecords = (entityType, entityId) => (snapshot?.tagValues ?? [])
     .filter((item) => item.entityType === entityType && item.entityId === entityId)
     .map((item) => ({ ...item, definition: catalog.get(item.tagId) ?? null }));
+  const research = (snapshot?.schoolResearch ?? []).find((item) => item.schoolId === schoolId) ?? null;
 
   return {
     school,
     zone,
     communities: (zone?.communities ?? []).map((id) => communitiesById.get(id)).filter(Boolean),
     tags: tagRecords('school', schoolId),
+    research,
   };
 }
 

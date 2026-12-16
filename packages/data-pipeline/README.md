@@ -11,6 +11,7 @@
 | `src/city-config.js` | 城市渠道清单装载（只取 verified 渠道） |
 | `scripts/update-data.js` | 全流程：公告 → 学校名录 → 挂牌 → 校验 → 快照 |
 | `scripts/fetch_zones.py` | 抓区教育局施教区附件并解析 |
+| `scripts/fetch_core_school_sources.py` | 按区格式采集鼓楼招生咨询名单、雨花台教育系统名录、栖霞招生咨询 Excel |
 | `scripts/fetch_yuhua_image_zones.py` | 单独抓取雨花台区 2026 小学施教区公告图片，供人工转录核验 |
 | `scripts/promote_real.py` | 官方施教区 + 挂牌小区/价格 → 正式数据集 |
 | `scripts/data_tool.py` | 通用 CLI：抓取、搜索、docx/doc/xlsx/pdf、施教区配对 |
@@ -23,6 +24,8 @@
 2. 施教区必须来自官方文件（附件表格或正文表格），不用 OCR 猜测
 3. 挂牌价与成交价分文件存放，挂牌永不覆盖成交
 4. 缺失字段留空，不编造
+
+鼓楼、雨花台、栖霞学校名录使用区级适配器 `python3 packages/data-pipeline/scripts/fetch_core_school_sources.py`。这类记录不自动生成施教区；雨花台名录发布日期为 2024 年，栖霞咨询表未说明性质的学校会保留为“性质待核”。页面保留来源链接和日期供核对。
 
 ### 雨花台区图片施教区来源
 

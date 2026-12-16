@@ -1,49 +1,9 @@
 {
-  "generatedAt": "2026-12-15T08:46:55.579Z",
+  "generatedAt": "2026-12-16T04:50:32.124Z",
   "note": "名录与正式学校数据的对照结果，只读产出；用于人工补充 schools.json，不改正式数据。",
   "matches": [
     {
-      "schoolId": "nj-yf",
-      "officialName": "南京市游府西街小学",
-      "directoryName": "南京市游府西街小学",
-      "directoryDistrict": "秦淮区",
-      "directorySchoolType": "公办小学",
-      "conflicts": [],
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
-      "publishedAt": "2024-04-03"
-    },
-    {
-      "schoolId": "nj-bjd",
-      "officialName": "南京市北京东路小学",
-      "directoryName": "南京市北京东路小学",
-      "directoryDistrict": "玄武区",
-      "directorySchoolType": "公办小学",
-      "conflicts": [],
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
-      "publishedAt": "2026-04-17"
-    },
-    {
-      "schoolId": "nj-nsdfx",
-      "officialName": "南京师范大学附属小学",
-      "directoryName": "南京师范大学附属小学",
-      "directoryDistrict": "玄武区",
-      "directorySchoolType": "公办小学",
-      "conflicts": [],
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
-      "publishedAt": "2026-04-17"
-    },
-    {
-      "schoolId": "nj-klh",
-      "officialName": "南京市科利华中学",
-      "directoryName": "南京市科利华中学",
-      "directoryDistrict": "玄武区",
-      "directorySchoolType": "公办初中",
-      "conflicts": [],
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
-      "publishedAt": "2026-04-17"
-    },
-    {
-      "schoolId": "nj-zhongying",
+      "schoolId": "njs-秦淮区-南京市钟英中学",
       "officialName": "南京市钟英中学",
       "directoryName": "南京市钟英中学",
       "directoryDistrict": "秦淮区",
@@ -53,7 +13,367 @@
       "publishedAt": "2024-04-03"
     },
     {
-      "schoolId": "nj-xw-wgy",
+      "schoolId": "njs-秦淮区-南京市第三中学",
+      "officialName": "南京市第三中学",
+      "directoryName": "南京市第三中学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京航空航天大学附属初级中学",
+      "officialName": "南京航空航天大学附属初级中学",
+      "directoryName": "南京航空航天大学附属初级中学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市第五初级中学",
+      "officialName": "南京市第五初级中学",
+      "directoryName": "南京市第五初级中学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京师范大学附属中学行知分校",
+      "officialName": "南京师范大学附属中学行知分校",
+      "directoryName": "南京师范大学附属中学行知分校",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市文枢初级中学",
+      "officialName": "南京市文枢初级中学",
+      "directoryName": "南京市文枢初级中学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市金陵小学靖安分校",
+      "officialName": "南京市金陵小学靖安分校",
+      "directoryName": "南京市金陵小学靖安分校",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-太阳城小学",
+      "officialName": "太阳城小学",
+      "directoryName": "南京市太阳城小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区龙潭中心小学龙岸花园校区",
+      "officialName": "南京市栖霞区龙潭中心小学龙岸花园校区",
+      "directoryName": "南京市栖霞区龙潭中心小学龙岸花园校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-花港第一小学",
+      "officialName": "花港第一小学",
+      "directoryName": "南京市花港第一小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区龙潭中心小学江畔人家校区",
+      "officialName": "南京市栖霞区龙潭中心小学江畔人家校区",
+      "directoryName": "南京市栖霞区龙潭中心小学江畔人家校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-花港第二小学",
+      "officialName": "花港第二小学",
+      "directoryName": "南京市花港第二小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区摄山星城小学朝阳路校区",
+      "officialName": "南京市栖霞区摄山星城小学朝阳路校区",
+      "directoryName": "南京市栖霞区摄山星城小学朝阳路校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区摄山星城小学天佐路校区",
+      "officialName": "南京市栖霞区摄山星城小学天佐路校区",
+      "directoryName": "南京市栖霞区摄山星城小学天佐路校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-丁家庄小学",
+      "officialName": "丁家庄小学",
+      "directoryName": "南京市丁家庄小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市炼油厂小学",
+      "officialName": "南京市炼油厂小学",
+      "directoryName": "南京市炼油厂小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-青秀城小学",
+      "officialName": "青秀城小学",
+      "directoryName": "南京市青秀城小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-丁家庄第二小学",
+      "officialName": "丁家庄第二小学",
+      "directoryName": "南京市丁家庄第二小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-丁家庄第三小学",
+      "officialName": "丁家庄第三小学",
+      "directoryName": "南京市丁家庄第三小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南师附中燕子矶新城学校小学部",
+      "officialName": "南师附中燕子矶新城学校小学部",
+      "directoryName": "南师附中燕子矶新城学校小学部",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南师附中燕子矶新城学校小学部滨江校区",
+      "officialName": "南师附中燕子矶新城学校小学部滨江校区",
+      "directoryName": "南师附中燕子矶新城学校小学部滨江校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市晓庄小学",
+      "officialName": "南京市晓庄小学",
+      "directoryName": "南京市晓庄小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市晓庄小学文濬校区",
+      "officialName": "南京市晓庄小学文濬校区",
+      "directoryName": "南京市晓庄小学文濬校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-八卦洲中心小学",
+      "officialName": "八卦洲中心小学",
+      "directoryName": "八卦洲中心小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市南湾营小学",
+      "officialName": "南京市南湾营小学",
+      "directoryName": "南京市南湾营小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市紫金小学",
+      "officialName": "南京市紫金小学",
+      "directoryName": "南京市紫金小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市第九初级中学",
+      "officialName": "南京市第九初级中学",
+      "directoryName": "南京市第九初级中学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市第十三中学锁金分校",
+      "officialName": "南京市第十三中学锁金分校",
+      "directoryName": "南京市第十三中学锁金分校",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市红山初级中学南京市第十三中学红山分校",
+      "officialName": "南京市红山初级中学（南京市第十三中学红山分校）",
+      "directoryName": "南京市红山初级中学（南京市第十三中学红山分校）",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市第五十四中学",
+      "officialName": "南京市第五十四中学",
+      "directoryName": "南京市第五十四中学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市科利华中学",
+      "officialName": "南京市科利华中学",
+      "directoryName": "南京市科利华中学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市科利华紫金中学",
+      "officialName": "南京市科利华紫金中学",
+      "directoryName": "南京市科利华紫金中学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市科利华铁北中学",
+      "officialName": "南京市科利华铁北中学",
+      "directoryName": "南京市科利华铁北中学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市科利华铁北第二中学",
+      "officialName": "南京市科利华铁北第二中学",
+      "directoryName": "南京市科利华铁北第二中学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市弘光中学南京理工大学附属中学",
+      "officialName": "南京市弘光中学（南京理工大学附属中学）",
+      "directoryName": "南京市弘光中学（南京理工大学附属中学）",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市孝陵卫初级中学",
+      "officialName": "南京市孝陵卫初级中学",
+      "directoryName": "南京市孝陵卫初级中学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办九年一贯制",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市紫东实验学校",
+      "officialName": "南京市紫东实验学校",
+      "directoryName": "南京市紫东实验学校",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京玄武外国语学校",
       "officialName": "南京玄武外国语学校",
       "directoryName": "南京玄武外国语学校",
       "directoryDistrict": "玄武区",
@@ -61,928 +381,2816 @@
       "conflicts": [],
       "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
       "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市锁金新村第一小学",
+      "officialName": "南京市锁金新村第一小学",
+      "directoryName": "南京市锁金新村第一小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市锁金新村第二小学",
+      "officialName": "南京市锁金新村第二小学",
+      "directoryName": "南京市锁金新村第二小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市海英小学",
+      "officialName": "南京市海英小学",
+      "directoryName": "南京市海英小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市小营小学",
+      "officialName": "南京市小营小学",
+      "directoryName": "南京市小营小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市北京东路小学",
+      "officialName": "南京市北京东路小学",
+      "directoryName": "南京市北京东路小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市玄武实验小学",
+      "officialName": "南京市玄武实验小学",
+      "directoryName": "南京市玄武实验小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市北京东路小学紫金山分校",
+      "officialName": "南京市北京东路小学紫金山分校",
+      "directoryName": "南京市北京东路小学紫金山分校",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市成贤街小学",
+      "officialName": "南京市成贤街小学",
+      "directoryName": "南京市成贤街小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市逸仙小学",
+      "officialName": "南京市逸仙小学",
+      "directoryName": "南京市逸仙小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市长江路小学",
+      "officialName": "南京市长江路小学",
+      "directoryName": "南京市长江路小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京理工大学实验小学",
+      "officialName": "南京理工大学实验小学",
+      "directoryName": "南京理工大学实验小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市启迪小学",
+      "officialName": "南京市启迪小学",
+      "directoryName": "南京市启迪小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市洪武北路小学",
+      "officialName": "南京市洪武北路小学",
+      "directoryName": "南京市洪武北路小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市同仁小学",
+      "officialName": "南京市同仁小学",
+      "directoryName": "南京市同仁小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京师范大学附属小学",
+      "officialName": "南京师范大学附属小学",
+      "directoryName": "南京师范大学附属小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市徐庄高新区实验小学",
+      "officialName": "南京市徐庄高新区实验小学",
+      "directoryName": "南京市徐庄高新区实验小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市铁北新城小学",
+      "officialName": "南京市铁北新城小学",
+      "directoryName": "南京市铁北新城小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市中央路小学",
+      "officialName": "南京市中央路小学",
+      "directoryName": "南京市中央路小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京农业大学实验小学",
+      "officialName": "南京农业大学实验小学",
+      "directoryName": "南京农业大学实验小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市樱花小学",
+      "officialName": "南京市樱花小学",
+      "directoryName": "南京市樱花小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市北京东路小学红山分校",
+      "officialName": "南京市北京东路小学红山分校",
+      "directoryName": "南京市北京东路小学红山分校",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市月苑第一小学",
+      "officialName": "南京市月苑第一小学",
+      "directoryName": "南京市月苑第一小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-玄武区-南京市科利华小学",
+      "officialName": "南京市科利华小学",
+      "directoryName": "南京市科利华小学",
+      "directoryDistrict": "玄武区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html",
+      "publishedAt": "2026-04-17"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市游府西街小学",
+      "officialName": "南京市游府西街小学",
+      "directoryName": "南京市游府西街小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市火瓦巷小学",
+      "officialName": "南京市火瓦巷小学",
+      "directoryName": "南京市火瓦巷小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市双塘小学",
+      "officialName": "南京市双塘小学",
+      "directoryName": "南京市双塘小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市慧园街小学",
+      "officialName": "南京市慧园街小学",
+      "directoryName": "南京市慧园街小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市鑫园小学",
+      "officialName": "南京市鑫园小学",
+      "directoryName": "南京市鑫园小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市后标营小学",
+      "officialName": "南京市后标营小学",
+      "directoryName": "南京市后标营小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市光华东街小学",
+      "officialName": "南京市光华东街小学",
+      "directoryName": "南京市光华东街小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市凤游寺小学",
+      "officialName": "南京市凤游寺小学",
+      "directoryName": "南京市凤游寺小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市夫子庙小学",
+      "officialName": "南京市夫子庙小学",
+      "directoryName": "南京市夫子庙小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市府西街小学",
+      "officialName": "南京市府西街小学",
+      "directoryName": "南京市府西街小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市钓鱼台小学",
+      "officialName": "南京市钓鱼台小学",
+      "directoryName": "南京市钓鱼台小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市建邺路小学",
+      "officialName": "南京市建邺路小学",
+      "directoryName": "南京市建邺路小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市马府街小学",
+      "officialName": "南京市马府街小学",
+      "directoryName": "南京市马府街小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市建康路小学",
+      "officialName": "南京市建康路小学",
+      "directoryName": "南京市建康路小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市中山小学",
+      "officialName": "南京市中山小学",
+      "directoryName": "南京市中山小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市银龙花园学校",
+      "officialName": "南京市银龙花园学校",
+      "directoryName": "南京市银龙花园学校",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京外国语学校明远小学",
+      "officialName": "南京外国语学校明远小学",
+      "directoryName": "南京外国语学校明远小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市佳营小学",
+      "officialName": "南京市佳营小学",
+      "directoryName": "南京市佳营小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市瑞金北村小学",
+      "officialName": "南京市瑞金北村小学",
+      "directoryName": "南京市瑞金北村小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市四方小学",
+      "officialName": "南京市四方小学",
+      "directoryName": "南京市四方小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市白下高新小学",
+      "officialName": "南京市白下高新小学",
+      "directoryName": "南京市白下高新小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市小西湖小学",
+      "officialName": "南京市小西湖小学",
+      "directoryName": "南京市小西湖小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市秦淮实验小学",
+      "officialName": "南京市秦淮实验小学",
+      "directoryName": "南京市秦淮实验小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市瑞金路小学",
+      "officialName": "南京市瑞金路小学",
+      "directoryName": "南京市瑞金路小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市大光路小学",
+      "officialName": "南京市大光路小学",
+      "directoryName": "南京市大光路小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市月牙湖小学",
+      "officialName": "南京市月牙湖小学",
+      "directoryName": "南京市月牙湖小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市秦淮区第一中心小学",
+      "officialName": "南京市秦淮区第一中心小学",
+      "directoryName": "南京市秦淮区第一中心小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市武定新村小学",
+      "officialName": "南京市武定新村小学",
+      "directoryName": "南京市武定新村小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市考棚小学",
+      "officialName": "南京市考棚小学",
+      "directoryName": "南京市考棚小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市西街小学",
+      "officialName": "南京市西街小学",
+      "directoryName": "南京市西街小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市石鼓路小学",
+      "officialName": "南京市石鼓路小学",
+      "directoryName": "南京市石鼓路小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市朝天宫民族小学",
+      "officialName": "南京市朝天宫民族小学",
+      "directoryName": "南京市朝天宫民族小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京怡馨花园小学",
+      "officialName": "南京怡馨花园小学",
+      "directoryName": "南京怡馨花园小学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "民办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市秦淮特殊教育学校",
+      "officialName": "南京市秦淮特殊教育学校",
+      "directoryName": "南京市秦淮特殊教育学校",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市育智学校",
+      "officialName": "南京市育智学校",
+      "directoryName": "南京市育智学校",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京秦淮外国语学校小学部",
+      "officialName": "南京秦淮外国语学校小学部",
+      "directoryName": "南京秦淮外国语学校小学部",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "民办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京郑和外国语学校小学部",
+      "officialName": "南京郑和外国语学校小学部",
+      "directoryName": "南京郑和外国语学校小学部",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "民办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市第二十七初级中学",
+      "officialName": "南京市第二十七初级中学",
+      "directoryName": "南京市第二十七初级中学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市第十八中学",
+      "officialName": "南京市第十八中学",
+      "directoryName": "南京市第十八中学",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京秦淮外国语学校",
+      "officialName": "南京秦淮外国语学校",
+      "directoryName": "南京秦淮外国语学校",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "民办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京郑和外国语学校",
+      "officialName": "南京郑和外国语学校",
+      "directoryName": "南京郑和外国语学校",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "民办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京外国语学校明远初中",
+      "officialName": "南京外国语学校明远初中",
+      "directoryName": "南京外国语学校明远初中",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-秦淮区-南京市中华中学初中部",
+      "officialName": "南京市中华中学初中部",
+      "directoryName": "南京市中华中学初中部",
+      "directoryDistrict": "秦淮区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市鼓楼区第一中心小学",
+      "officialName": "南京市鼓楼区第一中心小学",
+      "directoryName": "南京市鼓楼区第一中心小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市渊声巷小学",
+      "officialName": "南京市渊声巷小学",
+      "directoryName": "南京市渊声巷小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市力学小学",
+      "officialName": "南京市力学小学",
+      "directoryName": "南京市力学小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-江苏第二师范学院附属小学",
+      "officialName": "江苏第二师范学院附属小学",
+      "directoryName": "江苏第二师范学院附属小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市赤壁路小学",
+      "officialName": "南京市赤壁路小学",
+      "directoryName": "南京市赤壁路小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市青云巷小学",
+      "officialName": "南京市青云巷小学",
+      "directoryName": "南京市青云巷小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市马台街小学",
+      "officialName": "南京市马台街小学",
+      "directoryName": "南京市马台街小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市南昌路小学",
+      "officialName": "南京市南昌路小学",
+      "directoryName": "南京市南昌路小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市三牌楼小学",
+      "officialName": "南京市三牌楼小学",
+      "directoryName": "南京市三牌楼小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市紫竹苑小学",
+      "officialName": "南京市紫竹苑小学",
+      "directoryName": "南京市紫竹苑小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京大学附属丁家桥小学",
+      "officialName": "南京大学附属丁家桥小学",
+      "directoryName": "南京大学附属丁家桥小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京财经大学附属小学",
+      "officialName": "南京财经大学附属小学",
+      "directoryName": "南京财经大学附属小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京师范大学附属中学鲁迅园小学",
+      "officialName": "南京师范大学附属中学鲁迅园小学",
+      "directoryName": "南京师范大学附属中学鲁迅园小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市古平岗小学",
+      "officialName": "南京市古平岗小学",
+      "directoryName": "南京市古平岗小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市白云园小学",
+      "officialName": "南京市白云园小学",
+      "directoryName": "南京市白云园小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市龙江小学",
+      "officialName": "南京市龙江小学",
+      "directoryName": "南京市龙江小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市宝船小学",
+      "officialName": "南京市宝船小学",
+      "directoryName": "南京市宝船小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市莫愁新寓小学",
+      "officialName": "南京市莫愁新寓小学",
+      "directoryName": "南京市莫愁新寓小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市芳草园小学",
+      "officialName": "南京市芳草园小学",
+      "directoryName": "南京市芳草园小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市汉江路小学",
+      "officialName": "南京市汉江路小学",
+      "directoryName": "南京市汉江路小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市天正小学",
+      "officialName": "南京市天正小学",
+      "directoryName": "南京市天正小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市科睿小学",
+      "officialName": "南京市科睿小学",
+      "directoryName": "南京市科睿小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市天妃宫小学",
+      "officialName": "南京市天妃宫小学",
+      "directoryName": "南京市天妃宫小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市方兴小学",
+      "officialName": "南京市方兴小学",
+      "directoryName": "南京市方兴小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市姜家园小学",
+      "officialName": "南京市姜家园小学",
+      "directoryName": "南京市姜家园小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市长平路小学",
+      "officialName": "南京市长平路小学",
+      "directoryName": "南京市长平路小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市象山小学",
+      "officialName": "南京市象山小学",
+      "directoryName": "南京市象山小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市民生实验小学",
+      "officialName": "南京市民生实验小学",
+      "directoryName": "南京市民生实验小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市旭日景城小学",
+      "officialName": "南京市旭日景城小学",
+      "directoryName": "南京市旭日景城小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市复兴小学",
+      "officialName": "南京市复兴小学",
+      "directoryName": "南京市复兴小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市建宁小学",
+      "officialName": "南京市建宁小学",
+      "directoryName": "南京市建宁小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市五塘小学",
+      "officialName": "南京市五塘小学",
+      "directoryName": "南京市五塘小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市砺志实验小学",
+      "officialName": "南京市砺志实验小学",
+      "directoryName": "南京市砺志实验小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市金陵汇文学校小学部",
+      "officialName": "南京市金陵汇文学校小学部",
+      "directoryName": "南京市金陵汇文学校小学部",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市力人学校小学部",
+      "officialName": "南京市力人学校小学部",
+      "directoryName": "南京市力人学校小学部",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市鼓楼实验小学",
+      "officialName": "南京市鼓楼实验小学",
+      "directoryName": "南京市鼓楼实验小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京鼓楼天河实验小学",
+      "officialName": "南京鼓楼天河实验小学",
+      "directoryName": "南京鼓楼天河实验小学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836429.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市第八中学",
+      "officialName": "南京市第八中学",
+      "directoryName": "南京市第八中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京大学附属中学",
+      "officialName": "南京大学附属中学",
+      "directoryName": "南京大学附属中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市第二十九中学初中部",
+      "officialName": "南京市第二十九中学初中部",
+      "directoryName": "南京市第二十九中学初中部",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市第二十九中学致远初级中学",
+      "officialName": "南京市第二十九中学致远初级中学",
+      "directoryName": "南京市第二十九中学致远初级中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市第二十九中学幕府山初级中学",
+      "officialName": "南京市第二十九中学幕府山初级中学",
+      "directoryName": "南京市第二十九中学幕府山初级中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市第十二初级中学",
+      "officialName": "南京市第十二初级中学",
+      "directoryName": "南京市第十二初级中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市第三十九中学",
+      "officialName": "南京市第三十九中学",
+      "directoryName": "南京市第三十九中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市宁海中学分校",
+      "officialName": "南京市宁海中学分校",
+      "directoryName": "南京市宁海中学分校",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市第五十中学",
+      "officialName": "南京市第五十中学",
+      "directoryName": "南京市第五十中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市第六十六中学",
+      "officialName": "南京市第六十六中学",
+      "directoryName": "南京市第六十六中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京师范大学附属中学树人学校",
+      "officialName": "南京师范大学附属中学树人学校",
+      "directoryName": "南京师范大学附属中学树人学校",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市滨江中学",
+      "officialName": "南京市滨江中学",
+      "directoryName": "南京市滨江中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京民办育英外国语学校",
+      "officialName": "南京民办育英外国语学校",
+      "directoryName": "南京民办育英外国语学校",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "民办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京民办求真中学",
+      "officialName": "南京民办求真中学",
+      "directoryName": "南京民办求真中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "民办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京市鼓楼实验中学",
+      "officialName": "南京市鼓楼实验中学",
+      "directoryName": "南京市鼓楼实验中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-鼓楼区-南京师范大学附属中学实验初级中学",
+      "officialName": "南京师范大学附属中学实验初级中学",
+      "directoryName": "南京师范大学附属中学实验初级中学",
+      "directoryDistrict": "鼓楼区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njgl.gov.cn/glqrmzf/202605/t20260508_5836433.html",
+      "publishedAt": "2026-05-08"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市板桥中学",
+      "officialName": "南京市板桥中学",
+      "directoryName": "南京市板桥中学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办完全中学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-雨花台初级中学",
+      "officialName": "雨花台初级中学",
+      "directoryName": "雨花台初级中学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市共青团路中学",
+      "officialName": "南京市共青团路中学",
+      "directoryName": "南京市共青团路中学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市金陵中学西善分校",
+      "officialName": "南京市金陵中学西善分校",
+      "directoryName": "南京市金陵中学西善分校",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市孙家初级中学",
+      "officialName": "南京市孙家初级中学",
+      "directoryName": "南京市孙家初级中学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市雨花台中学春江分校",
+      "officialName": "南京市雨花台中学春江分校",
+      "directoryName": "南京市雨花台中学春江分校",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市梅山第一中学",
+      "officialName": "南京市梅山第一中学",
+      "directoryName": "南京市梅山第一中学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市梅山第二中学",
+      "officialName": "南京市梅山第二中学",
+      "directoryName": "南京市梅山第二中学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市金陵中学岱山分校",
+      "officialName": "南京市金陵中学岱山分校",
+      "directoryName": "南京市金陵中学岱山分校",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市南站中学",
+      "officialName": "南京市南站中学",
+      "directoryName": "南京市南站中学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市软件谷中学",
+      "officialName": "南京市软件谷中学",
+      "directoryName": "南京市软件谷中学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市岱山东路中学",
+      "officialName": "南京市岱山东路中学",
+      "directoryName": "南京市岱山东路中学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办初中",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-金陵华兴实验学校",
+      "officialName": "金陵华兴实验学校",
+      "directoryName": "金陵华兴实验学校",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办九年一贯制学校",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市雨花台区实验小学含东西校区",
+      "officialName": "南京市雨花台区实验小学（含东西校区）",
+      "directoryName": "南京市雨花台区实验小学（含东西校区）",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市共青团路小学",
+      "officialName": "南京市共青团路小学",
+      "directoryName": "南京市共青团路小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市铁心桥中心小学",
+      "officialName": "南京市铁心桥中心小学",
+      "directoryName": "南京市铁心桥中心小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市西善桥中心小学",
+      "officialName": "南京市西善桥中心小学",
+      "directoryName": "南京市西善桥中心小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市板桥中心小学",
+      "officialName": "南京市板桥中心小学",
+      "directoryName": "南京市板桥中心小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市古雄小学",
+      "officialName": "南京市古雄小学",
+      "directoryName": "南京市古雄小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市小行小学",
+      "officialName": "南京市小行小学",
+      "directoryName": "南京市小行小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市春江小学",
+      "officialName": "南京市春江小学",
+      "directoryName": "南京市春江小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市景明佳园小学",
+      "officialName": "南京市景明佳园小学",
+      "directoryName": "南京市景明佳园小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市雨花外国语小学含东西校区",
+      "officialName": "南京市雨花外国语小学（含东西校区）",
+      "directoryName": "南京市雨花外国语小学（含东西校区）",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市金地自在城小学",
+      "officialName": "南京市金地自在城小学",
+      "directoryName": "南京市金地自在城小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市雨花外国语小学西善花苑分校",
+      "officialName": "南京市雨花外国语小学西善花苑分校",
+      "directoryName": "南京市雨花外国语小学西善花苑分校",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市梅山第一小学",
+      "officialName": "南京市梅山第一小学",
+      "directoryName": "南京市梅山第一小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市梅山第二小学",
+      "officialName": "南京市梅山第二小学",
+      "directoryName": "南京市梅山第二小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市岱山实验小学",
+      "officialName": "南京市岱山实验小学",
+      "directoryName": "南京市岱山实验小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市雨花台区实验小学善水湾分校",
+      "officialName": "南京市雨花台区实验小学善水湾分校",
+      "directoryName": "南京市雨花台区实验小学善水湾分校",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市雨花外国语小学花神庙分校",
+      "officialName": "南京市雨花外国语小学花神庙分校",
+      "directoryName": "南京市雨花外国语小学花神庙分校",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市软件谷小学",
+      "officialName": "南京市软件谷小学",
+      "directoryName": "南京市软件谷小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市雨花开发区实验小学",
+      "officialName": "南京市雨花开发区实验小学",
+      "directoryName": "南京市雨花开发区实验小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市新林小学",
+      "officialName": "南京市新林小学",
+      "directoryName": "南京市新林小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市软件谷第二小学",
+      "officialName": "南京市软件谷第二小学",
+      "directoryName": "南京市软件谷第二小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市岱山南路小学",
+      "officialName": "南京市岱山南路小学",
+      "directoryName": "南京市岱山南路小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市南站小学",
+      "officialName": "南京市南站小学",
+      "directoryName": "南京市南站小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-雨花台区-南京市伴山路小学",
+      "officialName": "南京市伴山路小学",
+      "directoryName": "南京市伴山路小学",
+      "directoryDistrict": "雨花台区",
+      "directorySchoolType": "公办小学",
+      "conflicts": [],
+      "sourceUrl": "http://www.njyh.gov.cn/yhtqrmzf/202404/t20240403_4201922.html",
+      "publishedAt": "2024-04-03"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区石埠桥小学",
+      "officialName": "南京市栖霞区石埠桥小学",
+      "directoryName": "南京市栖霞区石埠桥小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京仙林外国语学校华侨城小学",
+      "officialName": "南京仙林外国语学校华侨城小学",
+      "directoryName": "南京仙林外国语学校华侨城小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市金陵小学和园校区",
+      "officialName": "南京市金陵小学和园校区",
+      "directoryName": "南京市金陵小学和园校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市金陵小学仙林湖校区",
+      "officialName": "南京市金陵小学仙林湖校区",
+      "directoryName": "南京市金陵小学仙林湖校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-广志路校区",
+      "officialName": "（广志路校区",
+      "directoryName": "（广志路校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市金陵小学兴智路分校",
+      "officialName": "南京市金陵小学兴智路分校",
+      "directoryName": "南京市金陵小学兴智路分校",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南师附中仙林学校小学部亚东校区",
+      "officialName": "南师附中仙林学校小学部亚东校区",
+      "directoryName": "南师附中仙林学校小学部亚东校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南师附中仙林学校小学部南邮校区",
+      "officialName": "南师附中仙林学校小学部南邮校区",
+      "directoryName": "南师附中仙林学校小学部南邮校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区实验小学尧辰路校区",
+      "officialName": "南京市栖霞区实验小学尧辰路校区",
+      "directoryName": "南京市栖霞区实验小学尧辰路校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区实验小学前塘路校区",
+      "officialName": "南京市栖霞区实验小学前塘路校区",
+      "directoryName": "南京市栖霞区实验小学前塘路校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区实验小学尧和路校区",
+      "officialName": "南京市栖霞区实验小学尧和路校区",
+      "directoryName": "南京市栖霞区实验小学尧和路校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区实验小学尧化门街校区",
+      "officialName": "南京市栖霞区实验小学尧化门街校区",
+      "directoryName": "南京市栖霞区实验小学尧化门街校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区迈皋桥中心小学",
+      "officialName": "南京市栖霞区迈皋桥中心小学",
+      "directoryName": "南京市栖霞区迈皋桥中心小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市中电颐和家园小学",
+      "officialName": "南京市中电颐和家园小学",
+      "directoryName": "南京市中电颐和家园小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区幕府山庄小学",
+      "officialName": "南京市栖霞区幕府山庄小学",
+      "directoryName": "南京市栖霞区幕府山庄小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区燕子矶中心小学",
+      "officialName": "南京市栖霞区燕子矶中心小学",
+      "directoryName": "南京市栖霞区燕子矶中心小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京晓庄学院附属小学",
+      "officialName": "南京晓庄学院附属小学",
+      "directoryName": "南京晓庄学院附属小学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区特殊教育学校",
+      "officialName": "南京市栖霞区特殊教育学校",
+      "directoryName": "南京市栖霞区特殊教育学校",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京仙林外国语学校",
+      "officialName": "南京仙林外国语学校",
+      "directoryName": "南京仙林外国语学校",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京仙林外国语学校燕子矶校区",
+      "officialName": "南京仙林外国语学校燕子矶校区",
+      "directoryName": "南京仙林外国语学校燕子矶校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京时代双语小学部",
+      "officialName": "南京时代双语小学部",
+      "directoryName": "南京时代双语小学部",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质小学",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市营防中学",
+      "officialName": "南京市营防中学",
+      "directoryName": "南京市营防中学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市花园中学",
+      "officialName": "南京市花园中学",
+      "directoryName": "南京市花园中学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区摄山初级中学",
+      "officialName": "南京市栖霞区摄山初级中学",
+      "directoryName": "南京市栖霞区摄山初级中学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区实验初级中学南炼校区",
+      "officialName": "南京市栖霞区实验初级中学南炼校区",
+      "directoryName": "南京市栖霞区实验初级中学南炼校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区实验初级中学石埠桥校区",
+      "officialName": "南京市栖霞区实验初级中学石埠桥校区",
+      "directoryName": "南京市栖霞区实验初级中学石埠桥校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京仙林外国语学校华侨城中学",
+      "officialName": "南京仙林外国语学校华侨城中学",
+      "directoryName": "南京仙林外国语学校华侨城中学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市栖霞区实验初级中学尧化校区",
+      "officialName": "南京市栖霞区实验初级中学尧化校区",
+      "directoryName": "南京市栖霞区实验初级中学尧化校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京师范大学附属中学仙林学校初中部文范路校区",
+      "officialName": "南京师范大学附属中学仙林学校初中部文范路校区",
+      "directoryName": "南京师范大学附属中学仙林学校初中部文范路校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京师范大学附属中学仙林学校初中部文澜路校区",
+      "officialName": "南京师范大学附属中学仙林学校初中部文澜路校区",
+      "directoryName": "南京师范大学附属中学仙林学校初中部文澜路校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市第一中学思益学校",
+      "officialName": "南京市第一中学思益学校",
+      "directoryName": "南京市第一中学思益学校",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京师范大学附属中学丁家庄初级中学",
+      "officialName": "南京师范大学附属中学丁家庄初级中学",
+      "directoryName": "南京师范大学附属中学丁家庄初级中学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市华电中学",
+      "officialName": "南京市华电中学",
+      "directoryName": "南京市华电中学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市迈皋桥初级中学",
+      "officialName": "南京市迈皋桥初级中学",
+      "directoryName": "南京市迈皋桥初级中学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市迈皋桥初级中学逸文路分校",
+      "officialName": "南京市迈皋桥初级中学逸文路分校",
+      "directoryName": "南京市迈皋桥初级中学逸文路分校",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市伯乐中学",
+      "officialName": "南京市伯乐中学",
+      "directoryName": "南京市伯乐中学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市伯乐中学迈化路校区",
+      "officialName": "南京市伯乐中学迈化路校区",
+      "directoryName": "南京市伯乐中学迈化路校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市第九中学教育集团中桥中学",
+      "officialName": "南京市第九中学教育集团中桥中学",
+      "directoryName": "南京市第九中学教育集团中桥中学",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京师范大学附属中学燕子矶新城学校初中部滨江校区",
+      "officialName": "南京师范大学附属中学燕子矶新城学校初中部滨江校区",
+      "directoryName": "南京师范大学附属中学燕子矶新城学校初中部滨江校区",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京时代双语学校",
+      "officialName": "南京时代双语学校",
+      "directoryName": "南京时代双语学校",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
+    },
+    {
+      "schoolId": "njs-栖霞区-南京市星辰实验学校",
+      "officialName": "南京市星辰实验学校",
+      "directoryName": "南京市星辰实验学校",
+      "directoryDistrict": "栖霞区",
+      "directorySchoolType": "待核性质初中",
+      "conflicts": [],
+      "sourceUrl": "https://www.njqxq.gov.cn/qxqrmzf/202605/P020260518646036412762.xlsx",
+      "publishedAt": "2026-05-18"
     }
   ],
   "conflicts": [],
   "missingInDirectory": [
     {
-      "id": "nj-lsl",
-      "name": "南京市拉萨路小学",
-      "district": "鼓楼区",
-      "level": "primary"
+      "id": "njs-秦淮区-南京市第一中学初中部",
+      "name": "南京市第一中学初中部",
+      "district": "秦淮区",
+      "level": "junior"
     },
     {
-      "id": "nj-lx",
-      "name": "南京市力学小学",
-      "district": "鼓楼区",
-      "level": "primary"
+      "id": "njs-秦淮区-南京市中华中学初中部南京市第二十七初级中学南京市",
+      "name": "南京市中华中学初中部南京市第二十七初级中学南京市第十八中学",
+      "district": "秦淮区",
+      "level": "junior"
     },
     {
-      "id": "nj-lyl",
-      "name": "南京市琅琊路小学",
-      "district": "鼓楼区",
-      "level": "primary"
-    },
-    {
-      "id": "nj-jlhw-pri",
-      "name": "南京市金陵汇文学校（小学部）",
-      "district": "鼓楼区",
-      "level": "primary"
-    },
-    {
-      "id": "nj-zy-wgy",
-      "name": "南京市致远外国语小学",
+      "id": "njs-建邺区-南京市南湖第一小学",
+      "name": "南京市南湖第一小学",
       "district": "建邺区",
       "level": "primary"
     },
     {
-      "id": "nj-fls-xl",
-      "name": "南京外国语学校仙林分校（小学部）",
+      "id": "njs-建邺区-南京市金陵河西学校",
+      "name": "南京市金陵河西学校",
+      "district": "建邺区",
+      "level": "junior"
+    },
+    {
+      "id": "njs-建邺区-南京市莫愁湖小学",
+      "name": "南京市莫愁湖小学",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京市金陵中学南湖小学南京晓庄学院第一实验小学",
+      "name": "南京市金陵中学南湖小学（南京晓庄学院第一实验小学）",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京市莲花实验学校",
+      "name": "南京市莲花实验学校",
+      "district": "建邺区",
+      "level": "junior"
+    },
+    {
+      "id": "njs-建邺区-南京师范大学附属中学新城小学",
+      "name": "南京师范大学附属中学新城小学",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京师范大学附属中学新城小学南校区",
+      "name": "南京师范大学附属中学新城小学南校区",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京师范大学附属中学新城小学北校区",
+      "name": "南京师范大学附属中学新城小学北校区",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京师范大学附属中学新城小学怡康街分校",
+      "name": "南京师范大学附属中学新城小学怡康街分校",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京市金陵中学实验小学",
+      "name": "南京市金陵中学实验小学",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京致远外国语小学分校",
+      "name": "南京致远外国语小学分校",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京致远外国语小学",
+      "name": "南京致远外国语小学",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京市金陵中学建邺实验学校小学部",
+      "name": "南京市金陵中学建邺实验学校（小学部）",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京市陶行知学校",
+      "name": "南京市陶行知学校",
+      "district": "建邺区",
+      "level": "junior"
+    },
+    {
+      "id": "njs-建邺区-南京外国语学校河西初级中学第一附属小学",
+      "name": "南京外国语学校河西初级中学第一附属小学",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京市金陵中学华山路小学原南京市华山路小学",
+      "name": "南京市金陵中学华山路小学（原南京市华山路小学）",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京师范大学附属中学江山小学",
+      "name": "南京师范大学附属中学江山小学",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京师范大学附属中学邺城路小学",
+      "name": "南京师范大学附属中学邺城路小学",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京外国语学校河西初级中学第二附属小学",
+      "name": "南京外国语学校河西初级中学第二附属小学",
+      "district": "建邺区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-建邺区-南京市金陵中学",
+      "name": "南京市金陵中学",
+      "district": "建邺区",
+      "level": "junior"
+    },
+    {
+      "id": "njs-建邺区-南京师范大学附属中学栋梁学校",
+      "name": "南京师范大学附属中学栋梁学校",
+      "district": "建邺区",
+      "level": "junior"
+    },
+    {
+      "id": "njs-栖霞区-迈皋桥中心小学",
+      "name": "迈皋桥中心小学",
       "district": "栖霞区",
       "level": "primary"
     },
     {
-      "id": "nj-jlhw-jun",
-      "name": "南京市金陵汇文学校（初中部）",
-      "district": "鼓楼区",
+      "id": "njs-栖霞区-家园小学",
+      "name": "家园小学",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-石埠桥小学",
+      "name": "石埠桥小学",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-华侨城小学",
+      "name": "华侨城小学",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-和园校区",
+      "name": "和园校区",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-幕府山庄小学",
+      "name": "幕府山庄小学",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-仙林湖校区",
+      "name": "仙林湖校区",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-燕子矶中心小学",
+      "name": "燕子矶中心小学",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-小学部亚东校区",
+      "name": "小学部亚东校区",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-小学部南邮校区",
+      "name": "小学部南邮校区",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-兴智路分校",
+      "name": "兴智路分校",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-小学尧辰路校区",
+      "name": "小学尧辰路校区",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-小学前塘路校区",
+      "name": "小学前塘路校区",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-小学尧和路校区",
+      "name": "小学尧和路校区",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-小学尧化门街校区",
+      "name": "小学尧化门街校区",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-栖霞区-附属小学",
+      "name": "附属小学",
+      "district": "栖霞区",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京信息工程大学附属实验小学",
+      "name": "南京信息工程大学附属实验小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市九龙小学",
+      "name": "南京市九龙小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市南化第三小学",
+      "name": "南京市南化第三小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市南化第四小学",
+      "name": "南京市南化第四小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市南化实验小学",
+      "name": "南京市南化实验小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市扬子第二小学",
+      "name": "南京市扬子第二小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市扬子第三小学",
+      "name": "南京市扬子第三小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市扬子第四小学",
+      "name": "南京市扬子第四小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市葛塘中心小学",
+      "name": "南京市葛塘中心小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市长城小学",
+      "name": "南京市长城小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市第一中学江北新区分校小学部",
+      "name": "南京市第一中学江北新区分校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京大厂民办育英第二外国语学校中央商务区学校小学",
+      "name": "南京（大厂）民办育英第二外国语学校中央商务区学校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区浦厂小学",
+      "name": "南京江北新区浦厂小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京晓庄学院顶山实验小学",
+      "name": "南京晓庄学院顶山实验小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京工业大学实验小学",
+      "name": "南京工业大学实验小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京一中江北新区教育集团第一小学",
+      "name": "南京一中江北新区教育集团第一小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京一中江北新区教育集团第二小学",
+      "name": "南京一中江北新区教育集团第二小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京信息工程大学附属高新实验小学",
+      "name": "南京信息工程大学附属高新实验小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区永丰小学",
+      "name": "南京江北新区永丰小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区六一小学",
+      "name": "南京江北新区六一小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区浦口外国语学校小学部",
+      "name": "南京江北新区浦口外国语学校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区鼎泰实验小学",
+      "name": "南京江北新区鼎泰实验小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区浦口实验小学",
+      "name": "南京江北新区浦口实验小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区浦口实验小学浦园路分校",
+      "name": "南京江北新区浦口实验小学浦园路分校",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区浦口实验小学万江分校",
+      "name": "南京江北新区浦口实验小学万江分校",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区泰山小学",
+      "name": "南京江北新区泰山小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市力学小学海德北岸分校",
+      "name": "南京市力学小学海德北岸分校",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区铁路小学",
+      "name": "南京江北新区铁路小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市第二十九中学天润城分校小学部",
+      "name": "南京市第二十九中学天润城分校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区外国语小学原浦口外国语学校高新小学",
+      "name": "南京江北新区外国语小学（原浦口外国语学校高新小学）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市琅琊路小学分校天润城小学",
+      "name": "南京市琅琊路小学分校天润城小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市琅琊路小学柳洲东路分校",
+      "name": "南京市琅琊路小学柳洲东路分校",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市北京东路小学分校红太阳小学",
+      "name": "南京市北京东路小学分校红太阳小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区沿江小学",
+      "name": "南京江北新区沿江小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区浦洲路小学",
+      "name": "南京江北新区浦洲路小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区玉带实验学校小学部",
+      "name": "南京江北新区玉带实验学校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京外国语学校江北新区学校小学部",
+      "name": "南京外国语学校江北新区学校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市江浦实验小学",
+      "name": "南京市江浦实验小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区实验学校小学部",
+      "name": "南京市浦口区实验学校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区新世纪小学",
+      "name": "南京市浦口区新世纪小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区珠江小学",
+      "name": "南京市浦口区珠江小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市中华中学浦口雨山小学",
+      "name": "南京市中华中学浦口雨山小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区新浦实验小学",
+      "name": "南京市浦口区新浦实验小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区行知小学",
+      "name": "南京市浦口区行知小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区高旺小学",
+      "name": "南京市浦口区高旺小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京审计大学实验学校小学部",
+      "name": "南京审计大学实验学校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市江浦实验小学滨江分校",
+      "name": "南京市江浦实验小学滨江分校",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市金陵中学浦口分校小学部",
+      "name": "南京市金陵中学浦口分校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市游府西街小学浦口分校",
+      "name": "南京市游府西街小学浦口分校",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市第一中学浦口分校小学部",
+      "name": "南京市第一中学浦口分校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区永宁小学",
+      "name": "南京市浦口区永宁小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区永宁学校小学部",
+      "name": "南京市浦口区永宁学校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区车站小学",
+      "name": "南京市浦口区车站小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区大桥小学",
+      "name": "南京市浦口区大桥小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区汤泉小学",
+      "name": "南京市浦口区汤泉小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区星甸小学",
+      "name": "南京市浦口区星甸小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区石桥小学",
+      "name": "南京市浦口区石桥小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区乌江学校小学部",
+      "name": "南京市浦口区乌江学校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市第一中学浦口区桥林新城小学",
+      "name": "南京市第一中学浦口区桥林新城小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区陡岗小学",
+      "name": "南京市浦口区陡岗小学",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区实验学校桥林新城分校小学部",
+      "name": "南京市浦口区实验学校桥林新城分校（小学部）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市旭东中学",
+      "name": "南京市旭东中学",
+      "district": "江北新区（浦口区）",
       "level": "junior"
     },
     {
-      "id": "nj-nfls",
-      "name": "南京外国语学校（初中部）",
-      "district": "玄武区",
+      "id": "njs-江北新区（浦口区）-南京市南化第二中学",
+      "name": "南京市南化第二中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市扬子第一中学",
+      "name": "南京市扬子第一中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市扬子第一中学松杨路分校",
+      "name": "南京市扬子第一中学松杨路分校",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市九龙中学",
+      "name": "南京市九龙中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市第二十九中学天润城分校初中部",
+      "name": "南京市第二十九中学天润城分校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市第二十九中学柳洲东路分校",
+      "name": "南京市第二十九中学柳洲东路分校",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市沿江中学",
+      "name": "南京市沿江中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市金陵中学江北分校",
+      "name": "南京市金陵中学江北分校",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区浦厂中学",
+      "name": "南京江北新区浦厂中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京信息工程大学附属中学",
+      "name": "南京信息工程大学附属中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区实验初级中学",
+      "name": "南京江北新区实验初级中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区浦口外国语学校初中部",
+      "name": "南京江北新区浦口外国语学校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市第一中学泰山分校",
+      "name": "南京市第一中学泰山分校",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市第一中学江北新区分校初中部",
+      "name": "南京市第一中学江北新区分校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区外国语学校原浦口外国语学校高新分校",
+      "name": "南京江北新区外国语学校（原浦口外国语学校高新分校）",
+      "district": "江北新区（浦口区）",
+      "level": "primary"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京江北新区玉带实验学校初中部",
+      "name": "南京江北新区玉带实验学校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京一中明发滨江南浦路中学",
+      "name": "南京一中明发滨江南浦路中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市第一中学工业大学初级中学",
+      "name": "南京市第一中学工业大学初级中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京大厂民办育英第二外国语学校中央商务区学校初中",
+      "name": "南京（大厂）民办育英第二外国语学校中央商务区学校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京外国语学校江北新区学校初中部",
+      "name": "南京外国语学校江北新区学校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区第三中学",
+      "name": "南京市浦口区第三中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区第四中学",
+      "name": "南京市浦口区第四中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区行知中学",
+      "name": "南京市浦口区行知中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区实验学校初中部",
+      "name": "南京市浦口区实验学校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市金陵中学浦口分校初中部",
+      "name": "南京市金陵中学浦口分校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京审计大学实验学校初中部",
+      "name": "南京审计大学实验学校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市中华中学浦口雨山中学",
+      "name": "南京市中华中学浦口雨山中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市中华中学浦口城南中学",
+      "name": "南京市中华中学浦口城南中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市第一中学浦口分校初中部",
+      "name": "南京市第一中学浦口分校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区汤泉中学",
+      "name": "南京市浦口区汤泉中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区乌江学校初中部",
+      "name": "南京市浦口区乌江学校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区桥林中学",
+      "name": "南京市浦口区桥林中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区实验学校桥林新城分校初中部",
+      "name": "南京市浦口区实验学校桥林新城分校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区星甸中学",
+      "name": "南京市浦口区星甸中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区石桥中学",
+      "name": "南京市浦口区石桥中学",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区永宁学校初中部",
+      "name": "南京市浦口区永宁学校（初中部）",
+      "district": "江北新区（浦口区）",
+      "level": "junior"
+    },
+    {
+      "id": "njs-江北新区（浦口区）-南京市浦口区大桥中学",
+      "name": "南京市浦口区大桥中学",
+      "district": "江北新区（浦口区）",
       "level": "junior"
     }
   ],
-  "missingInDataset": [
-    {
-      "name": "南京市第九初级中学",
-      "district": "玄武区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市第十三中学锁金分校",
-      "district": "玄武区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市红山初级中学（南京市第十三中学红山分校）",
-      "district": "玄武区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市第五十四中学",
-      "district": "玄武区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市科利华紫金中学",
-      "district": "玄武区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市科利华铁北中学",
-      "district": "玄武区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市科利华铁北第二中学",
-      "district": "玄武区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市弘光中学（南京理工大学附属中学）",
-      "district": "玄武区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市孝陵卫初级中学",
-      "district": "玄武区",
-      "schoolType": "公办九年一贯制",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市紫东实验学校",
-      "district": "玄武区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市锁金新村第一小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市锁金新村第二小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市海英小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市小营小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市玄武实验小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市北京东路小学紫金山分校",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市成贤街小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市逸仙小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市长江路小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京理工大学实验小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市启迪小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市洪武北路小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市同仁小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市徐庄高新区实验小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市铁北新城小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市中央路小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京农业大学实验小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市樱花小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市北京东路小学红山分校",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市月苑第一小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市科利华小学",
-      "district": "玄武区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.xwzf.gov.cn/xwqrmzf/202604/t20260417_5825741.html"
-    },
-    {
-      "name": "南京市火瓦巷小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市双塘小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市慧园街小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市鑫园小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市后标营小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市光华东街小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市凤游寺小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市夫子庙小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市府西街小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市钓鱼台小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市建邺路小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市马府街小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市建康路小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市中山小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市银龙花园学校",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京外国语学校明远小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市佳营小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市瑞金北村小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市四方小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市白下高新小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市小西湖小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市秦淮实验小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市瑞金路小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市大光路小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市月牙湖小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市秦淮区第一中心小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市武定新村小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市考棚小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市西街小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市石鼓路小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市朝天宫民族小学",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京怡馨花园小学",
-      "district": "秦淮区",
-      "schoolType": "民办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市秦淮特殊教育学校",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市育智学校",
-      "district": "秦淮区",
-      "schoolType": "公办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京秦淮外国语学校小学部",
-      "district": "秦淮区",
-      "schoolType": "民办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京郑和外国语学校小学部",
-      "district": "秦淮区",
-      "schoolType": "民办小学",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市第三中学",
-      "district": "秦淮区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市第五初级中学",
-      "district": "秦淮区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京航空航天大学附属初级中学",
-      "district": "秦淮区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市第二十七初级中学",
-      "district": "秦淮区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市文枢初级中学",
-      "district": "秦淮区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市第十八中学",
-      "district": "秦淮区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京秦淮外国语学校",
-      "district": "秦淮区",
-      "schoolType": "民办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京郑和外国语学校",
-      "district": "秦淮区",
-      "schoolType": "民办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京师范大学附属中学行知分校",
-      "district": "秦淮区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京外国语学校明远初中",
-      "district": "秦淮区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市中华中学初中部",
-      "district": "秦淮区",
-      "schoolType": "公办初中",
-      "level": "junior",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202404/t20240403_4201895.html"
-    },
-    {
-      "name": "南京市第三中学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html"
-    },
-    {
-      "name": "南京市第五初级中学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html"
-    },
-    {
-      "name": "南京航空航天大学附属初级中学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html"
-    },
-    {
-      "name": "南京市第二十七初级中学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html"
-    },
-    {
-      "name": "南京市文枢初级中学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html"
-    },
-    {
-      "name": "南京市第十八中学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html"
-    },
-    {
-      "name": "南京秦淮外国语学校",
-      "district": "秦淮区",
-      "schoolType": "民办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html"
-    },
-    {
-      "name": "南京郑和外国语学校",
-      "district": "秦淮区",
-      "schoolType": "民办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html"
-    },
-    {
-      "name": "南京师范大学附属中学行知分校",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html"
-    },
-    {
-      "name": "南京市中华中学初中部",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892909.html"
-    },
-    {
-      "name": "南京市火瓦巷小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市双塘小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市慧园街小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市鑫园小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市后标营小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市光华东街小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市凤游寺小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市夫子庙小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市府西街小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市钓鱼台小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市建邺路小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市马府街小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市建康路小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市中山小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市银龙花园学校",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京外国语学校明远小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市佳营小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市瑞金北村小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市四方小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市白下高新小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市小西湖小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市秦淮实验小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市瑞金路小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市大光路小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市月牙湖小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市秦淮区第一中心小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市武定新村小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市考棚小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市西街小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市石鼓路小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市朝天宫民族小学",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京怡馨花园小学",
-      "district": "秦淮区",
-      "schoolType": "民办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市秦淮特殊教育学校",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京市育智学校",
-      "district": "秦淮区",
-      "schoolType": "公办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    },
-    {
-      "name": "南京秦淮外国语学校小学部",
-      "district": "秦淮区",
-      "schoolType": "民办",
-      "level": "primary",
-      "sourceUrl": "http://www.njqh.gov.cn/qhqrmzf/202304/t20230420_3892866.html"
-    }
-  ],
+  "missingInDataset": [],
   "summary": {
-    "datasetSchools": 14,
-    "directorySchools": 131,
-    "matched": 6,
+    "datasetSchools": 373,
+    "directorySchools": 284,
+    "matched": 235,
     "conflicts": 0,
-    "missingInDirectory": 8,
-    "missingInDataset": 123
+    "missingInDirectory": 138,
+    "missingInDataset": 0
   }
 }

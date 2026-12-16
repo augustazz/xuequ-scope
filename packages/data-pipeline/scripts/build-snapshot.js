@@ -34,6 +34,9 @@ const schools = dataset.schools.map((school) => {
     level: school.level,
     type: school.type,
     district: school.district,
+    address: school.address ?? null,
+    sourceUrl: school.sourceUrl ?? null,
+    sourcePublishedAt: school.sourcePublishedAt ?? null,
     hasAttendanceZone: school.hasAttendanceZone,
     admissionMethod: school.admissionMethod,
     foundedYear: school.foundedYear ?? null,
@@ -91,6 +94,7 @@ schools.sort((a, b) => a.district.localeCompare(b.district, 'zh-CN') || a.name.l
 
 const tagCatalog = read('tag-catalog.json');
 const tagValues = read('tag-values.json');
+const schoolResearch = read('research/published-profiles.json');
 
 const snapshot = {
   metadata: {
@@ -110,6 +114,7 @@ const snapshot = {
   communities,
   tagCatalog,
   tagValues,
+  schoolResearch,
 };
 
 const snapshotText = `${JSON.stringify(snapshot, null, 2)}\n`;
@@ -133,4 +138,4 @@ console.log('快照已写入 data/nanjing-2026/snapshot.json');
 
 console.log('学校', schools.length, '施教区', zones.length, '小区', communities.length);
 console.log('数据质量', snapshot.metadata.dataQuality.status, '|', snapshot.metadata.dataQuality.reasons.join('；') || '无');
-console.log('标签词典', tagCatalog.length, '项；已维护标签值', tagValues.length, '条');
+console.log('标签词典', tagCatalog.length, '项；已维护标签值', tagValues.length, '条；学校画像', schoolResearch.length, '所');

@@ -43,6 +43,78 @@
     "evidenceRequired": true
   },
   {
+    "id": "after-school-clubs",
+    "label": "课后服务社团",
+    "entityTypes": ["school"],
+    "category": "课程与活动",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "club-themes",
+    "label": "社团与活动主题",
+    "entityTypes": ["school"],
+    "category": "课程与活动",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "school-community-collaboration",
+    "label": "校家社协同实践",
+    "entityTypes": ["school"],
+    "category": "协同育人",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "public-program-recognition",
+    "label": "公开项目认定与成果",
+    "entityTypes": ["school"],
+    "category": "特色认定",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "student-growth-support",
+    "label": "学生成长支持",
+    "entityTypes": ["school"],
+    "category": "学生发展",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "learning-assessment-practice",
+    "label": "学习评价实践",
+    "entityTypes": ["school"],
+    "category": "教学实践",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "school-based-program",
+    "label": "校本项目",
+    "entityTypes": ["school"],
+    "category": "课程与活动",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "family-education-program",
+    "label": "家庭教育支持项目",
+    "entityTypes": ["school"],
+    "category": "协同育人",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
+    "id": "student-sport-programs",
+    "label": "学生体育项目",
+    "entityTypes": ["school"],
+    "category": "学生发展",
+    "valueType": "text",
+    "evidenceRequired": true
+  },
+  {
     "id": "community-age",
     "label": "建成年代",
     "entityTypes": ["community"],

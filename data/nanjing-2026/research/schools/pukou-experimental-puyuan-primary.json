@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "schoolId": "njs-江北新区（浦口区）-南京江北新区浦口实验小学浦园路分校",
+  "researchStatus": "published",
+  "lastReviewedAt": "2026-12-16",
+  "summary": "区级督导报告记录该校依托省级品格提升项目建设校家社协同课程，并设有家庭教育指导服务中心。",
+  "claims": [
+    {
+      "id": "puyuan-character-education-cooperation-2025",
+      "dimension": "partnership",
+      "title": "阳光圃园联盟协同育人项目",
+      "description": "区级督导报告记录，该校依托省品格提升项目“友好儿童的阳光圃园联盟浸润行动”，挖掘周边资源，构建校家社协同育人课程体系，并开展“三进三联合”公益行动；后续报告还记录“圃园校家共育坊”每日推送友善品格养成内容。",
+      "claimType": "documented-practice",
+      "scope": { "type": "school", "name": "南京江北新区浦口实验小学浦园路分校" },
+      "yearOrCohort": "2025 年督导报告及 2026 年 1 月复核报告",
+      "evidenceIds": ["src-jbx-supervision-2025-01", "src-jbx-supervision-2025-12"],
+      "reviewStatus": "verified",
+      "publicationStatus": "public",
+      "tags": [
+        { "tagId": "school-community-collaboration", "value": "依托省级品格提升项目构建校家社协同育人课程体系" },
+        { "tagId": "school-based-program", "value": "友好儿童的阳光圃园联盟浸润行动；三进三联合公益行动" },
+        { "tagId": "family-education-program", "value": "家语心屋·圃园联盟家庭教育指导服务中心" }
+      ]
+    }
+  ]
+}

@@ -67,12 +67,13 @@ test('数据集完整性：id 唯一、引用有效、来源可追溯', () => {
   assert.ok(dataset.metadata.disclaimer.includes('官方'));
 });
 
-test('学校都来自官方施教区文件，且未填报虚构评分', () => {
+test('学校都来自官方施教区文件，且不包含评分字段', () => {
   for (const school of dataset.schools) {
     assert.equal(school.sourceGrade, 'official', `${school.name} 来源等级应为 official`);
     assert.ok(school.source.includes('官方'), `${school.name} 来源说明应指向官方文件`);
     // 没有公开依据时不填评分（不得编造）
-    assert.deepEqual(school.dimensionScores, {}, `${school.name} 不应有构造评分`);
+    assert.equal(school.dimensionScores, undefined, `${school.name} 不应有评分维度`);
+    assert.equal(school.score, undefined, `${school.name} 不应有综合评分`);
   }
 });
 

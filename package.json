@@ -23,6 +23,8 @@
     "data": "python3 packages/data-pipeline/scripts/data_tool.py",
     "import:csv": "node packages/data-pipeline/scripts/import-csv.js",
     "build:web": "node apps/web-public/scripts/build.mjs",
+    "research": "node packages/data-pipeline/scripts/build-school-research.js && node packages/data-pipeline/scripts/build-snapshot.js",
+    "research:build": "node packages/data-pipeline/scripts/build-school-research.js",
     "test:core": "node --test packages/core/test/*.test.js",
     "test:pipeline": "node --test packages/data-pipeline/test/*.test.js",
     "test:plugin": "node --test packages/dsh-plugin/test/*.test.js"

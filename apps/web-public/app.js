@@ -69,6 +69,18 @@ function renderTags(records) {
   }).join('')}</ul>`;
 }
 
+function renderResearch(research) {
+  if (!research?.claims?.length) return '<p class="empty-note">该校暂无已核验的特色资料。</p>';
+  return `<p class="research-summary">${esc(research.summary)}</p>
+    <div class="research-claims">${research.claims.map((claim) => `<article class="research-claim">
+      <div class="research-claim-meta"><span>${esc(claim.dimensionLabel ?? claim.dimension)}</span><span>${esc(claim.yearOrCohort ?? '年份待补')}</span><span>${esc(claim.claimType === 'school-self-description' ? '学校公开介绍' : '公开资料核验')}</span></div>
+      <h4>${esc(claim.title)}</h4>
+      <p>${esc(claim.description)}</p>
+      ${claim.tags?.length ? `<ul class="research-tags">${claim.tags.map((tag) => `<li><strong>${esc(tag.label)}</strong><span>${esc(tag.value)}</span></li>`).join('')}</ul>` : ''}
+      <div class="research-sources">${(claim.sources ?? []).map((source) => `<a href="${esc(source.url)}" target="_blank" rel="noopener noreferrer">${esc(source.publisher)} · ${esc(source.title)}${source.publishedAt ? `（${esc(source.publishedAt)}）` : ''}</a>`).join('')}</div>
+    </article>`).join('')}</div>`;
+}
+
 function visibleSchools() {
   const schools = filterSchools(state.snapshot, {
     level: state.level,
@@ -83,11 +95,11 @@ function visibleSchools() {
 }
 
 function renderDistrictOptions() {
-  const existingDistricts = new Set(schoolDistricts(state.snapshot, state.level));
+  const existingDistricts = new Set(schoolDistricts(state.snapshot));
   const districts = districtOptions.filter((district) => existingDistricts.has(district));
-  if (!districts.includes(state.district)) state.district = districts[0] ?? '';
-  $('district').innerHTML = districts
-    .map((district) => `<option value="${esc(district)}">${esc(district)}</option>`).join('');
+  if (state.district && !districts.includes(state.district)) state.district = '';
+  $('district').innerHTML = ['<option value="">全部区</option>', ...districts
+    .map((district) => `<option value="${esc(district)}">${esc(district)}</option>`)].join('');
   $('district').value = state.district;
 }
 
@@ -106,7 +118,7 @@ function renderSchools() {
     ? groups.map(([district, districtSchools]) => `<section class="district-group"><header><h3>${esc(district)}</h3><span>${districtSchools.length} 所学校</span></header><div class="district-school-list">${districtSchools.map((school) => {
       const communityCount = schoolProfile(state.snapshot, school.id)?.communities.length ?? 0;
       return `<button class="school-card" data-school-id="${esc(school.id)}" aria-pressed="${school.id === state.selectedId}">
-        <span class="school-card-main"><strong>${esc(school.name)}</strong><small>${school.level === 'primary' ? '小学' : '初中'} · ${school.type === 'public' ? '公办' : '民办'}</small></span><span class="community-count">关联小区 <b>${communityCount}</b></span>
+        <span class="school-card-main"><strong>${esc(school.name)}</strong><small>${school.level === 'primary' ? '小学' : '初中'} · ${school.type === 'public' ? '公办' : school.type === 'private' ? '民办' : '性质待核'}</small></span><span class="community-count">关联小区 <b>${communityCount}</b></span>
       </button>`;
     }).join('')}</div></section>`).join('')
     : '<p class="empty-note">没有匹配的学校，试试更换学段、区或搜索词。</p>';
@@ -143,7 +155,7 @@ function renderDetail() {
   }
 
   const profile = schoolProfile(state.snapshot, school.id);
-  const { zone, communities } = profile;
+  const { zone, communities, research } = profile;
   const relatedCommunities = communities.filter((community) =>
     !state.communitySearch || `${community.name} ${community.address ?? ''}`.toLowerCase().includes(state.communitySearch.toLowerCase()));
   const zoneHtml = zone
@@ -152,11 +164,13 @@ function renderDetail() {
 
   $('detailPanel').innerHTML = `<header class="profile-heading">
       <div><p class="eyebrow">${esc(school.district)} · ${school.level === 'primary' ? '小学' : '初中'}</p><h2>${esc(school.name)}</h2></div>
-      <span class="school-type">${school.type === 'public' ? '公办' : '民办'}</span>
+      <span class="school-type">${school.type === 'public' ? '公办' : school.type === 'private' ? '民办' : '性质待核'}</span>
     </header>
+    ${school.address ? `<p class="admission-method">地址：${esc(school.address)}</p>` : ''}
     ${school.admissionMethod ? `<p class="admission-method">${esc(school.admissionMethod)}</p>` : ''}
+    ${school.sourceUrl ? `<p class="admission-method"><a href="${esc(school.sourceUrl)}" target="_blank" rel="noopener noreferrer">查看官方来源${school.sourcePublishedAt ? `（${esc(school.sourcePublishedAt)}）` : ''}</a></p>` : ''}
     ${zoneHtml}
-    <section class="profile-section"><h3>学校标签</h3>${renderTags(profile.tags)}</section>
+    <section class="profile-section school-research"><div class="section-heading"><h3>学校特色画像</h3><span>${research ? `更新于 ${esc(research.lastReviewedAt ?? '未知')}` : '研究资料建设中'}</span></div>${renderResearch(research)}</section>
     <section class="profile-section"><div class="section-heading"><h3>关联小区</h3><span>${communities.length} 个</span>
       ${communities.length ? `<input class="community-search" id="communitySearch" type="search" value="${esc(state.communitySearch)}" placeholder="在本校关联小区中搜索" aria-label="在本校关联小区中搜索" />` : ''}</div>
       ${communities.length ? `<div class="community-list" id="communityList">${relatedCommunities.length
